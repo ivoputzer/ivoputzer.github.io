@@ -45,3 +45,18 @@ Most exchange wrappers ship as heavy stateful classes dragging in third-party HT
 
 Giving up a clean npm package name stings slightly for five minutes, yet good engineering is never about owning a namespace. It is about building small, composable tools that stay transparent and reliable when real money and live order books are on the line.
 
+
+---
+
+**Edit (2020-05-20):** On May 20, 2020, I noticed Coinbase had officially deprecated [`coinbase/coinbase-pro-node`](https://github.com/coinbase/coinbase-pro-node). Taking Felix up on his old offer, I replied to our 2018 thread offering to help maintain JavaScript tooling or add `coinbase-pro-api` and `coinbase-pro-feed` to their docs:
+
+> I saw that https://github.com/coinbase/coinbase-pro-node has been deprecated recently and I was wondering if you're looking out for someone to help you out on that. Since we last got in touch I published two lightweight nodejs client libraries to interact with both your rest API and Websocket...
+
+Thirty seconds later, `mailer-daemon` replied instead:
+
+```text
+** Address not found **
+550 5.2.1 The email account that you tried to reach is disabled.
+```
+
+People move on, and official SDKs come and go, yet lightweight stream-based primitives keep humming quietly in production.
