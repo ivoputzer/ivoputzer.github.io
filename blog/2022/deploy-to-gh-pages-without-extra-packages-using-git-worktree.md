@@ -35,3 +35,7 @@ Because `_site` shares your main repository's `.git` object store, you get incre
 
 In practice, `git worktree add _site gh-pages` earns its keep on small repos, workshop slide decks, and prototypes where wiring up CI is overkill, or when you want a zero-dependency local deploy script before handing automation over to GitHub Actions.
 
+
+---
+
+**Edit (2022-08-10):** GitHub shipped native GitHub Actions deployment for Pages (`actions/upload-pages-artifact` and `actions/deploy-pages`), so once a project moves onto CI you can upload `_site` directly as a build artifact and ditch the `gh-pages` branch altogether.
