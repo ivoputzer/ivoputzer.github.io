@@ -39,3 +39,5 @@ In practice, `git worktree add _site gh-pages` earns its keep on small repos, wo
 ---
 
 **Edit (2022-08-10):** GitHub shipped native GitHub Actions deployment for Pages (`actions/upload-pages-artifact` and `actions/deploy-pages`), so once a project moves onto CI you can upload `_site` directly as a build artifact and ditch the `gh-pages` branch altogether.
+
+**Edit (2023-08-21):** For small repos where a local worktree deploy still fits best, Git 2.42 added `--orphan` directly to `git worktree add`, shrinking the first-time setup to one command: `git worktree add --orphan -b gh-pages _site`.
