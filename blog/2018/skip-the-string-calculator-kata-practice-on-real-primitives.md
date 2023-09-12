@@ -25,3 +25,7 @@ Because each scope is still small enough to finish in an evening (or pair on wit
 
 The point of `m!cro` is not to tell production teams to reject established libraries and hand-roll every utility from scratch. In real business software, using battle-tested tools makes complete sense. As a personal practice ground, however, rebuilding tiny slices of your daily toolkit from zero builds mechanical sympathy for the runtime you work in. You stop treating `node_modules` like a magical black box the moment you have written, tested, and broken your own small version of what lives inside it.
 
+
+---
+
+**Edit (2023-09-12):** The funniest part of the `m!cro` experiment is watching how Node.js and V8 eventually swallowed half the list straight into the runtime. `Array.prototype.flat()` arrived with Node 11 in late 2018 (making `m.flatten` redundant right away), `util.stripVTControlCharacters()` landed in Node 16.10 (`m.noansi`), `util.parseArgs()` arrived in Node 16.17 and 18.3 (`m.args`), and `node:test` alongside built-in mocking in Node 18 and 20 absorbed `m.test` and `m.spy`. Honestly, that is the happiest possible ending for a zero-dependency micro-library: the day the platform itself makes your kata obsolete.
