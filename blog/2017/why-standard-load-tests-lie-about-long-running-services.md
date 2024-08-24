@@ -56,3 +56,7 @@ I pushed back because `arrivalCount` couples throughput directly to test duratio
 
 In our own pipeline, carrying those six lines locally (`ac4304e`) unblocked us the same afternoon and gave us clean twenty-minute memory and latency curves per container before tuning cluster autoscaling.
 
+
+---
+
+**Edit (2024-08-24):** Seven years later, in August 2024, another developer popped back into [issue `#279`](https://github.com/artilleryio/artillery/issues/279) asking for the exact same `arrivalRate < 1` support. That tiny 2017 patch got dusted off one more time.
