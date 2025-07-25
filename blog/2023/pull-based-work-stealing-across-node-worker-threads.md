@@ -52,3 +52,7 @@ Digging into `worker_threads` also clarified the exact boundary against `node:cl
 - **`node:cluster` forks full OS processes** (separate PIDs and completely isolated memory spaces) built to **share a single TCP or HTTP listening port** across cores with hard crash isolation. Reach for `cluster` when scaling stateless network servers horizontally on one box.
 - **`node:worker_threads` runs threads inside one OS process** (separate V8 isolates and event loops, while able to transfer `ArrayBuffer` ownership or share memory directly via `SharedArrayBuffer`). Reach for `worker_threads` when parallelizing CPU-bound work, parsers, or batch runners inside a single process without paying full OS fork overhead.
 
+
+---
+
+**Edit (2025-07-25):** I reused this exact `parentPort` pull loop inside [`yieldx`](../2025/yieldx-building-an-o1-memory-test-runner-on-v8-async-generators.md) (`bin/yieldx.js` and `worker.js`, swapped over to Node 22's `Promise.withResolvers()`) to balance test files across `-p N` cores.
