@@ -42,3 +42,7 @@ Run ten noisy `async` jobs concurrently through `runWithCapturedLogs`, and every
 
 Scrambled terminal logs might seem cosmetic, right until you picture the exact same race condition across concurrent handlers appending interleaved byte chunks to an output file, executing SQL queries against another request's open database transaction, or leaking one tenant's auth scope into a neighbor's background write.
 
+
+---
+
+**Edit (2025-07-26):** You can build a synchronous test AST with a plain array, so [`@quecto/test`](https://github.com/ivoputzer/quecto-node/tree/main/packages/test) did not need `AsyncLocalStorage` for its runner core; where I actually used this exact trick in `@quecto/test` was buffering `console.log` output so concurrent async tests never interleaved lines in the terminal (and later in [`yieldx`](../2025/yieldx-building-an-o1-memory-test-runner-on-v8-async-generators.md) to guard against concurrent `describe()` imports).
