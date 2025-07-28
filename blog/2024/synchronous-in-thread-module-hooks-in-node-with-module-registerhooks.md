@@ -40,3 +40,7 @@ Two details save you an hour of debugging here: wrap `process.argv[1]` in `realp
 
 Think how much pipeline spaghetti we could have skipped back in the Gulp and `babel-register` days if Node had shipped synchronous, zero-worker `resolve` and `load` hooks out of the box. Every time a primitive like this lands in core, my head immediately fills up with side projects: importing `.sql` or `.proto` files straight into Node as pre-compiled functions with zero codegen watchers on disk, enforcing zero-network sandboxes in CI by intercepting `resolve` calls on untrusted dependencies, or translating custom DSLs in memory without dragging a bundler into a backend repo.
 
+
+---
+
+**Edit (2025-07-28):** That entry-file `registerHooks({ load })` append trick turned out to be the exact bridge I needed for `node --test --import yieldx/compat/to-native` in [`yieldx`](../2025/yieldx-building-an-o1-memory-test-runner-on-v8-async-generators.md), letting `node:test` discover and run pure generator test suites that never import `node:test` themselves.
