@@ -23,3 +23,7 @@ So those forty-nine lines simply standardize the glue. If you pass `key` and `ce
 
 There is a nice lesson hidden inside a package this small. Good developer ergonomics rarely require building a giant abstraction layer. Often, the only job of a wrapper is to borrow an interface every engineer already knows by heart (like `http.createServer`), handle one annoying piece of wiring cleanly, and step completely out of the way so the platform underneath can do the real work.
 
+
+---
+
+**Edit (2025-08-29):** Seven years after publishing `3.3.4`, those forty-nine lines still pull over 400 weekly downloads on npm without a single commit since 2018. Half the secret to code that survives nearly a decade is knowing how little you actually had to write in the first place.
