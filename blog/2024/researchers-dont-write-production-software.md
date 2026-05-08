@@ -27,3 +27,7 @@ You throw away clean type and module boundaries, eat Python's cold-start penalty
 
 I do not blame ML researchers for not writing library-grade software. Their job is pushing capability forward, not maintaining npm packages or worrying about zero-dependency ergonomics. The gap sits on our side as software engineers. A working notebook or a `requirements.txt` file is not an engineering primitive yet. Until we bury that messy stack far out of sight behind clean C bindings, native libraries, or strict process boundaries, local AI stays stuck in hobbyist demo territory instead of feeling like software you can actually build on.
 
+
+---
+
+**Edit (2026-05-08):** That exact frustration eventually sent me down the native-bindings rabbit hole, first contributing upstream to the Rust-based [`mlx-node/mlx-node`](https://github.com/mlx-node/mlx-node) project and then building my own zero-dependency C Node-API bridge straight to Apple's `mlx-swift` in [`ivoputzer/mlx-node`](https://github.com/ivoputzer/mlx-node), with not a single Python `spawn` left in sight.
