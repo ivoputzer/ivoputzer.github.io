@@ -70,3 +70,7 @@ Keeping the mental model that small does not magically erase the TDD bootstrappi
 
 I am still not sure I have a clean, definitive answer to Joe's question. What the kata gave me instead was a much sharper boundary between what a tool needs to own and what the platform already solves. Rely on `assert`, let each file be a suite, let the process boundary be your sandbox, let `xargs` handle orchestration, and the rest of the runner shrinks down to something you can hold completely in your head.
 
+
+---
+
+**Edit (2026-12-02):** That offhand question stuck in my head for nearly ten years and turned into one of my favorite mechanical katas to revisit whenever runtimes evolve, mostly as a reminder of how little you actually need to write tests in any language. Later iterations include [`yieldx`](https://github.com/ivoputzer/yieldx-node), which reimagines test execution around native V8 asynchronous generators with `O(1)` memory and lexical `try / finally` teardowns instead of lifecycle hooks, and [`@quecto/test`](https://github.com/ivoputzer/quecto-node/tree/main/packages/test), a zero-dependency drop-in replacement for `node:test` using `AsyncLocalStorage` to isolate suites and logs.
