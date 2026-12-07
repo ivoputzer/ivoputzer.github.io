@@ -27,3 +27,7 @@ Third, catch the silent trap before it hits production. In English-only examples
 
 We spend a lot of time as engineers talking about clean code, yet we rarely apply the same discipline to documentation, READMEs, and pull request descriptions. Good technical writing works just like a well-designed function: give the caller what they need upfront, make the mechanics transparent, and handle the real-world boundary case before it surprises someone else in production.
 
+
+---
+
+**Edit (2026-12-07):** That single post went on past 280 upvotes and helped push my 47 old Stack Overflow answers past 4.3 million developers reached. Even in an era where most people ask an LLM instead of searching Stack Overflow, the exact same rule holds: concise answers that explicitly surface hidden edge cases (like non-ASCII inputs) still separate real engineering judgment from copy-paste luck.
