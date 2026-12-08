@@ -44,3 +44,13 @@ Second, `.pipe()` does not forward errors from source streams to the destination
 
 I worked through the `PassThrough` and `{ end: false }` pattern while answering [an old Stack Overflow thread on concatenating N streams](https://stackoverflow.com/questions/16431163/concatenate-two-or-n-streams/40750995#40750995) tonight. Most of the older answers there reach for abandoned npm wrappers, when Node's built-in `stream` module already has every piece you need.
 
+
+---
+
+**Edit (2026-12-08):** In modern Node.js, you can drop `PassThrough` and manual event wiring altogether. `Readable.from()` paired with `flatMap()` keeps sequential order, backpressure, and error propagation in one line:
+
+```javascript
+import { Readable } from 'node:stream'
+
+const concatStreams = streams => Readable.from(streams).flatMap(stream => stream)
+```
