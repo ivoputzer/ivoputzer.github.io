@@ -27,3 +27,5 @@ There is a nice lesson hidden inside a package this small. Good developer ergono
 ---
 
 **Edit (2025-08-29):** Seven years after publishing `3.3.4`, those forty-nine lines still pull over 400 weekly downloads on npm without a single commit since 2018. Half the secret to code that survives nearly a decade is knowing how little you actually had to write in the first place.
+
+**Edit (2026-12-09):** I finally broke that eight-year commit streak to publish [`wss` v4](https://www.npmjs.com/package/wss) for modern Node, verifying the RFC-6455 multi-frame suite end to end on [`yieldx`](../2025/yieldx-building-an-o1-memory-test-runner-on-v8-async-generators.md). The core wrapper stayed just as small.
