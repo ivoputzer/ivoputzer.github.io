@@ -144,3 +144,7 @@ When I first extracted that 17-line loop into [`yieldx`](https://github.com/ivop
 
 If those numbers sound too good to be true, do not take my benchmark table on faith. Pick the single test file in your codebase where `yieldx` shines first, whether that is a slow parameterized matrix, a `beforeEach`-heavy integration suite, or an async event stream, rewrite just that one file as an `async function *`, and clock it yourself.
 
+
+---
+
+**Edit (2026-12-09):** While shipping v4 of [`wss`](https://www.npmjs.com/package/wss), I migrated its test suite onto `yieldx` in production, including its end-to-end RFC-6455 multi-frame WebSocket tests ([`test/e2e/multi-frame.test.js`](https://github.com/ivoputzer/wss/blob/main/test/e2e/multi-frame.test.js)). Spinning up a compressed WebSocket server at the top of an `async function *`, yielding `test\`roundtrips ${label}\`` across binary frames inside a `for` loop, and tearing both sockets down in one `finally` block confirmed the model holds up cleanly in real release work.
