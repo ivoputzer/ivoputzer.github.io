@@ -100,3 +100,7 @@ Far more internal dashboards, public reference feeds, price catalogs, and report
 
 The best maintenance contract is an architecture with nothing left running at 3 a.m. to page you.
 
+
+---
+
+**Edit (2026-12-10):** While migrating public infrastructure and DNS wiring for `*.codin.gg`, the live static endpoints and daily pipeline continue serving directly from [`codin-gg.github.io/finance.codin.gg`](https://codin-gg.github.io/finance.codin.gg) without skipping a beat.
