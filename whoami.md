@@ -1,7 +1,5 @@
 ---
 title: I'm @ivoputzer
-slug: whoami
-note: Standalone page (not a blog post), main About / landing page on the website
 related:
   - i-lost-my-domain-reclaimed-my-archive-and-moved-back-to-gh-pages
   - why-im-moving-to-malta
