@@ -3,9 +3,36 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ title }}</title>
+     <title>{{ title ~ " | ivoputzer" if title else "@ivoputzer" }}</title>
+    {#
+    <title></title>
+    <meta name="description" content="{{ abstract or site.description or 'Systems engineering, minimalist Node.js primitives, local AI, and eXtreme Programming notes by Ivo Putzer.' }}">
+    <link rel="alternate" type="application/atom+xml" title="@ivoputzer" href="/feed.xml">
+    #}
+    <style>{% include "style.css" %}</style>
   </head>
   <body>
-    {{ content | safe }}
+    <nav aria-label="Primary">
+      <a class="brand" href="/">@ivoputzer<small>(.github.io)</small></a>
+      <ul>
+        {# <li><a href="/" {% if page.url == "/" or page.url.startsWith("/blog/") %}aria-current="page"{% endif %}>blog</a></li>
+        <li><a href="/projects/" {% if page.url.startsWith("/projects/") %}aria-current="page"{% endif %}>projects</a></li>
+        <li><a href="/library/" {% if page.url.startsWith("/library/") %}aria-current="page"{% endif %}>library</a></li> #}
+        <li><a href="/whoami/" {% if page.url == "/whoami/" %}aria-current="page"{% endif %}>whoami</a></li>
+      </ul>
+    </nav>
+    <main>
+      {{ content | safe }}
+    </main>
+    <footer>
+      <span>Ivo von Putzer Reibegg © {% year %}</span>
+      {# <ul>
+        <li><a href="/now/">now</a></li>
+        <li><a href="/social/">social</a></li>
+        <li><a href="/privacy/">privacy</a></li>
+        <li><a href="/feed.xml">rss</a></li>
+        <li><a href="/llms.txt">llms.txt</a></li>
+      </ul> #}
+    </footer>
   </body>
 </html>
