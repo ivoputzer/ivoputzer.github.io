@@ -1,0 +1,11 @@
+---
+title: Projects
+abstract: "Open-source tools, primitives, and engineering projects built by Ivo Putzer."
+---
+
+<h1>Projects</h1>
+<ul>
+  {%- for project in collections.projects %}
+  <li><a href="{{ project.url }}">{{ project.data.title }}</a></li>
+  {%- endfor %}
+</ul>
