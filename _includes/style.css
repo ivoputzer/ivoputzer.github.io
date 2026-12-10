@@ -52,7 +52,7 @@ h3 { font-size: 1.15rem; }
 p, ul, ol, pre, table, blockquote { margin: 0 0 1.25rem; }
 li { margin-bottom: 0.35rem; }
 main ul:not([class]) { padding-left: 1.25rem; }
-main ul:not([class]) li::marker { content: "×  "; color: var(--fg-muted); font-weight: 700; }
+main ul:not([class]) li::marker { content: "×  "; color: var(--fg); font-weight: 700; }
 
 a { color: var(--link); text-decoration: underline; text-underline-offset: 0.2em; }
 a:hover, a:focus-visible { color: var(--link-hover); }

@@ -3,12 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-     <title>{{ title ~ " | ivoputzer" if title else "@ivoputzer" }}</title>
-    {#
-    <title></title>
-    <meta name="description" content="{{ abstract or site.description or 'Systems engineering, minimalist Node.js primitives, local AI, and eXtreme Programming notes by Ivo Putzer.' }}">
+    <title>{{ title ~ " | ivoputzer" if title else "@ivoputzer" }}</title>
+    <meta name="description" content="{{ abstract or description }}">
     <link rel="alternate" type="application/atom+xml" title="@ivoputzer" href="/feed.xml">
-    #}
     <style>{% include "style.css" %}</style>
   </head>
   <body>
