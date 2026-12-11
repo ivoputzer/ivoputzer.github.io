@@ -157,9 +157,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
 }
 
 .post-footer-box {
-  margin-top: 2rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
+  margin-top: 2.5rem;
 }
 .post-footer-box h2 {
   font-size: 1rem;
@@ -175,9 +173,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 1rem;
-  margin-top: 2.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
+  margin-top: 3rem;
   font-size: 0.925rem;
 }
 .post-nav a { max-width: 20rem; }

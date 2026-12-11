@@ -12,6 +12,8 @@ layout: base.njk
 
   {{ content | safe }}
 
+  <hr>
+
   {% if urls and urls.length %}
   <aside class="post-footer-box" aria-label="Links">
     <h2>Links</h2>
@@ -22,8 +24,6 @@ layout: base.njk
     </ul>
   </aside>
   {% endif %}
-
-  <hr>
 
   {% set refBooks = collections.books | byIsbns(books) %}
   {% if refBooks.length %}
