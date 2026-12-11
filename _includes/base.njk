@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ title ~ " | ivoputzer" if title else "@ivoputzer" }}</title>
-    <meta name="description" content="{{ abstract or description }}">
-    <link rel="alternate" type="application/atom+xml" title="@ivoputzer" href="/feed.xml">
+    <title>{{ title ~ " | ivoputzer" if title else site.handle }}</title>
+    <meta name="description" content="{{ abstract or description or site.description }}">
+    <link rel="alternate" type="application/atom+xml" title="{{ site.handle }}" href="/feed.xml">
     <style>{% include "style.css" %}</style>
   </head>
   <body>
@@ -22,7 +22,7 @@
       {{ content | safe }}
     </main>
     <footer>
-      <span>Ivo von Putzer © {% year %}</span>
+      <span>{{ site.author }} © {% year %}</span>
       <ul>
         <li><a href="/now/">now</a></li>
         <li><a href="/social/">social</a></li>

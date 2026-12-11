@@ -1,5 +1,6 @@
 ---
 title: I'm @ivoputzer
+abstract: "Developer by heart shipping software since 2012: minimal Node.js, local AI, eXtreme Programming, and zero-dependency tooling."
 related:
   - i-lost-my-domain-reclaimed-my-archive-and-moved-back-to-gh-pages
   - why-im-moving-to-malta
