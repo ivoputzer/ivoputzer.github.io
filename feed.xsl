@@ -49,6 +49,7 @@
             margin-bottom: 1.5rem;
           }
           header h1 { margin: 0 0 0.25rem; font-size: 1.65rem; }
+          header h1 a { text-decoration: none; }
           header p { margin: 0; color: var(--fg-muted); }
           .notice {
             background: var(--bg-alt);
@@ -78,7 +79,14 @@
       </head>
       <body>
         <header>
-          <h1><xsl:value-of select="/atom:feed/atom:title"/></h1>
+          <h1>
+            <a>
+              <xsl:attribute name="href">
+                <xsl:value-of select="/atom:feed/atom:link[@rel='alternate']/@href"/>
+              </xsl:attribute>
+              <xsl:value-of select="/atom:feed/atom:title"/>
+            </a>
+          </h1>
           <p><xsl:value-of select="/atom:feed/atom:subtitle"/></p>
         </header>
         <p class="notice">
