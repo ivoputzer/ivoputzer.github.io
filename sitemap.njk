@@ -7,7 +7,7 @@ layout: false
 <?xml-stylesheet href="/sitemap.xsl" type="text/xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {%- for item in collections.all %}
-  {%- if item.url and not item.url.includes('/AGENTS/') and item.url != '/README/' %}
+  {%- if item.url %}
   <url>
     <loc>{{ site.url }}{{ item.url }}</loc>
     <lastmod>{{ item.date.toISOString().slice(0, 10) }}</lastmod>
