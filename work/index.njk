@@ -1,13 +1,13 @@
 ---
 layout: base.njk
 title: Work
-abstract: "Open-source tools, primitives, and engineering projects built by Ivo Putzer."
+abstract: "Open-source tools, primitives, and engineering work."
 ---
 
 <h1>Work</h1>
 {% if collections.work.length %}
 <ul>
-  {%- for item in collections.work %}
+  {%- for item in collections.work | reverse %}
   <li><a href="{{ item.url }}">{{ item.data.title }}</a></li>
   {%- endfor %}
 </ul>
