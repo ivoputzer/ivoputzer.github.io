@@ -1,20 +1,22 @@
 import { InputPathToUrlTransformPlugin } from '@11ty/eleventy'
 import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight'
 
-const noDraft = ({data: {draft}}) => !draft
-
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(InputPathToUrlTransformPlugin)
   eleventyConfig.addPlugin(syntaxHighlight)
+
+  eleventyConfig.addPreprocessor('drafts', '*', (data) => {
+    if (data.draft) return false
+  })
 
   eleventyConfig.addFilter('pinned', (posts = []) => posts.filter(p => p.data.pinned))
   eleventyConfig.addFilter('unpinned', (posts = []) => posts.filter(p => !p.data.pinned))
 
   eleventyConfig.addShortcode('year', () => new Date().getFullYear())
 
-  eleventyConfig.addCollection('posts', api => api.getFilteredByGlob('blog/*/*.md').filter(noDraft))
-  eleventyConfig.addCollection('books', (api) => api.getFilteredByGlob('books/**/*.md').filter(noDraft))
-  eleventyConfig.addCollection('work', api => api.getFilteredByGlob('work/**/*.md').filter(noDraft))
+  eleventyConfig.addCollection('posts', api => api.getFilteredByGlob('blog/*/*.md'))
+  eleventyConfig.addCollection('books', api => api.getFilteredByGlob('books/**/*.md'))
+  eleventyConfig.addCollection('work', api => api.getFilteredByGlob('work/**/*.md'))
 
   eleventyConfig.addFilter('postsCitingIsbn', (posts = [], isbn13) =>
     !isbn13 ? [] : posts.filter((p) => Array.isArray(p.data.books) && p.data.books.map(String).includes(String(isbn13)))
