@@ -1,5 +1,6 @@
 ---
 date: 2025-09-25
+pinned: true
 slug: fine-tuning-a-small-local-model-beats-stuffing-ten-thousand-tokens-into-every-prompt
 tags: ai,mlx,local-ai,performance,architecture
 abstract: "Stuffing 10k-token prompts into a frontier LLM API on every call rots fast. LoRA fine-tuning a small local MLX model bakes schema rules into weights once."
