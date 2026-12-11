@@ -1,12 +1,13 @@
 ---
-title: Library
-abstract: "books, articles, and videos"
+layout: base.njk
+title: Books
+abstract: "Personal Library"
 ---
 
 <h1>Library</h1>
-{% if collections.library.length %}
+{% if collections.books.length %}
 <ul>
-  {%- for item in collections.library %}
+  {%- for item in collections.books %}
   <li><a href="{{ item.url }}">{{ item.data.title }}</a></li>
   {%- endfor %}
 </ul>

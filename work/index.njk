@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Work
+abstract: "Open-source tools, primitives, and engineering projects built by Ivo Putzer."
+---
+
+<h1>Work</h1>
+{% if collections.work.length %}
+<ul>
+  {%- for item in collections.work %}
+  <li><a href="{{ item.url }}">{{ item.data.title }}</a></li>
+  {%- endfor %}
+</ul>
+{% else %}
+<p>coming soon...</p>
+{% endif %}

@@ -1,12 +1,39 @@
 import { InputPathToUrlTransformPlugin } from '@11ty/eleventy'
 
+const noDraft = ({data: {draft}}) => !draft
+
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(InputPathToUrlTransformPlugin)
-  eleventyConfig.addFilter('pinned', (page = []) => page.filter(p => p.data.pinned))
-  eleventyConfig.addFilter('unpinned', (page = []) => page.filter(p => !p.data.pinned))
+
+  eleventyConfig.addFilter('pinned', (posts = []) => posts.filter(p => p.data.pinned))
+  eleventyConfig.addFilter('unpinned', (posts = []) => posts.filter(p => !p.data.pinned))
+
   eleventyConfig.addShortcode('year', () => new Date().getFullYear())
-  eleventyConfig.addCollection('articles', api => api.getFilteredByGlob('blog/*/*.md'))
-  eleventyConfig.addCollection('library', api => api.getFilteredByGlob('library/*.md'))
-  eleventyConfig.addCollection('projects', api => api.getFilteredByGlob('projects/*.md'))
+
+  eleventyConfig.addCollection('posts', api => api.getFilteredByGlob('blog/*/*.md').filter(noDraft))
+  eleventyConfig.addCollection('books', (api) => api.getFilteredByGlob('books/**/*.md').filter(noDraft))
+  eleventyConfig.addCollection('work', api => api.getFilteredByGlob('work/**/*.md').filter(noDraft))
+
+  eleventyConfig.addFilter('postsCitingIsbn', (posts = [], isbn13) =>
+    !isbn13 ? [] : posts.filter((p) => Array.isArray(p.data.books) && p.data.books.map(String).includes(String(isbn13)))
+  )
+
+  eleventyConfig.addFilter('workForPost', (work = [], postSlug) =>
+    !postSlug ? [] : work.filter((item) => Array.isArray(item.data.related) && item.data.related.includes(postSlug))
+  )
+
+
+  eleventyConfig.addFilter('bySlugs', (collection = [], slugs = []) => {
+  if (!Array.isArray(slugs) || !slugs.length) return []
+  const bySlug = new Map(collection.map(item => [item.data.slug || item.fileSlug, item]))
+  return slugs.map(slug => bySlug.get(slug)).filter(Boolean)
+})
+
+  eleventyConfig.addFilter('byIsbns', (books = [], isbns = []) => {
+    if (!Array.isArray(isbns) || !isbns.length) return []
+    const byIsbn = new Map(books.map(book => [String(book.data.isbn13), book]))
+    return isbns.map(isbn => byIsbn.get(String(isbn))).filter(Boolean)
+  })
+
   return { dir: { input: '.' } }
 }
