@@ -11,6 +11,8 @@ layout: base.njk
 
   {{ content | safe }}
 
+  <hr>
+
   {% set refBooks = collections.books | byIsbns(books) %}
   {% if refBooks.length %}
   <aside class="post-footer-box" aria-label="Referenced books">
@@ -45,10 +47,9 @@ layout: base.njk
   {% if relatedPosts.length %}
   <aside class="post-footer-box" aria-label="Related posts">
     <h2>Related Posts</h2>
-    <ul class="post-list">
+    <ul>
       {% for item in relatedPosts %}
       <li>
-        <time datetime="{{ item.date.toISOString().slice(0, 10) }}">{{ item.date.toISOString().slice(0, 10) }}</time>
         <a href="{{ item.url }}">{{ item.data.title }}</a>
       </li>
       {% endfor %}

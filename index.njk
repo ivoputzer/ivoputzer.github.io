@@ -35,7 +35,10 @@ abstract: todo
   <h2>Latest Entries</h2>
   <ul>
     {%- for post in (collections.posts | reverse | unpinned).slice(0, 5) %}
-    <li><time datetime="{{ post.date.toISOString().slice(0, 10) }}">{{ post.date.toISOString().slice(0, 10) }}</time> <a href="{{ post.url }}">{{ post.data.title }}</a></li>
+    <li>
+      {# <time datetime="{{ post.date.toISOString().slice(0, 10) }}">{{ post.date.toISOString().slice(0, 10) }}</time>  #}
+      <a href="{{ post.url }}">{{ post.data.title }}</a>
+    </li>
     {%- endfor %}
   </ul>
   <p><a href="/blog/">See more</a></p>
