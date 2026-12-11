@@ -8,7 +8,7 @@ authors:
 isbn13: "9780525538585"
 release_year: 2019
 language: "en"
-status: "queued"
+status: "reading"
 draft: true
 tags: philosophy,stoicism,self-help
 abstract: "Notes and references for Stillness Is the Key by Ryan Holiday (2019), covering philosophy, stoicism, self-help."
