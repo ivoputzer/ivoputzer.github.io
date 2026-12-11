@@ -4,6 +4,7 @@ import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight'
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(InputPathToUrlTransformPlugin)
   eleventyConfig.addPlugin(syntaxHighlight)
+  eleventyConfig.addPassthroughCopy('feed.xsl')
 
   eleventyConfig.addPreprocessor('drafts', '*', (data) => {
     if (data.draft) return false
