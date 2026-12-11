@@ -13,10 +13,10 @@
     <nav aria-label="Primary">
       <a class="brand" href="/">@ivoputzer<small>(.github.io)</small></a>
       <ul>
+        <li><a href="/whoami/" {% if page.url == "/whoami/" %}aria-current="page"{% endif %}>whoami</a></li>
         <li><a href="/blog/" {% if page.url.startsWith("/blog/") %}aria-current="page"{% endif %}>blog</a></li>
         <li><a href="/work/" {% if page.url.startsWith("/work/") %}aria-current="page"{% endif %}>work</a></li>
         <li><a href="/books/" {% if page.url.startsWith("/books/") %}aria-current="page"{% endif %}>books</a></li>
-        <li><a href="/whoami/" {% if page.url == "/whoami/" %}aria-current="page"{% endif %}>whoami</a></li>
       </ul>
     </nav>
     <main>
