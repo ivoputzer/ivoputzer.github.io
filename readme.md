@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://gravatar.com/avatar/33306f26f821bf9844d239aebf78e8b0f0b52b209c69bd74b34a9bba27ea5efe?s=400" alt="Ivo von Putzer Reibegg" width="200" align="center" style="border-radius: 50%">
+<img src="https://gravatar.com/avatar/33306f26f821bf9844d239aebf78e8b0f0b52b209c69bd74b34a9bba27ea5efe?s=400" alt="Ivo von Putzer" width="200" align="center" style="border-radius: 50%">
 
 <br>
 <a href="https://ivoputzer.github.io" align=center>

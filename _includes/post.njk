@@ -1,0 +1,58 @@
+---
+layout: base.njk
+---
+<article>
+  <div class="post-meta">
+    <time datetime="{{ page.date.toISOString().slice(0, 10) }}">{{ page.date.toISOString().slice(0, 10) }}</time>
+    {% if tags and tags.length %}
+      <span> · {{ tags | join(', ') }}</span>
+    {% endif %}
+  </div>
+
+  {{ content | safe }}
+
+  {% set refBooks = collections.books | byIsbns(books) %}
+  {% if refBooks.length %}
+  <aside class="post-footer-box" aria-label="Referenced books">
+    <h2>From the Library</h2>
+    <ul>
+      {% for book in refBooks %}
+      <li>
+        <a href="{{ book.url }}">{{ book.data.title }}</a>
+        <small>({{ book.data.authors | join(', ') }})</small>
+      </li>
+      {% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+
+  {% set linkedWork = collections.work | reverse | workForPost(slug or page.fileSlug) %}
+  {% if linkedWork.length %}
+  <aside class="post-footer-box" aria-label="Related work">
+    <h2>Related Work</h2>
+    <ul>
+      {% for item in linkedWork %}
+      <li>
+        <a href="{{ item.url }}">{{ item.data.title }}</a>
+        <small>({{ item.data.org }}, {{ item.data.period }})</small>
+      </li>
+      {% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+
+  {% set relatedPosts = collections.posts | bySlugs(related) %}
+  {% if relatedPosts.length %}
+  <aside class="post-footer-box" aria-label="Related posts">
+    <h2>Related Posts</h2>
+    <ul class="post-list">
+      {% for item in relatedPosts %}
+      <li>
+        <time datetime="{{ item.date.toISOString().slice(0, 10) }}">{{ item.date.toISOString().slice(0, 10) }}</time>
+        <a href="{{ item.url }}">{{ item.data.title }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+</article>

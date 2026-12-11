@@ -1,7 +1,7 @@
 ---
 title: Now
 slug: now
-abstract: "What Ivo Putzer is currently working on in late 2026: relocating to Malta, native local AI bindings, zero-dependency Node tooling, and joining a team in 2027."
+abstract: "What @ivoputzer is currently working on in late 2026: relocating to Malta, native local AI bindings, zero-dependency Node tooling, and joining a team in 2027."
 ---
 
 # What I'm Doing Now

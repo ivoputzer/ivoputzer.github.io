@@ -1,12 +1,12 @@
 ---
 title: Elsewhere Online
 slug: social
-abstract: "Canonical directory of verified online profiles, code repositories, and package namespaces for Ivo Putzer (@ivoputzer)."
+abstract: "Canonical directory of verified online profiles, code repositories, and package namespaces for Ivo von Putzer (@ivoputzer)."
 ---
 
 # Elsewhere Online
 
-Canonical accounts and namespaces operated by **Ivo von Putzer Reibegg** (`@ivoputzer`):
+Canonical accounts and namespaces operated by **Ivo von Putzer** (`@ivoputzer`):
 
 - **GitHub** <a href="https://github.com/ivoputzer" rel="me">github.com/ivoputzer</a>
 - **npm** <a href="https://www.npmjs.com/~ivoputzer" rel="me">npmjs.com/~ivoputzer</a>
