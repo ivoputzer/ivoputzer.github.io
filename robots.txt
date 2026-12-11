@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ivoputzer.github.io/sitemap.xml
