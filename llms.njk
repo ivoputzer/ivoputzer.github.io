@@ -1,0 +1,33 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+layout: false
+---
+# {{ site.handle }} ({{ site.author }})
+
+> {{ site.description | safe }}
+
+- [Full archive (single Markdown file)]({{ site.url }}/llms-full.txt)
+- [Atom feed]({{ site.url }}/feed.xml)
+
+## Pages
+
+- [Whoami]({{ site.url }}/whoami/): Developer by heart shipping software since 2012: minimal Node.js, local AI, eXtreme Programming, and zero-dependency tooling.
+- [Now]({{ site.url }}/now/): Current focus in late 2026: relocating to Malta, native local AI bindings, zero-dependency Node tooling, and joining a team in 2027.
+- [Elsewhere Online]({{ site.url }}/social/): Canonical directory of verified online profiles, code repositories, and package namespaces.
+- [Privacy]({{ site.url }}/privacy/): Zero cookies, zero analytics scripts, zero third-party fonts, statically hosted on GitHub Pages.
+
+## Blog
+{% for post in collections.posts | reverse %}
+- [{{ post.data.title | safe }}]({{ site.url }}{{ post.url }}) ({{ post.date.toISOString().slice(0, 10) }}){% if post.data.abstract %}: {{ post.data.abstract | safe }}{% endif %}
+{%- endfor %}
+
+## Work
+{% for item in collections.work | reverse %}
+- [{{ item.data.title | safe }}]({{ site.url }}{{ item.url }}){% if item.data.org %} ({{ item.data.org | safe }}){% endif %}{% if item.data.abstract %}: {{ item.data.abstract | safe }}{% endif %}
+{%- endfor %}
+
+## Books
+{% for book in collections.books %}
+- [{{ book.data.title | safe }}]({{ site.url }}{{ book.url }}){% if book.data.authors %} by {{ book.data.authors | join(', ') | safe }}{% endif %}
+{%- endfor %}

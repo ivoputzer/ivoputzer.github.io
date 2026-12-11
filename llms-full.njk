@@ -1,0 +1,35 @@
+---
+permalink: /llms-full.txt
+eleventyExcludeFromCollections: true
+layout: false
+---
+# {{ site.handle }} ({{ site.author }})
+
+> {{ site.description | safe }}
+
+Canonical site: {{ site.url }}/
+Index: {{ site.url }}/llms.txt
+
+---
+{% for post in collections.posts | reverse %}
+## {{ post.data.title | safe }}
+
+URL: {{ site.url }}{{ post.url }}
+Date: {{ post.date.toISOString().slice(0, 10) }}
+{% if post.data.tags and post.data.tags.length %}Tags: {{ post.data.tags | join(', ') | safe }}
+{% endif %}
+{{ post.page.rawInput | trim | safe }}
+
+---
+{% endfor %}
+{% for item in collections.work | reverse %}
+## {{ item.data.title | safe }}
+
+URL: {{ site.url }}{{ item.url }}
+{% if item.data.org %}Org: {{ item.data.org | safe }}
+{% endif %}{% if item.data.period %}Period: {{ item.data.period | safe }}
+{% endif %}
+{{ item.page.rawInput | trim | safe }}
+
+---
+{% endfor %}
