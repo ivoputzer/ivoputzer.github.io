@@ -5,11 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ title ~ " | ivoputzer" if title else site.handle }}</title>
     <meta name="description" content="{{ description or site.description }}">
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+    <meta property="og:title" content="{{ title or site.handle }}">
+    <meta property="og:description" content="{{ description or site.description }}">
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+    <meta property="og:type" content="{{ 'article' if page.url.startsWith('/blog/') and page.url != '/blog/' else 'website' }}">
+    <meta property="og:site_name" content="{{ site.handle }}">
+    <meta name="twitter:card" content="summary">
     <link rel="alternate" type="application/atom+xml" title="{{ site.handle }}" href="/feed.xml">
     {% jsonld %}
     <style>{% include "style.css" %}</style>
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <nav aria-label="Primary">
       <a class="brand" href="/">@ivoputzer<small>(.github.io)</small></a>
       <ul>
@@ -19,7 +29,7 @@
         <li><a href="/books/" {% if page.url.startsWith("/books/") %}aria-current="page"{% endif %}>books</a></li>
       </ul>
     </nav>
-    <main>
+    <main id="main">
       {{ content | safe }}
     </main>
     <footer>

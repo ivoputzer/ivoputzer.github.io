@@ -4,6 +4,8 @@ import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight'
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(InputPathToUrlTransformPlugin)
   eleventyConfig.addPlugin(syntaxHighlight)
+  eleventyConfig.addPassthroughCopy('favicon.png')
+  eleventyConfig.addPassthroughCopy('apple-touch-icon.png')
   eleventyConfig.addPassthroughCopy('feed.xsl')
   eleventyConfig.addPassthroughCopy('sitemap.xsl')
   eleventyConfig.addPassthroughCopy('robots.txt')
@@ -14,6 +16,10 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter('pinned', (posts = []) => posts.filter(p => p.data.pinned))
   eleventyConfig.addFilter('unpinned', (posts = []) => posts.filter(p => !p.data.pinned))
+  eleventyConfig.addFilter('readingTime', (html = '') => {
+    const words = html.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length
+    return Math.max(1, Math.round(words / 220))
+  })
 
   eleventyConfig.addShortcode('year', () => new Date().getFullYear())
 
