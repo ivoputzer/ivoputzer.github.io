@@ -6,9 +6,13 @@ description: "Open-source tools, primitives, and engineering work."
 
 <h1>Work</h1>
 {% if collections.work.length %}
-<ul>
+<ul class="post-list">
   {%- for item in collections.work | reverse %}
-  <li><a href="{{ item.url }}">{{ item.data.title }}</a></li>
+  <li>
+    <time datetime="{{ item.date.toISOString().slice(0, 10) }}">{{ item.date.toISOString().slice(0, 4) }}</time>
+    <a href="{{ item.url }}">{{ item.data.title }}</a>
+    {% if item.data.org %}<small>{{ item.data.org }}</small>{% endif %}
+  </li>
   {%- endfor %}
 </ul>
 {% else %}

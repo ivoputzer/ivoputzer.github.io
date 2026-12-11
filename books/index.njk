@@ -4,11 +4,15 @@ title: Books
 description: "Personal Library"
 ---
 
-<h1>Library</h1>
+<h1>Books</h1>
 {% if collections.books.length %}
-<ul>
+<ul class="post-list">
   {%- for item in collections.books %}
-  <li><a href="{{ item.url }}">{{ item.data.title }}</a></li>
+  <li>
+    {% if item.data.release_year %}<time>{{ item.data.release_year }}</time>{% endif %}
+    <a href="{{ item.url }}">{{ item.data.title }}</a>
+    {% if item.data.authors %}<small>{{ item.data.authors | join(', ') }}</small>{% endif %}
+  </li>
   {%- endfor %}
 </ul>
 {% else %}

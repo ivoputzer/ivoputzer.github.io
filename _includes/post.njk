@@ -4,12 +4,24 @@ layout: base.njk
 <article>
   <div class="post-meta">
     <time datetime="{{ page.date.toISOString().slice(0, 10) }}">{{ page.date.toISOString().slice(0, 10) }}</time>
+    <span> · {{ content | readingTime }} min read</span>
     {% if tags and tags.length %}
       <span> · {{ tags | join(', ') }}</span>
     {% endif %}
   </div>
 
   {{ content | safe }}
+
+  {% if urls and urls.length %}
+  <aside class="post-footer-box" aria-label="Links">
+    <h2>Links</h2>
+    <ul>
+      {% for u in urls %}
+      <li><a href="{{ u }}">{{ u }}</a></li>
+      {% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
 
   <hr>
 
@@ -55,5 +67,13 @@ layout: base.njk
       {% endfor %}
     </ul>
   </aside>
+  {% endif %}
+  {% set prevPost = collections.posts | getPreviousCollectionItem %}
+  {% set nextPost = collections.posts | getNextCollectionItem %}
+  {% if prevPost or nextPost %}
+  <nav class="post-nav" aria-label="Post navigation">
+    {% if prevPost %}<a class="prev" href="{{ prevPost.url }}">← {{ prevPost.data.title }}</a>{% endif %}
+    {% if nextPost %}<a class="next" href="{{ nextPost.url }}">{{ nextPost.data.title }} →</a>{% endif %}
+  </nav>
   {% endif %}
 </article>

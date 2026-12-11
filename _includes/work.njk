@@ -1,0 +1,51 @@
+---
+layout: base.njk
+---
+<article>
+  <div class="post-meta">
+    {% if period %}<span>{{ period }}</span>{% endif %}
+    {% if org %}<span> · {{ org }}</span>{% endif %}
+    {% if tags and tags.length %}
+      <span> · {{ tags | join(', ') }}</span>
+    {% endif %}
+  </div>
+
+  {{ content | safe }}
+
+  {% if urls and urls.length %}
+  <aside class="post-footer-box" aria-label="Links">
+    <h2>Links</h2>
+    <ul>
+      {% for u in urls %}
+      <li><a href="{{ u }}">{{ u }}</a></li>
+      {% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+
+  {% if contributors and contributors.length %}
+  <aside class="post-footer-box" aria-label="Contributors">
+    <h2>With</h2>
+    <ul>
+      {% for person in contributors %}
+      <li>{% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+
+  {% set relatedPosts = collections.posts | bySlugs(related) %}
+  {% if relatedPosts.length %}
+  <aside class="post-footer-box" aria-label="Related posts">
+    <h2>Related Posts</h2>
+    <ul class="post-list">
+      {% for item in relatedPosts %}
+      <li>
+        <time datetime="{{ item.date.toISOString().slice(0, 10) }}">{{ item.date.toISOString().slice(0, 10) }}</time>
+        <a href="{{ item.url }}">{{ item.data.title }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+</article>
