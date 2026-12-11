@@ -1,6 +1,5 @@
 ---
 date: 2026-12-10
-draft: true
 slug: finance-codin-gg
 title: "finance.codin.gg"
 kind: oss
