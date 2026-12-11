@@ -11,7 +11,7 @@ language: "en"
 status: "read"
 draft: false
 tags: software-engineering,craftsmanship
-abstract: "Notes and references for Clean Code by Robert C. Martin (2008), covering software engineering, craftsmanship."
+description: "Notes and references for Clean Code by Robert C. Martin (2008), covering software engineering, craftsmanship."
 ---
 
 # Clean Code

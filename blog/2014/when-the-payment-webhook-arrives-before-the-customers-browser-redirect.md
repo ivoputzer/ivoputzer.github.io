@@ -2,7 +2,7 @@
 date: 2014-02-18
 slug: when-the-payment-webhook-arrives-before-the-customers-browser-redirect
 tags: til,php,payments,webhooks,mysql
-abstract: "Bank webhooks routinely beat the buyer's browser redirect or fire twice on retry. Guard order transitions atomically in MySQL so callbacks stay idempotent."
+description: "Bank webhooks routinely beat the buyer's browser redirect or fire twice on retry. Guard order transitions atomically in MySQL so callbacks stay idempotent."
 related:
   - goodbye-works-on-my-machine-vagrant-and-magento
   - wrapping-up-six-months-from-apprentice-to-production

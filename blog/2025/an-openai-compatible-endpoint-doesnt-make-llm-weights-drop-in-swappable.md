@@ -2,7 +2,7 @@
 date: 2025-11-20
 slug: an-openai-compatible-endpoint-doesnt-make-llm-weights-drop-in-swappable
 tags: ai,llm,testing,evals,architecture,nodejs
-abstract: "A shared /v1/chat/completions endpoint standardizes HTTP transport, not model behavior. Swapping frontier or local LLM weights safely requires task evals."
+description: "A shared /v1/chat/completions endpoint standardizes HTTP transport, not model behavior. Swapping frontier or local LLM weights safely requires task evals."
 related:
   - fine-tuning-a-small-local-model-beats-stuffing-ten-thousand-tokens-into-every-prompt
   - researchers-dont-write-production-software

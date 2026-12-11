@@ -2,7 +2,7 @@
 date: 2013-08-19
 slug: spotting-solid-violations-in-thirty-lines-racing-car-katas
 tags: solid,java,clean-code,kata,apprenticeship
-abstract: "Emily Bache's Racing Car Katas in Java made SOLID stop sounding like scary textbook theory once a 20-line Alarm class refused to be unit-tested cleanly."
+description: "Emily Bache's Racing Car Katas in Java made SOLID stop sounding like scary textbook theory once a 20-line Alarm class refused to be unit-tested cleanly."
 related:
   - what-puzzled-me-about-dont-look-for-things-and-singletons
   - tell-dont-ask-and-my-data-bag-objects

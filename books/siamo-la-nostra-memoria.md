@@ -10,7 +10,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: neuroscience,psychology
-abstract: "Notes and references for Siamo la nostra memoria by Emilio García García (2018), covering neuroscience, psychology."
+description: "Notes and references for Siamo la nostra memoria by Emilio García García (2018), covering neuroscience, psychology."
 ---
 
 # Siamo la nostra memoria

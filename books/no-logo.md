@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: economics,politics,society
-abstract: "Notes and references for No Logo by Naomi Klein (1999), covering economics, politics, society."
+description: "Notes and references for No Logo by Naomi Klein (1999), covering economics, politics, society."
 ---
 
 # No Logo

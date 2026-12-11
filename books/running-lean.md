@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: startups,lean,product-management
-abstract: "Notes and references for Running Lean by Ash Maurya (2012), covering startups, lean, product management."
+description: "Notes and references for Running Lean by Ash Maurya (2012), covering startups, lean, product management."
 ---
 
 # Running Lean

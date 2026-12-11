@@ -2,7 +2,7 @@
 date: 2019-05-20
 slug: agile-venture-bolzano-2019-at-noi-techpark
 tags: agile,xp,community,bolzano
-abstract: "Helping organize Agile Venture Bolzano 2019 at NOI Techpark: 15 speakers on two stages, Vasco Duarte opening, and Paolo handing me the welcome 48 hours out."
+description: "Helping organize Agile Venture Bolzano 2019 at NOI Techpark: 15 speakers on two stages, Vasco Duarte opening, and Paolo handing me the welcome 48 hours out."
 related:
   - agile-venture-bolzano-returns-for-xp-2024
   - fosdem-2018-brussels-notes

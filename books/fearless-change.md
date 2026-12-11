@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: change-management,agile,leadership
-abstract: "Notes and references for Fearless Change by Mary Lynn Manns and Linda Rising (2004)."
+description: "Notes and references for Fearless Change by Mary Lynn Manns and Linda Rising (2004)."
 ---
 
 # Fearless Change

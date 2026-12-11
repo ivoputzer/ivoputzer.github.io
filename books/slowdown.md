@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: economics,sociology,data
-abstract: "Notes and references for Slowdown by Danny Dorling (2020), covering economics, sociology, data."
+description: "Notes and references for Slowdown by Danny Dorling (2020), covering economics, sociology, data."
 ---
 
 # Slowdown

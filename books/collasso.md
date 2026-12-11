@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: history,anthropology,ecology
-abstract: "Notes and references for Collasso by Jared Diamond (2005), covering history, anthropology, ecology."
+description: "Notes and references for Collasso by Jared Diamond (2005), covering history, anthropology, ecology."
 ---
 
 # Collasso

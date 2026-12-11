@@ -2,7 +2,7 @@
 date: 2017-01-19
 slug: what-co-training-clean-code-taught-me
 tags: clean-code,refactoring,javascript,tdd,training
-abstract: "Co-training a two-day JavaScript Clean Code workshop with Pietro Di Bello taught me how TDD frees you from upfront design stress and only sticks by practice."
+description: "Co-training a two-day JavaScript Clean Code workshop with Pietro Di Bello taught me how TDD frees you from upfront design stress and only sticks by practice."
 related:
   - three-laws-of-tdd-and-feeling-slow-on-the-sales-kata
   - walking-into-nested-ifs-in-gilded-rose-without-breaking-anything

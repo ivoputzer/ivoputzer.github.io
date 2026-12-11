@@ -2,7 +2,7 @@
 date: 2026-09-10
 slug: ai-erased-the-false-choice-between-managing-people-and-writing-code
 tags: leadership,management,ai,career,mentoring,xp
-abstract: "Calendar physics used to force senior engineers into hands-off management or isolated IC work. With AI handling mechanical typing, those tracks converge."
+description: "Calendar physics used to force senior engineers into hands-off management or isolated IC work. With AI handling mechanical typing, those tracks converge."
 related:
   - when-writing-code-becomes-cheaper-than-reading-it
   - why-im-moving-to-malta

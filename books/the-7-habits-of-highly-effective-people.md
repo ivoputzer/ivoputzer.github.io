@@ -13,7 +13,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: self-help,productivity,leadership
-abstract: "Notes and references for The 7 Habits of Highly Effective People by Stephen R. Covey and Sean Covey (1989)."
+description: "Notes and references for The 7 Habits of Highly Effective People by Stephen R. Covey and Sean Covey (1989)."
 ---
 
 # The 7 Habits of Highly Effective People

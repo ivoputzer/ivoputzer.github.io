@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,functional-programming
-abstract: "Notes and references for Functional-Light JavaScript by Kyle Simpson (2017), covering javascript, functional programming."
+description: "Notes and references for Functional-Light JavaScript by Kyle Simpson (2017), covering javascript, functional programming."
 ---
 
 # Functional-Light JavaScript

@@ -7,7 +7,7 @@ org: "Cerved"
 period: "2017-06 to 2018-03"
 days: 101
 tags: java,microservices,docker,tdd,ci-cd
-abstract: "Extracted critical subdomains from Cerved's legacy Java monoliths into containerized fat JARs on DC/OS Mesos with central config and outside-in TDD coaching."
+description: "Extracted critical subdomains from Cerved's legacy Java monoliths into containerized fat JARs on DC/OS Mesos with central config and outside-in TDD coaching."
 contributors:
   - name: "Joe Bew"
     url: "https://www.linkedin.com/in/joebew42"

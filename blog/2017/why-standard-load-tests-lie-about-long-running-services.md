@@ -2,7 +2,7 @@
 date: 2017-04-04
 slug: why-standard-load-tests-lie-about-long-running-services
 tags: performance,testing,microservices,nodejs
-abstract: "Benchmarking a multi-second PDF rendering service exposed Artillery's arrivalRate >= 1 floor, leading to a 6-line patch (PR #280) for sub-1 req/s soak tests."
+description: "Benchmarking a multi-second PDF rendering service exposed Artillery's arrivalRate >= 1 floor, leading to a 6-line patch (PR #280) for sub-1 req/s soak tests."
 related:
   - why-i-built-a-60-line-queue-instead-of-giving-node-more-ram
   - why-non-blocking-io-finally-clicked-for-me

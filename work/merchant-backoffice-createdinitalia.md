@@ -6,7 +6,7 @@ kind: client
 org: "CreatedInItalia"
 period: "2013-09 to 2014-01"
 tags: nodejs,java,javascript,rest
-abstract: "Delivered CreatedInItalia's Expo 2015 merchant backoffice using a Node.js proxy over a Java REST backend so UI and domain teams could ship independently."
+description: "Delivered CreatedInItalia's Expo 2015 merchant backoffice using a Node.js proxy over a Java REST backend so UI and domain teams could ship independently."
 contributors:
   - name: "Paolo D'Incau"
     url: "https://www.linkedin.com/in/pdincau"

@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: art,comics,humor
-abstract: "Notes and references for The Never-Ending Search for the Edge of the Universe by Yellow Mushmellow and Frederick Low (2017)."
+description: "Notes and references for The Never-Ending Search for the Edge of the Universe by Yellow Mushmellow and Frederick Low (2017)."
 ---
 
 # The Never-Ending Search for the Edge of the Universe

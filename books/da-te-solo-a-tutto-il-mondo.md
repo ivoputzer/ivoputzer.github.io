@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: anthropology,history,society
-abstract: "Notes and references for Da te solo a tutto il mondo by Jared Diamond (2015), covering anthropology, history, society."
+description: "Notes and references for Da te solo a tutto il mondo by Jared Diamond (2015), covering anthropology, history, society."
 ---
 
 # Da te solo a tutto il mondo

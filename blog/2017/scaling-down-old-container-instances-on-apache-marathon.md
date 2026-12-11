@@ -2,7 +2,7 @@
 date: 2017-08-29
 slug: scaling-down-old-container-instances-on-apache-marathon
 tags: til,mesos,marathon,docker,devops
-abstract: "Apache Marathon defaults to YoungestFirst on scale-down, killing fresh containers first. Set killSelection to OldestFirst to rotate long-running workers."
+description: "Apache Marathon defaults to YoungestFirst on scale-down, killing fresh containers first. Set killSelection to OldestFirst to rotate long-running workers."
 related:
   - why-i-built-a-60-line-queue-instead-of-giving-node-more-ram
   - why-standard-load-tests-lie-about-long-running-services

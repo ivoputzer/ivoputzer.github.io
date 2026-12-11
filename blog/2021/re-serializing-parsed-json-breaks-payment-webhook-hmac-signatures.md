@@ -2,7 +2,7 @@
 date: 2021-09-09
 slug: re-serializing-parsed-json-breaks-payment-webhook-hmac-signatures
 tags: til,security,payments,webhooks,nodejs
-abstract: "Hashing JSON.stringify(req.body) breaks webhook HMAC checks whenever whitespace or key order shifts. Verify the raw Buffer with timingSafeEqual instead."
+description: "Hashing JSON.stringify(req.body) breaks webhook HMAC checks whenever whitespace or key order shifts. Verify the raw Buffer with timingSafeEqual instead."
 related:
   - handing-over-coinbase-pro-and-building-a-slimmer-exchange-client
   - concatenating-readable-streams-sequentially-in-nodejs

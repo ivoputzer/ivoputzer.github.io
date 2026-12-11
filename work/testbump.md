@@ -6,7 +6,7 @@ kind: oss
 org: "Open Source (@ivoputzer)"
 period: "2026-05 to present"
 tags: nodejs,semver,testing,ci-cd,automation
-abstract: "Contract-driven CI versioning tool that computes honest SemVer bumps automatically by running the previous release's unmodified test suite against new code."
+description: "Contract-driven CI versioning tool that computes honest SemVer bumps automatically by running the previous release's unmodified test suite against new code."
 urls:
   - https://github.com/ivoputzer/testbump
   - https://www.npmjs.com/package/testbump

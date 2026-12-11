@@ -6,7 +6,7 @@ kind: oss
 org: "Open Source (@ivoputzer)"
 period: "2025-07 to present"
 tags: nodejs,v8,testing,performance,zero-dependencies
-abstract: "Zero-dependency Node.js test runner built on V8 async generators with O(1) memory, lexical try/finally teardown, worker threads, and 35x-40x speedups."
+description: "Zero-dependency Node.js test runner built on V8 async generators with O(1) memory, lexical try/finally teardown, worker threads, and 35x-40x speedups."
 urls:
   - https://github.com/ivoputzer/yieldx-node
   - https://www.npmjs.com/package/yieldx

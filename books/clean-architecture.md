@@ -11,7 +11,7 @@ language: "en"
 status: "read"
 draft: false
 tags: software-architecture,software-engineering
-abstract: "Reading notes, metadata, and blog references for Clean Architecture by Robert C. Martin (2017)."
+description: "Reading notes, metadata, and blog references for Clean Architecture by Robert C. Martin (2017)."
 ---
 
 # Clean Architecture

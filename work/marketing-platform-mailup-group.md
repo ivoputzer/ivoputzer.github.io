@@ -7,7 +7,7 @@ org: "MailUp Group"
 period: "2019-04 to 2019-11"
 days: 70
 tags: react,javascript,tdd,ci-cd
-abstract: "Replaced MailUp Group's legacy AngularJS app with modular React SPAs, a nested boolean segmentation builder, analytics views, and Jest/Cypress test suites."
+description: "Replaced MailUp Group's legacy AngularJS app with modular React SPAs, a nested boolean segmentation builder, analytics views, and Jest/Cypress test suites."
 contributors:
   - name: "Andrea Bergamini"
   - name: "Marco Abbiati"

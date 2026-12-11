@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: remote-work,work-culture,management
-abstract: "Notes and references for Remote by Jason Fried and David Heinemeier Hansson (2013), covering remote work and work culture."
+description: "Notes and references for Remote by Jason Fried and David Heinemeier Hansson (2013), covering remote work and work culture."
 ---
 
 # Remote

@@ -10,7 +10,7 @@ language: "en"
 status: "read"
 draft: false
 tags: psychology,behavioral-economics
-abstract: "Notes and references for Thinking, Fast and Slow by Daniel Kahneman (2011), covering psychology, behavioral economics."
+description: "Notes and references for Thinking, Fast and Slow by Daniel Kahneman (2011), covering psychology, behavioral economics."
 ---
 
 # Thinking, Fast and Slow

@@ -2,7 +2,7 @@
 date: 2013-12-18
 slug: goodbye-works-on-my-machine-vagrant-and-magento
 tags: vagrant,php,magento,payments,devops
-abstract: "Moving from WordPress plugins to an undocumented Magento payment gateway, kept sane by Vagrant boxes, AWS staging replicas, and pre-kickoff traffic spikes."
+description: "Moving from WordPress plugins to an undocumented Magento payment gateway, kept sane by Vagrant boxes, AWS staging replicas, and pre-kickoff traffic spikes."
 related:
   - surviving-starway-to-orione-vagrant-and-four-languages
   - when-one-mysql-node-isnt-enough-aws-rds-aggregations

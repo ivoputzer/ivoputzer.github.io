@@ -7,7 +7,7 @@ org: "MailUp Group"
 period: "2019-07 to 2020-02"
 days: 31
 tags: javascript,react,nodejs,aws
-abstract: "Bootstrapped a React routing and test-case web app for MailUp Group with automated AWS S3 deployments, a local Express.js mock API, and modular UI controls."
+description: "Bootstrapped a React routing and test-case web app for MailUp Group with automated AWS S3 deployments, a local Express.js mock API, and modular UI controls."
 contributors:
   - name: "Andrea Bergamini"
   - name: "Manuel Grimaldi"

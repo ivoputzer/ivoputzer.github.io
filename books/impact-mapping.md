@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: product-management,agile
-abstract: "Notes and references for Impact Mapping by Gojko Adzic (2012), covering product management, agile."
+description: "Notes and references for Impact Mapping by Gojko Adzic (2012), covering product management, agile."
 ---
 
 # Impact Mapping

@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,programming
-abstract: "Notes and references for You Don't Know JS: ES6 & Beyond by Kyle Simpson (2015), covering javascript, programming."
+description: "Notes and references for You Don't Know JS: ES6 & Beyond by Kyle Simpson (2015), covering javascript, programming."
 ---
 
 # You Don't Know JS: ES6 & Beyond

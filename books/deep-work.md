@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: productivity,focus
-abstract: "Notes and references for Deep Work by Cal Newport (2016), covering productivity, focus."
+description: "Notes and references for Deep Work by Cal Newport (2016), covering productivity, focus."
 ---
 
 # Deep Work

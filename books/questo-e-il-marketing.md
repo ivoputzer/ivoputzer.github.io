@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: marketing,business
-abstract: "Notes and references for Questo è il marketing by Seth Godin (2018), covering marketing, business."
+description: "Notes and references for Questo è il marketing by Seth Godin (2018), covering marketing, business."
 ---
 
 # Questo è il marketing

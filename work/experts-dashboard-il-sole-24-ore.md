@@ -7,7 +7,7 @@ org: "Il Sole 24 Ore"
 period: "2022-01 to 2022-04"
 days: 56
 tags: typescript,aws,event-driven
-abstract: "Built TypeScript editorial workflows on an AWS event-driven backoffice for Il Sole 24 Ore, helping editors and experts review, validate, and publish content."
+description: "Built TypeScript editorial workflows on an AWS event-driven backoffice for Il Sole 24 Ore, helping editors and experts review, validate, and publish content."
 related:
   - why-move-fast-and-break-things-fails-in-enterprise-systems
   - why-i-left-a-scaling-company-to-build-codin-gg

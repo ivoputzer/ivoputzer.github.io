@@ -2,7 +2,7 @@
 date: 2014-05-14
 slug: detaching-from-a-shared-tmate-session-without-killing-your-pairs-terminal
 tags: til,tmate,tmux,pairing
-abstract: "Typing exit inside a shared tmate pane kills the shell for both developers. Detach with Ctrl-b d and share the read-only SSH token via tmate show-messages."
+description: "Typing exit inside a shared tmate pane kills the shell for both developers. Detach with Ctrl-b d and share the read-only SSH token via tmate show-messages."
 related:
   - remote-pair-programming-over-tmate
   - git-add-p-saved-me-from-committing-my-debug-junk

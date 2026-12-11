@@ -2,7 +2,7 @@
 date: 2013-08-09
 slug: git-add-p-saved-me-from-committing-my-debug-junk
 tags: til,git,pairing,cli
-abstract: "Running git add . stages leftover debug printouts alongside real changes. Use git add -p to step through hunks interactively and stage, skip, or split edits."
+description: "Running git add . stages leftover debug printouts alongside real changes. Use git add -p to step through hunks interactively and stage, skip, or split edits."
 related:
   - surviving-starway-to-orione-vagrant-and-four-languages
   - git-bisect-run-hunts-down-regressions-automatically

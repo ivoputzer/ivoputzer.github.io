@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: blockchain,ethereum,solidity
-abstract: "Notes and references for Solidity Programming Essentials by Ritesh Modi (2018), covering blockchain, ethereum, solidity."
+description: "Notes and references for Solidity Programming Essentials by Ritesh Modi (2018), covering blockchain, ethereum, solidity."
 ---
 
 # Solidity Programming Essentials

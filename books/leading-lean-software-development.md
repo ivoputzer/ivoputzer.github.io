@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: lean,agile,leadership
-abstract: "Notes and references for Leading Lean Software Development by Mary Poppendieck and Tom Poppendieck (2009)."
+description: "Notes and references for Leading Lean Software Development by Mary Poppendieck and Tom Poppendieck (2009)."
 ---
 
 # Leading Lean Software Development

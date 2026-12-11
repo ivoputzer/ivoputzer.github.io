@@ -6,7 +6,7 @@ kind: oss
 org: "Open Source (@ivoputzer)"
 period: "2018-06 to 2019-01"
 tags: nodejs,crypto,fintech,api,zero-dependencies
-abstract: "Zero-dependency Node.js REST client for Coinbase Pro built on native modules, paired with coinbase-pro-feed for standard Readable stream WebSocket market data."
+description: "Zero-dependency Node.js REST client for Coinbase Pro built on native modules, paired with coinbase-pro-feed for standard Readable stream WebSocket market data."
 urls:
   - https://github.com/ivoputzer/coinbase-pro-api
   - https://www.npmjs.com/package/coinbase-pro-api

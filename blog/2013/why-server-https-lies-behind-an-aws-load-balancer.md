@@ -2,7 +2,7 @@
 date: 2013-11-27
 slug: why-server-https-lies-behind-an-aws-load-balancer
 tags: til,php,aws,http,ssl
-abstract: "$_SERVER['HTTPS'] stays empty when an AWS Elastic Load Balancer terminates SSL upstream. Check HTTP_X_FORWARDED_PROTO behind trusted proxies to stop loops."
+description: "$_SERVER['HTTPS'] stays empty when an AWS Elastic Load Balancer terminates SSL upstream. Check HTTP_X_FORWARDED_PROTO behind trusted proxies to stop loops."
 related:
   - goodbye-works-on-my-machine-vagrant-and-magento
   - wait-why-put-a-nodejs-proxy-in-front-of-a-java-api

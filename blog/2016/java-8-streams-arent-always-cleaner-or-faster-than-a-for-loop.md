@@ -2,7 +2,7 @@
 date: 2016-07-14
 slug: java-8-streams-arent-always-cleaner-or-faster-than-a-for-loop
 tags: til,java,performance,algorithms
-abstract: "Java 8 streams inside tight graph loops add allocation pressure and noisy lambda stack traces. Use streams for transforms and plain for loops in hot paths."
+description: "Java 8 streams inside tight graph loops add allocation pressure and noisy lambda stack traces. Use streams for transforms and plain for loops in hot paths."
 related:
   - jerseytest-reboots-your-server-before-every-single-test
   - why-i-built-a-60-line-queue-instead-of-giving-node-more-ram

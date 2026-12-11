@@ -2,7 +2,7 @@
 date: 2013-09-04
 slug: walking-into-nested-ifs-in-gilded-rose-without-breaking-anything
 tags: refactoring,java,legacy-code,kata,apprenticeship
-abstract: "Fighting the urge to delete Gilded Rose and rewrite it from scratch, using coverage and ugly characterization tests to untangle nested conditionals safely."
+description: "Fighting the urge to delete Gilded Rose and rewrite it from scratch, using coverage and ugly characterization tests to untangle nested conditionals safely."
 related:
   - spotting-solid-violations-in-thirty-lines-racing-car-katas
   - mocks-arent-stubs-and-why-integrated-tests-tripped-me-up

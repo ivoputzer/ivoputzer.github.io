@@ -2,7 +2,7 @@
 date: 2018-02-08
 slug: fosdem-2018-brussels-notes
 tags: fosdem,opensource,javascript,iot,testing,security
-abstract: "Back at FOSDEM in Brussels: Java testing pipelines, Terra Bruciata, Matrix, Inside Monero, IoT.js on JerryScript, and JavaScript rooms across ULB Solbosch."
+description: "Back at FOSDEM in Brussels: Java testing pipelines, Terra Bruciata, Matrix, Inside Monero, IoT.js on JerryScript, and JavaScript rooms across ULB Solbosch."
 related:
   - fosdem-2015-brussels-notes
   - fosdem-2020-twenty-years-of-open-source

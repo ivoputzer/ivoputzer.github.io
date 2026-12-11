@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: ai,machine-learning,neural-networks
-abstract: "Notes and references for Neural Networks and Deep Learning by Pat Nakamoto (2017), covering ai and machine learning."
+description: "Notes and references for Neural Networks and Deep Learning by Pat Nakamoto (2017), covering ai and machine learning."
 ---
 
 # Neural Networks and Deep Learning

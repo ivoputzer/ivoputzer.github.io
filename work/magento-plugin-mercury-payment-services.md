@@ -6,7 +6,7 @@ kind: client
 org: "Mercury Payment Services"
 period: "2013-09 to 2014-04"
 tags: php,magento,aws,vagrant,payments
-abstract: "Built a PHP Magento payment plugin for SkyOnline linking Sky's accounting with SETEFI's gateway, validated on Vagrant and AWS replicas under live match load."
+description: "Built a PHP Magento payment plugin for SkyOnline linking Sky's accounting with SETEFI's gateway, validated on Vagrant and AWS replicas under live match load."
 contributors:
   - name: "Paolo D'Incau"
     url: "https://www.linkedin.com/in/pdincau"

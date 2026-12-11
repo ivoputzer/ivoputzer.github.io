@@ -2,7 +2,7 @@
 date: 2024-07-18
 slug: isolating-concurrent-console-logs-across-await-with-asynclocalstorage
 tags: til,nodejs,javascript,concurrency
-abstract: "A file-scoped array breaks across await when async tasks interleave. AsyncLocalStorage isolates per-task state like console.log buffers without passing context."
+description: "A file-scoped array breaks across await when async tasks interleave. AsyncLocalStorage isolates per-task state like console.log buffers without passing context."
 related:
   - how-do-you-tdd-a-test-runner
   - yieldx-building-an-o1-memory-test-runner-on-v8-async-generators

@@ -7,7 +7,7 @@ org: "Alperia"
 period: "2018-03 to 2018-11"
 days: 80
 tags: java,spring,microservices,docker,pair-programming
-abstract: "Evolved Alperia Fiber's Spring Boot B2B operations platform in Bolzano, adding an M2M partner order microservice, pair programming, and Event Storming."
+description: "Evolved Alperia Fiber's Spring Boot B2B operations platform in Bolzano, adding an M2M partner order microservice, pair programming, and Event Storming."
 contributors:
   - name: "Alessio Coser"
     url: "https://www.linkedin.com/in/alessiocoser/"

@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: startups,business,technology
-abstract: "Notes and references for Zero to One by Peter Thiel and Blake Masters (2014), covering startups, business, technology."
+description: "Notes and references for Zero to One by Peter Thiel and Blake Masters (2014), covering startups, business, technology."
 ---
 
 # Zero to One

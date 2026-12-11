@@ -2,7 +2,7 @@
 date: 2024-03-14
 slug: researchers-dont-write-production-software
 tags: ai,nodejs,python,architecture
-abstract: "Trying to run local models from Node.js exposes ML's packaging gap: fragile Python environments, mlx-lm flag hunting, and spawning child processes over stdout."
+description: "Trying to run local models from Node.js exposes ML's packaging gap: fragile Python environments, mlx-lm flag hunting, and spawning child processes over stdout."
 related:
   - fine-tuning-a-small-local-model-beats-stuffing-ten-thousand-tokens-into-every-prompt
   - an-openai-compatible-endpoint-doesnt-make-llm-weights-drop-in-swappable

@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: humor,satire
-abstract: "Notes and references for The Ladybird Book of Dating by Jason Hazeley and Joel Morris (2015)."
+description: "Notes and references for The Ladybird Book of Dating by Jason Hazeley and Joel Morris (2015)."
 ---
 
 # The Ladybird Book of Dating

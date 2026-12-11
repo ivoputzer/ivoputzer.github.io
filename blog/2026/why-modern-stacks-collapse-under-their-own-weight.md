@@ -2,7 +2,7 @@
 date: 2026-03-19
 slug: why-modern-stacks-collapse-under-their-own-weight
 tags: architecture,dependencies,minimalism,nodejs,craft
-abstract: "Every npm install feels like free speed on day one until transitive CVEs and breaking upgrades stall delivery. Why minimal primitives outlast heavy stacks."
+description: "Every npm install feels like free speed on day one until transitive CVEs and breaking upgrades stall delivery. Why minimal primitives outlast heavy stacks."
 related:
   - forty-nine-lines-that-act-like-an-http-server
   - skip-the-string-calculator-kata-practice-on-real-primitives

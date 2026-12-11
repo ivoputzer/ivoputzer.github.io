@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: agile,scrum,management
-abstract: "Notes and references for Essential Scrum by Kenneth S. Rubin (2012), covering agile, scrum, management."
+description: "Notes and references for Essential Scrum by Kenneth S. Rubin (2012), covering agile, scrum, management."
 ---
 
 # Essential Scrum

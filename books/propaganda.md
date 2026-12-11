@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: sociology,psychology,media
-abstract: "Notes and references for Propaganda by Edward Bernays (1928), covering sociology, psychology, media."
+description: "Notes and references for Propaganda by Edward Bernays (1928), covering sociology, psychology, media."
 ---
 
 # Propaganda

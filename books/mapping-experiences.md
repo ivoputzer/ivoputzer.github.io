@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: ux,product-design,strategy
-abstract: "Notes and references for Mapping Experiences by Jim Kalbach (2016), covering ux, product design, strategy."
+description: "Notes and references for Mapping Experiences by Jim Kalbach (2016), covering ux, product design, strategy."
 ---
 
 # Mapping Experiences

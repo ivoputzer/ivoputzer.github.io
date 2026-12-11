@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: business,startups,strategy
-abstract: "Notes and references for Business Model Generation by Alexander Osterwalder and Yves Pigneur (2010)."
+description: "Notes and references for Business Model Generation by Alexander Osterwalder and Yves Pigneur (2010)."
 ---
 
 # Business Model Generation

@@ -2,7 +2,7 @@
 date: 2017-06-29
 slug: piping-test-files-into-xargs-p-gives-you-process-isolated-parallelism
 tags: til,unix,nodejs,testing,cli
-abstract: "Skip custom JS worker pools for test suites: find -print0 | xargs -0 -n 1 -P 4 node runs files across isolated OS processes and fails CI on non-zero exits."
+description: "Skip custom JS worker pools for test suites: find -print0 | xargs -0 -n 1 -P 4 node runs files across isolated OS processes and fails CI on non-zero exits."
 related:
   - how-do-you-tdd-a-test-runner
   - git-bisect-run-hunts-down-regressions-automatically

@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: blockchain,ethereum,crypto
-abstract: "Notes and references for Mastering Ethereum by Andreas M. Antonopoulos and Gavin Wood (2018)."
+description: "Notes and references for Mastering Ethereum by Andreas M. Antonopoulos and Gavin Wood (2018)."
 ---
 
 # Mastering Ethereum

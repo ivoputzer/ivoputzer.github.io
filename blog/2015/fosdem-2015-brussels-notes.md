@@ -2,7 +2,7 @@
 date: 2015-02-09
 slug: fosdem-2015-brussels-notes
 tags: fosdem,opensource,community,php,webrtc
-abstract: "My first FOSDEM at ULB Solbosch in Brussels: a 51KB C web server, Python WebRTC signaling, the ElePHPant in the room, Delirium Café, and laptop stickers."
+description: "My first FOSDEM at ULB Solbosch in Brussels: a 51KB C web server, Python WebRTC signaling, the ElePHPant in the room, Delirium Café, and laptop stickers."
 related:
   - fosdem-2018-brussels-notes
   - fosdem-2020-twenty-years-of-open-source

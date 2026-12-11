@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,programming
-abstract: "Notes and references for Effective JavaScript by David Herman (2012), covering javascript, programming."
+description: "Notes and references for Effective JavaScript by David Herman (2012), covering javascript, programming."
 ---
 
 # Effective JavaScript

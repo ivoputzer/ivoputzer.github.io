@@ -2,7 +2,7 @@
 date: 2026-07-09
 slug: when-writing-code-becomes-cheaper-than-reading-it
 tags: ai,code-review,leadership,architecture,flow
-abstract: "Generating a 600-line PR now takes seconds; verifying its failure modes still takes an hour. How zero-cost code generation turns code review into a bottleneck."
+description: "Generating a 600-line PR now takes seconds; verifying its failure modes still takes an hour. How zero-cost code generation turns code review into a bottleneck."
 related:
   - ai-pulls-your-codebase-toward-the-average
   - why-move-fast-and-break-things-fails-in-enterprise-systems

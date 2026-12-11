@@ -12,7 +12,7 @@ language: "en"
 status: "wishlist"
 draft: true
 tags: organizations,software-architecture,management
-abstract: "Reading notes, metadata, and blog references for Team Topologies by Matthew Skelton and Manuel Pais (2019)."
+description: "Reading notes, metadata, and blog references for Team Topologies by Matthew Skelton and Manuel Pais (2019)."
 ---
 
 # Team Topologies

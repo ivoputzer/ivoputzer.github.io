@@ -6,7 +6,7 @@ kind: client
 org: "Soundreef"
 period: "2014-06 to 2014-09"
 tags: mysql,aws,php,performance
-abstract: "Checkpointed Soundreef's destructive PHP and MySQL royalty pipeline across AWS RDS snapshot clones, verifying millions of payouts on a hard deadline."
+description: "Checkpointed Soundreef's destructive PHP and MySQL royalty pipeline across AWS RDS snapshot clones, verifying millions of payouts on a hard deadline."
 contributors:
   - name: "Christian Fei"
     url: "https://www.linkedin.com/in/christian-fei"

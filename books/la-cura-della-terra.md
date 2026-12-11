@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: nature,permaculture,lifestyle
-abstract: "Notes and references for La cura della terra by Francesca Della Giovampaola (2023), covering nature and permaculture."
+description: "Notes and references for La cura della terra by Francesca Della Giovampaola (2023), covering nature and permaculture."
 ---
 
 # La cura della terra

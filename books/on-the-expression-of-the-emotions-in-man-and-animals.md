@@ -9,7 +9,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: biology,psychology,classic
-abstract: "Notes and references for On the Expression of the Emotions in Man and Animals by Charles Darwin (1872)."
+description: "Notes and references for On the Expression of the Emotions in Man and Animals by Charles Darwin (1872)."
 ---
 
 # On the Expression of the Emotions in Man and Animals

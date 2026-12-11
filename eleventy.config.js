@@ -18,7 +18,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addShortcode('year', () => new Date().getFullYear())
 
   eleventyConfig.addShortcode('jsonld', function () {
-    const { page, site, title, abstract, description, tags } = this.ctx
+    const { page, site, title, description, tags } = this.ctx
     let schema
     if (page.url === '/' || page.url === '/whoami/') {
       schema = {
@@ -36,7 +36,7 @@ export default function (eleventyConfig) {
         '@context': 'https://schema.org',
         '@type': 'BlogPosting',
         headline: title,
-        description: description || abstract || site.description,
+        description: description || site.description,
         datePublished: page.date.toISOString(),
         url: `${site.url}${page.url}`,
         inLanguage: 'en',

@@ -12,7 +12,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: reference,dictionary
-abstract: "Notes and references for il Ragazzini/Biagi concise by Giuseppe Ragazzini and Adele Biagi (2010)."
+description: "Notes and references for il Ragazzini/Biagi concise by Giuseppe Ragazzini and Adele Biagi (2010)."
 ---
 
 # il Ragazzini/Biagi concise

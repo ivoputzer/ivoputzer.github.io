@@ -10,7 +10,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: psychology,self-help,humor
-abstract: "Notes and references for Come smettere di farsi le seghe mentali e godersi la vita by Giulio Cesare Giacobbe (2003)."
+description: "Notes and references for Come smettere di farsi le seghe mentali e godersi la vita by Giulio Cesare Giacobbe (2003)."
 ---
 
 # Come smettere di farsi le seghe mentali e godersi la vita

@@ -2,7 +2,7 @@
 date: 2026-12-01
 slug: i-lost-my-domain-reclaimed-my-archive-and-moved-back-to-gh-pages
 tags: meta,writing,markdown,github-pages
-abstract: "After letting ivoputzer.blog expire into squatter hands, I moved back to plain Markdown on GitHub Pages and published a decade of private engineering notes."
+description: "After letting ivoputzer.blog expire into squatter hands, I moved back to plain Markdown on GitHub Pages and published a decade of private engineering notes."
 related:
   - why-im-moving-to-malta
   - why-modern-stacks-collapse-under-their-own-weight

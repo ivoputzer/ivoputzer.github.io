@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: technology,society,economics
-abstract: "Notes and references for The Age of Surveillance Capitalism by Shoshana Zuboff (2019)."
+description: "Notes and references for The Age of Surveillance Capitalism by Shoshana Zuboff (2019)."
 ---
 
 # The Age of Surveillance Capitalism

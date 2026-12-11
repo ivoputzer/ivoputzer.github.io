@@ -2,7 +2,7 @@
 date: 2023-08-17
 slug: pull-based-work-stealing-across-node-worker-threads
 tags: til,nodejs,concurrency,performance
-abstract: "Static array chunking leaves worker_threads idle when one job runs slow. Let persistent workers pull tasks over parentPort, and know when cluster fits better."
+description: "Static array chunking leaves worker_threads idle when one job runs slow. Let persistent workers pull tasks over parentPort, and know when cluster fits better."
 related:
   - piping-test-files-into-xargs-p-gives-you-process-isolated-parallelism
   - why-i-built-a-60-line-queue-instead-of-giving-node-more-ram

@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: organizations,management,leadership
-abstract: "Notes and references for Reinventing Organizations by Frederic Laloux (2016), covering organizations and management."
+description: "Notes and references for Reinventing Organizations by Frederic Laloux (2016), covering organizations and management."
 ---
 
 # Reinventing Organizations

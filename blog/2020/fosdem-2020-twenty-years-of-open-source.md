@@ -2,7 +2,7 @@
 date: 2020-02-10
 slug: fosdem-2020-twenty-years-of-open-source
 tags: fosdem,opensource,javascript,nodejs,networking,community
-abstract: "FOSDEM's 20th anniversary in Brussels: HTTP/3, Tor, WebThings, and the JavaScript devroom before getting knocked out sick, plus the annual sticker heist."
+description: "FOSDEM's 20th anniversary in Brussels: HTTP/3, Tor, WebThings, and the JavaScript devroom before getting knocked out sick, plus the annual sticker heist."
 related:
   - fosdem-2018-brussels-notes
   - fosdem-2015-brussels-notes

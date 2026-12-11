@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: devops,infrastructure
-abstract: "Notes and references for Ansible for DevOps by Jeff Geerling (2015), covering devops, infrastructure."
+description: "Notes and references for Ansible for DevOps by Jeff Geerling (2015), covering devops, infrastructure."
 ---
 
 # Ansible for DevOps

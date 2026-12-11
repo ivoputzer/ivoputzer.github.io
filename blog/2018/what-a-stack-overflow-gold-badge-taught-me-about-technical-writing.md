@@ -2,7 +2,7 @@
 date: 2018-02-19
 slug: what-a-stack-overflow-gold-badge-taught-me-about-technical-writing
 tags: writing,javascript,stackoverflow,craft
-abstract: "Hitting 100 upvotes and a Great Answer gold badge on a 12-line JavaScript Stack Overflow post (#38530325) showed me why clear, edge-case-aware docs win."
+description: "Hitting 100 upvotes and a Great Answer gold badge on a 12-line JavaScript Stack Overflow post (#38530325) showed me why clear, edge-case-aware docs win."
 related:
   - my-first-commit-to-nodejs-core-was-a-typo-fix
   - what-co-training-clean-code-taught-me

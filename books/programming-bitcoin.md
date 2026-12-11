@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: bitcoin,crypto,programming
-abstract: "Notes and references for Programming Bitcoin by Jimmy Song (2019), covering bitcoin, crypto, programming."
+description: "Notes and references for Programming Bitcoin by Jimmy Song (2019), covering bitcoin, crypto, programming."
 ---
 
 # Programming Bitcoin

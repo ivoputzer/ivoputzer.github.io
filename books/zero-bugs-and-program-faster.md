@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: programming,software-engineering
-abstract: "Notes and references for Zero Bugs and Program Faster by Kate Thompson (2015), covering programming, software engineering."
+description: "Notes and references for Zero Bugs and Program Faster by Kate Thompson (2015), covering programming, software engineering."
 ---
 
 # Zero Bugs and Program Faster

@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: web-development,graphql,apis
-abstract: "Notes and references for Learning GraphQL by Eve Porcello and Alex Banks (2018), covering web development, graphql, apis."
+description: "Notes and references for Learning GraphQL by Eve Porcello and Alex Banks (2018), covering web development, graphql, apis."
 ---
 
 # Learning GraphQL

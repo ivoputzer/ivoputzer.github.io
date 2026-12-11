@@ -2,7 +2,7 @@
 date: 2026-01-22
 slug: what-happens-when-ai-tokens-stop-being-subsidized
 tags: ai,architecture,lock-in,economics,local-ai
-abstract: "Wiring core workflows straight into hosted LLM SDKs assumes subsidized tokens last forever. Isolate AI vendors behind domain ports before unit economics flip."
+description: "Wiring core workflows straight into hosted LLM SDKs assumes subsidized tokens last forever. Isolate AI vendors behind domain ports before unit economics flip."
 related:
   - hexagonal-architecture-keeping-the-framework-out-of-the-middle
   - researchers-dont-write-production-software

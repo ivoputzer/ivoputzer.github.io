@@ -13,7 +13,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,programming
-abstract: "Notes and references for Secrets of the JavaScript Ninja by John Resig, Bear Bibeault, and Josip Maras (2016)."
+description: "Notes and references for Secrets of the JavaScript Ninja by John Resig, Bear Bibeault, and Josip Maras (2016)."
 ---
 
 # Secrets of the JavaScript Ninja

@@ -7,7 +7,7 @@ org: "Yonderbound"
 period: "2015-09 to 2016-04"
 days: 89
 tags: java,angularjs,javascript,aws
-abstract: "Maintained and evolved Yonderbound's social travel-planning and booking platform across multiple AngularJS web apps backed by Java REST APIs hosted on AWS."
+description: "Maintained and evolved Yonderbound's social travel-planning and booking platform across multiple AngularJS web apps backed by Java REST APIs hosted on AWS."
 contributors:
   - name: "Barbara Biffi"
     url: "https://www.linkedin.com/in/barbara-biffi"

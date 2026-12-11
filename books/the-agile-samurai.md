@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: agile,software-engineering
-abstract: "Notes and references for The Agile Samurai by Jonathan Rasmusson (2010), covering agile, software engineering."
+description: "Notes and references for The Agile Samurai by Jonathan Rasmusson (2010), covering agile, software engineering."
 ---
 
 # The Agile Samurai

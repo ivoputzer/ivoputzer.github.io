@@ -2,7 +2,7 @@
 date: 2026-11-26
 slug: why-im-moving-to-malta
 tags: malta,career,codingg,ai,crypto,nodejs
-abstract: "After four independent years building codin.gg, local MLX bindings, and solar battery tools, why I am relocating to Malta in 2027 and joining a team again."
+description: "After four independent years building codin.gg, local MLX bindings, and solar battery tools, why I am relocating to Malta in 2027 and joining a team again."
 related:
   - why-i-left-a-scaling-company-to-build-codin-gg
   - handing-over-coinbase-pro-and-building-a-slimmer-exchange-client

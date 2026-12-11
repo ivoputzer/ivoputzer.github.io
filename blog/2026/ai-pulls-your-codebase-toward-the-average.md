@@ -2,7 +2,7 @@
 date: 2026-09-03
 slug: ai-pulls-your-codebase-toward-the-average
 tags: ai,architecture,clean-code,tdd,craft
-abstract: "AI coding assistants let one engineer recreate a 15-person mess at 10x speed. Why models default to heavy boilerplate, and how strict invariants keep control."
+description: "AI coding assistants let one engineer recreate a 15-person mess at 10x speed. Why models default to heavy boilerplate, and how strict invariants keep control."
 related:
   - when-writing-code-becomes-cheaper-than-reading-it
   - why-move-fast-and-break-things-fails-in-enterprise-systems

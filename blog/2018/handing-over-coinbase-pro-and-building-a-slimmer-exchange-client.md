@@ -2,7 +2,7 @@
 date: 2018-12-18
 slug: handing-over-coinbase-pro-and-building-a-slimmer-exchange-client
 tags: nodejs,fintech,crypto,api,streams
-abstract: "When Coinbase and npm support asked for the coinbase-pro package name, I handed it over and split my zero-dependency client into REST and stream modules."
+description: "When Coinbase and npm support asked for the coinbase-pro package name, I handed it over and split my zero-dependency client into REST and stream modules."
 related:
   - forty-nine-lines-that-act-like-an-http-server
   - why-i-built-a-60-line-queue-instead-of-giving-node-more-ram

@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: personal-finance,psychology
-abstract: "Notes and references for The Psychology of Money by Morgan Housel (2020), covering personal finance, psychology."
+description: "Notes and references for The Psychology of Money by Morgan Housel (2020), covering personal finance, psychology."
 ---
 
 # The Psychology of Money

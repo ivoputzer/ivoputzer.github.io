@@ -2,7 +2,7 @@
 date: 2014-11-20
 slug: why-mysql-utf8-silently-truncates-four-byte-characters
 tags: til,mysql,databases,unicode
-abstract: "MySQL's utf8 charset stops at three bytes and truncates or rejects four-byte Unicode and emoji. Switch tables, columns, and client handshakes to utf8mb4."
+description: "MySQL's utf8 charset stops at three bytes and truncates or rejects four-byte Unicode and emoji. Switch tables, columns, and client handshakes to utf8mb4."
 related:
   - when-one-mysql-node-isnt-enough-aws-rds-aggregations
   - goodbye-works-on-my-machine-vagrant-and-magento

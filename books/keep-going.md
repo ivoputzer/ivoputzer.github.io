@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: creativity,productivity
-abstract: "Notes and references for Keep Going by Austin Kleon (2019), covering creativity, productivity."
+description: "Notes and references for Keep Going by Austin Kleon (2019), covering creativity, productivity."
 ---
 
 # Keep Going

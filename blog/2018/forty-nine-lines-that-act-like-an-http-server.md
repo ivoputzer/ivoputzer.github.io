@@ -2,7 +2,7 @@
 date: 2018-08-29
 slug: forty-nine-lines-that-act-like-an-http-server
 tags: nodejs,websockets,minimalism
-abstract: "Why ivoputzer/wss wraps ws and Node's http/https modules in 49 lines so spinning up a WebSocket server with TLS and 426 fallback feels like http.createServer."
+description: "Why ivoputzer/wss wraps ws and Node's http/https modules in 49 lines so spinning up a WebSocket server with TLS and 426 fallback feels like http.createServer."
 related:
   - why-i-built-a-60-line-queue-instead-of-giving-node-more-ram
   - handing-over-coinbase-pro-and-building-a-slimmer-exchange-client

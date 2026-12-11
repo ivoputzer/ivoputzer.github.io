@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: go,programming
-abstract: "Notes and references for The Go Programming Language by Alan A. A. Donovan and Brian W. Kernighan (2015)."
+description: "Notes and references for The Go Programming Language by Alan A. A. Donovan and Brian W. Kernighan (2015)."
 ---
 
 # The Go Programming Language

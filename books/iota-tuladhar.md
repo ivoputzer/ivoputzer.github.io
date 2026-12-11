@@ -9,7 +9,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: crypto,iota
-abstract: "Reading notes, metadata, and blog references for iota by Siddartha Tuladhar (2018) on crypto."
+description: "Reading notes, metadata, and blog references for iota by Siddartha Tuladhar (2018) on crypto."
 ---
 
 # iota

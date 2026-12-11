@@ -6,7 +6,7 @@ kind: oss
 org: "Open Source (@ivoputzer)"
 period: "2026-04 to 2026-05"
 tags: nodejs,c,swift,mlx,local-ai
-abstract: "Direct C Node-API bridge to Apple's mlx-swift for native local LLM inference in Node.js with streaming tool calls, explicit using teardown, and zero Python."
+description: "Direct C Node-API bridge to Apple's mlx-swift for native local LLM inference in Node.js with streaming tool calls, explicit using teardown, and zero Python."
 urls:
   - https://github.com/ivoputzer/mlx-node
 related:

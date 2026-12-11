@@ -2,7 +2,7 @@
 date: 2013-12-03
 slug: wrapping-up-six-months-from-apprentice-to-production
 tags: apprenticeship,xp,systems,career
-abstract: "Six months at XPeppers: signing a full-time contract, renting an apartment in Trento, and reading Release It! right as real production traffic hits."
+description: "Six months at XPeppers: signing a full-time contract, renting an apartment in Trento, and reading Release It! right as real production traffic hits."
 related:
   - hello-world-and-why-i-started-a-blog
   - goodbye-works-on-my-machine-vagrant-and-magento

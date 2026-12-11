@@ -10,7 +10,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: fiction,italian-literature
-abstract: "Notes and references for La paranza dei bambini by Roberto Saviano (2016), covering fiction, italian literature."
+description: "Notes and references for La paranza dei bambini by Roberto Saviano (2016), covering fiction, italian literature."
 ---
 
 # La paranza dei bambini

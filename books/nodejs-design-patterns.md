@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,nodejs,software-architecture
-abstract: "Notes and references for Node.js Design Patterns by Mario Casciaro and Luciano Mammino (2016)."
+description: "Notes and references for Node.js Design Patterns by Mario Casciaro and Luciano Mammino (2016)."
 ---
 
 # Node.js Design Patterns

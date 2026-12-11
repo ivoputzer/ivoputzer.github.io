@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: elixir,functional-programming
-abstract: "Notes and references for Programming Elixir by Dave Thomas (2014), covering elixir, functional programming."
+description: "Notes and references for Programming Elixir by Dave Thomas (2014), covering elixir, functional programming."
 ---
 
 # Programming Elixir

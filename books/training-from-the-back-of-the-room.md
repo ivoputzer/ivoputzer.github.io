@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: teaching,facilitation,agile
-abstract: "Notes and references for Training from the Back of the Room! by Sharon L. Bowman (2008)."
+description: "Notes and references for Training from the Back of the Room! by Sharon L. Bowman (2008)."
 ---
 
 # Training from the Back of the Room!

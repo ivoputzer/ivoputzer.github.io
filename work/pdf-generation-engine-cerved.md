@@ -7,7 +7,7 @@ org: "Cerved"
 period: "2016-09 to 2017-06"
 days: 231
 tags: nodejs,javascript,docker,microservices,performance
-abstract: "Replaced Cerved's Java XML/XSLT pipeline with an autoscaling headless Chromium and Electron HTML-to-PDF cluster on DC/OS, verified under burst Artillery load."
+description: "Replaced Cerved's Java XML/XSLT pipeline with an autoscaling headless Chromium and Electron HTML-to-PDF cluster on DC/OS, verified under burst Artillery load."
 contributors:
   - name: "Joe Bew"
     url: "https://www.linkedin.com/in/joebew42"

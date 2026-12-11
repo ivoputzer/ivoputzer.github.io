@@ -12,7 +12,7 @@ language: "en"
 status: "read"
 draft: false
 tags: agile,xp,software-engineering
-abstract: "Notes and references for Extreme Programming Explained by Kent Beck and Cynthia Andres (2004)."
+description: "Notes and references for Extreme Programming Explained by Kent Beck and Cynthia Andres (2004)."
 ---
 
 # Extreme Programming Explained

@@ -2,7 +2,7 @@
 date: 2017-03-09
 slug: native-css-page-and-break-inside-beat-manual-dom-reflows-in-headless-chromium
 tags: til,css,electron,chromium,performance
-abstract: "Measuring getBoundingClientRect() in JS loops causes layout thrashing in headless Chromium. Use CSS @page, column-fill: auto, and break-inside: avoid instead."
+description: "Measuring getBoundingClientRect() in JS loops causes layout thrashing in headless Chromium. Use CSS @page, column-fill: auto, and break-inside: avoid instead."
 related:
   - why-i-built-a-60-line-queue-instead-of-giving-node-more-ram
   - why-standard-load-tests-lie-about-long-running-services

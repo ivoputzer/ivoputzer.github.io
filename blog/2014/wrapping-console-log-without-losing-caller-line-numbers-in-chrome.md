@@ -2,7 +2,7 @@
 date: 2014-03-30
 slug: wrapping-console-log-without-losing-caller-line-numbers-in-chrome
 tags: til,javascript,chrome-devtools,debugging
-abstract: "Wrapping console.log in a helper points every Chrome DevTools log line to logger.js. Bind console.log.bind(window.console) to keep real caller line numbers."
+description: "Wrapping console.log in a helper points every Chrome DevTools log line to logger.js. Bind console.log.bind(window.console) to keep real caller line numbers."
 related:
   - tell-dont-ask-and-my-data-bag-objects
   - why-non-blocking-io-finally-clicked-for-me

@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: elixir,functional-programming
-abstract: "Notes and references for Elixir in Action by Saša Jurić (2015), covering elixir, functional programming."
+description: "Notes and references for Elixir in Action by Saša Jurić (2015), covering elixir, functional programming."
 ---
 
 # Elixir in Action

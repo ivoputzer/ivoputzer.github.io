@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: product-design,psychology,startups
-abstract: "Notes and references for Creare prodotti e servizi per catturare i clienti (Hooked) by Nir Eyal and Ryan Hoover (2014)."
+description: "Notes and references for Creare prodotti e servizi per catturare i clienti (Hooked) by Nir Eyal and Ryan Hoover (2014)."
 ---
 
 # Creare prodotti e servizi per catturare i clienti (Hooked)

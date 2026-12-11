@@ -19,12 +19,12 @@ layout: false
 
 ## Blog
 {% for post in collections.posts | reverse %}
-- [{{ post.data.title | safe }}]({{ site.url }}{{ post.url }}) ({{ post.date.toISOString().slice(0, 10) }}){% if post.data.abstract %}: {{ post.data.abstract | safe }}{% endif %}
+- [{{ post.data.title | safe }}]({{ site.url }}{{ post.url }}) ({{ post.date.toISOString().slice(0, 10) }}){% if post.data.description %}: {{ post.data.description | safe }}{% endif %}
 {%- endfor %}
 
 ## Work
 {% for item in collections.work | reverse %}
-- [{{ item.data.title | safe }}]({{ site.url }}{{ item.url }}){% if item.data.org %} ({{ item.data.org | safe }}){% endif %}{% if item.data.abstract %}: {{ item.data.abstract | safe }}{% endif %}
+- [{{ item.data.title | safe }}]({{ site.url }}{{ item.url }}){% if item.data.org %} ({{ item.data.org | safe }}){% endif %}{% if item.data.description %}: {{ item.data.description | safe }}{% endif %}
 {%- endfor %}
 
 ## Books

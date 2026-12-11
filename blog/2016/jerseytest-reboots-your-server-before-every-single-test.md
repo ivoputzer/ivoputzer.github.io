@@ -2,7 +2,7 @@
 date: 2016-08-02
 slug: jerseytest-reboots-your-server-before-every-single-test
 tags: til,java,junit,testing,rest
-abstract: "JerseyTest starts and stops its embedded container in JUnit 4's @Before and @After hooks, rebooting before every @Test and clashing with @BeforeClass."
+description: "JerseyTest starts and stops its embedded container in JUnit 4's @Before and @After hooks, rebooting before every @Test and clashing with @BeforeClass."
 related:
   - java-8-streams-arent-always-cleaner-or-faster-than-a-for-loop
   - mocks-arent-stubs-and-why-integrated-tests-tripped-me-up

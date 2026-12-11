@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: health,career,software-engineering
-abstract: "Notes and references for The Healthy Programmer by Joe Kutner (2013), covering health, career, software engineering."
+description: "Notes and references for The Healthy Programmer by Joe Kutner (2013), covering health, career, software engineering."
 ---
 
 # The Healthy Programmer

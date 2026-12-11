@@ -7,7 +7,7 @@ org: "Mercury Payment Services"
 period: "2015-03 to 2015-07"
 days: 75
 tags: java,payments,tdd,ci-cd,xp
-abstract: "Built SETEFI's new Payment Page on its high-volume Java payment gateway with XPeppers' Milan XP team, using TDD and CI from day one for incremental releases."
+description: "Built SETEFI's new Payment Page on its high-volume Java payment gateway with XPeppers' Milan XP team, using TDD and CI from day one for incremental releases."
 contributors:
   - name: "Ettore Delprino"
     url: "https://www.linkedin.com/in/edelprino"

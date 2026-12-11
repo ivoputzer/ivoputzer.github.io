@@ -13,7 +13,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: web-development,apis,software-architecture
-abstract: "Notes and references for RESTful Web APIs by Leonard Richardson, Mike Amundsen, and Sam Ruby (2013)."
+description: "Notes and references for RESTful Web APIs by Leonard Richardson, Mike Amundsen, and Sam Ruby (2013)."
 ---
 
 # RESTful Web APIs

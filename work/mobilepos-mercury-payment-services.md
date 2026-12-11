@@ -7,7 +7,7 @@ org: "Mercury Payment Services"
 period: "2014-10 to 2015-03"
 days: 44
 tags: rails,angularjs,ruby,javascript,payments
-abstract: "Built an AngularJS onboarding app and Ruby on Rails REST API for SETEFI's MobilePOS card-reader service, automating merchant sign-ups and contract generation."
+description: "Built an AngularJS onboarding app and Ruby on Rails REST API for SETEFI's MobilePOS card-reader service, automating merchant sign-ups and contract generation."
 contributors:
   - name: "Filippo Liverani"
     url: "https://www.linkedin.com/in/filippoliverani"

@@ -6,7 +6,7 @@ kind: client
 org: "Onebip"
 period: "2014-03 to 2014-06"
 tags: rails,ruby,pair-programming,payments
-abstract: "Built a custom Ruby on Rails CMS integrated with Onebip payments for launching digital-content storefronts on the fly through remote tmate pair programming."
+description: "Built a custom Ruby on Rails CMS integrated with Onebip payments for launching digital-content storefronts on the fly through remote tmate pair programming."
 contributors:
   - name: "Giuseppe Capizzi"
     url: "https://www.linkedin.com/in/gcapizzi"

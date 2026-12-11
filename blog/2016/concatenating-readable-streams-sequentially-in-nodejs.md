@@ -2,7 +2,7 @@
 date: 2016-11-22
 slug: concatenating-readable-streams-sequentially-in-nodejs
 tags: til,nodejs,streams,javascript
-abstract: "Join an ordered list of Node.js Readable streams into one output stream with PassThrough, { end: false }, and an end listener, with no extra packages."
+description: "Join an ordered list of Node.js Readable streams into one output stream with PassThrough, { end: false }, and an end listener, with no extra packages."
 related:
   - why-non-blocking-io-finally-clicked-for-me
   - why-i-built-a-60-line-queue-instead-of-giving-node-more-ram

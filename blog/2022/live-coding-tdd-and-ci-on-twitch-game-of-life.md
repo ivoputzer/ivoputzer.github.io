@@ -2,7 +2,7 @@
 date: 2022-06-14
 slug: live-coding-tdd-and-ci-on-twitch-game-of-life
 tags: twitch,tdd,ci,nodejs,kata
-abstract: "Streaming Conway's Game of Life live on Twitch showed why wiring CI and a dummy test from commit one catches Node ESM and Mocha snags before real logic."
+description: "Streaming Conway's Game of Life live on Twitch showed why wiring CI and a dummy test from commit one catches Node ESM and Mocha snags before real logic."
 related:
   - skip-the-string-calculator-kata-practice-on-real-primitives
   - what-co-training-clean-code-taught-me

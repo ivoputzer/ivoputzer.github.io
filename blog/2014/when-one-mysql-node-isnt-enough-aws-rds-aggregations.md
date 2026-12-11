@@ -2,7 +2,7 @@
 date: 2014-08-25
 slug: when-one-mysql-node-isnt-enough-aws-rds-aggregations
 tags: mysql,aws,php,databases,performance
-abstract: "Checkpointing a destructive multi-step PHP and MySQL royalty pipeline across AWS RDS snapshots when even the largest database instances struggled."
+description: "Checkpointing a destructive multi-step PHP and MySQL royalty pipeline across AWS RDS snapshots when even the largest database instances struggled."
 related:
   - goodbye-works-on-my-machine-vagrant-and-magento
   - wrapping-up-six-months-from-apprentice-to-production

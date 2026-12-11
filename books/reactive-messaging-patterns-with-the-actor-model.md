@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: software-architecture,distributed-systems,scala
-abstract: "Notes and references for Reactive Messaging Patterns with the Actor Model by Vaughn Vernon (2015)."
+description: "Notes and references for Reactive Messaging Patterns with the Actor Model by Vaughn Vernon (2015)."
 ---
 
 # Reactive Messaging Patterns with the Actor Model

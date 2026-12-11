@@ -2,7 +2,7 @@
 date: 2017-07-12
 slug: how-do-you-tdd-a-test-runner
 tags: tdd,nodejs,testing
-abstract: "A coffee-break question from Joe Bew turned into m.test: a 100-line Node.js test runner built around process.once('beforeExit'), assert, and Unix xargs."
+description: "A coffee-break question from Joe Bew turned into m.test: a 100-line Node.js test runner built around process.once('beforeExit'), assert, and Unix xargs."
 related:
   - skip-the-string-calculator-kata-practice-on-real-primitives
   - yieldx-building-an-o1-memory-test-runner-on-v8-async-generators

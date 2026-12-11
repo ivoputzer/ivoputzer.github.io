@@ -3,7 +3,7 @@ date: 2025-07-24
 pinned: true
 slug: yieldx-building-an-o1-memory-test-runner-on-v8-async-generators
 tags: nodejs,v8,testing,performance,javascript
-abstract: "A test runner needs no AST, only a recursive generator stream. How yieldx hit 35x-40x speedups over node:test with O(1) memory and bidirectional --import hooks."
+description: "A test runner needs no AST, only a recursive generator stream. How yieldx hit 35x-40x speedups over node:test with O(1) memory and bidirectional --import hooks."
 related:
   - how-do-you-tdd-a-test-runner
   - why-i-built-a-60-line-queue-instead-of-giving-node-more-ram

@@ -2,7 +2,7 @@
 date: 2013-06-21
 slug: i-just-need-to-understand-what-to-do-and-code-it
 tags: design,methodology,apprenticeship
-abstract: "Quick study notes from Chapter 1 of Applying UML and Patterns on analysis versus design, and why 'just coding' only produces accidental design."
+description: "Quick study notes from Chapter 1 of Applying UML and Patterns on analysis versus design, and why 'just coding' only produces accidental design."
 related:
   - trying-to-estimate-reading-one-chapter-with-pomodoro
   - what-puzzled-me-about-dont-look-for-things-and-singletons

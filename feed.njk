@@ -24,8 +24,8 @@ layout: false
     <id>{{ site.url }}{{ post.url }}</id>
     <published>{{ post.date.toISOString() }}</published>
     <updated>{{ post.date.toISOString() }}</updated>
-    {%- if post.data.abstract %}
-    <summary>{{ post.data.abstract | escape }}</summary>
+    {%- if post.data.description %}
+    <summary>{{ post.data.description | escape }}</summary>
     {%- endif %}
     <content type="html">{{ post.content | escape }}</content>
   </entry>

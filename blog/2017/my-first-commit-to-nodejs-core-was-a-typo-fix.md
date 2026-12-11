@@ -2,7 +2,7 @@
 date: 2017-05-18
 slug: my-first-commit-to-nodejs-core-was-a-typo-fix
 tags: git,nodejs
-abstract: "How a tiny one-word typo fix in Node.js fs.watch() docs (PR #12550, v7.10.0) broke the intimidating wall between using open source and contributing to it."
+description: "How a tiny one-word typo fix in Node.js fs.watch() docs (PR #12550, v7.10.0) broke the intimidating wall between using open source and contributing to it."
 related:
   - why-standard-load-tests-lie-about-long-running-services
   - how-do-you-tdd-a-test-runner

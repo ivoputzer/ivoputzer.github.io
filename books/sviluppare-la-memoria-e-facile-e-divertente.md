@@ -10,7 +10,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: memory,self-help
-abstract: "Notes and references for Sviluppare la memoria è facile e divertente by Guido Forno (1980)."
+description: "Notes and references for Sviluppare la memoria è facile e divertente by Guido Forno (1980)."
 ---
 
 # Sviluppare la memoria è facile e divertente

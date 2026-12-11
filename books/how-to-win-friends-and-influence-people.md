@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: self-help,communication,classic
-abstract: "Notes and references for How to Win Friends & Influence People by Dale Carnegie (1936)."
+description: "Notes and references for How to Win Friends & Influence People by Dale Carnegie (1936)."
 ---
 
 # How to Win Friends & Influence People

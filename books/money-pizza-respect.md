@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: humor,memoir
-abstract: "Notes and references for Money Pizza Respect by Josh Ostrovsky (2015), covering humor, memoir."
+description: "Notes and references for Money Pizza Respect by Josh Ostrovsky (2015), covering humor, memoir."
 ---
 
 # Money Pizza Respect

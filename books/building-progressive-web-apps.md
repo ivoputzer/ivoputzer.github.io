@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: web-development,javascript,pwa
-abstract: "Notes and references for Building Progressive Web Apps by Tal Ater (2017), covering web development, javascript, pwa."
+description: "Notes and references for Building Progressive Web Apps by Tal Ater (2017), covering web development, javascript, pwa."
 ---
 
 # Building Progressive Web Apps

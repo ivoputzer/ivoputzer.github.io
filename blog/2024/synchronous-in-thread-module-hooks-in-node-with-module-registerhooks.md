@@ -2,7 +2,7 @@
 date: 2024-12-23
 slug: synchronous-in-thread-module-hooks-in-node-with-module-registerhooks
 tags: til,nodejs,javascript,esm
-abstract: "Node v23.5.0 added module.registerHooks() for synchronous, in-thread resolve and load hooks across import and require without spinning up a loader worker."
+description: "Node v23.5.0 added module.registerHooks() for synchronous, in-thread resolve and load hooks across import and require without spinning up a loader worker."
 related:
   - yieldx-building-an-o1-memory-test-runner-on-v8-async-generators
   - explicit-resource-management-using-makes-native-c-memory-teardown-leak-proof

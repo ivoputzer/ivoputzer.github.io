@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: creativity,design,career
-abstract: "Notes and references for Damn Good Advice (For People with Talent!) by George Lois (2012)."
+description: "Notes and references for Damn Good Advice (For People with Talent!) by George Lois (2012)."
 ---
 
 # Damn Good Advice (For People with Talent!)

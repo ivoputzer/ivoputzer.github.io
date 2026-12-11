@@ -1,7 +1,7 @@
 ---
 title: Elsewhere Online
 slug: social
-abstract: "Canonical directory of verified online profiles, code repositories, and package namespaces for Ivo von Putzer (@ivoputzer)."
+description: "Canonical directory of verified online profiles, code repositories, and package namespaces for Ivo von Putzer (@ivoputzer)."
 ---
 
 # Elsewhere Online

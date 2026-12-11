@@ -2,7 +2,7 @@
 date: 2024-10-01
 slug: why-i-left-a-scaling-company-to-build-codin-gg
 tags: architecture,craft,leadership,codingg
-abstract: "Watching a 15-person XP shop scale past a hundred engineers taught me how payroll math prices out software craft, and why I left to build codin.gg small."
+description: "Watching a 15-person XP shop scale past a hundred engineers taught me how payroll math prices out software craft, and why I left to build codin.gg small."
 related:
   - why-i-sat-on-codin-gg-for-fourteen-months
   - why-we-ban-endless-maintenance-contracts-and-run-a-static-crypto-api-on-github-pages

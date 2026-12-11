@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: agile,project-management
-abstract: "Notes and references for Agile Estimating and Planning by Mike Cohn (2005), covering agile, project management."
+description: "Notes and references for Agile Estimating and Planning by Mike Cohn (2005), covering agile, project management."
 ---
 
 # Agile Estimating and Planning

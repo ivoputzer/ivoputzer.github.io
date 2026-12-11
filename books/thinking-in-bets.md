@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: decision-making,psychology
-abstract: "Notes and references for Thinking in Bets by Annie Duke (2018), covering decision making, psychology."
+description: "Notes and references for Thinking in Bets by Annie Duke (2018), covering decision making, psychology."
 ---
 
 # Thinking in Bets

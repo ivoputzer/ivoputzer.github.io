@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: innovation,management,creativity
-abstract: "Notes and references for Weird Ideas That Work by Robert I. Sutton (2001), covering innovation, management, creativity."
+description: "Notes and references for Weird Ideas That Work by Robert I. Sutton (2001), covering innovation, management, creativity."
 ---
 
 # Weird Ideas That Work

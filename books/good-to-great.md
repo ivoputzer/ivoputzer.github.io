@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: business,leadership,strategy
-abstract: "Notes and references for Good to Great by Jim Collins (2001), covering business, leadership, strategy."
+description: "Notes and references for Good to Great by Jim Collins (2001), covering business, leadership, strategy."
 ---
 
 # Good to Great

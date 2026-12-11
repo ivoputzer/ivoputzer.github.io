@@ -2,7 +2,7 @@
 date: 2026-11-05
 slug: why-move-fast-and-break-things-fails-in-enterprise-systems
 tags: enterprise,payments,tdd,ci-cd,legacy-code,xp
-abstract: "Cheap AI prototypes don't shrink the blast radius of corrupted ledgers or duplicate refunds. In payment and booking systems, speed comes from contract tests."
+description: "Cheap AI prototypes don't shrink the blast radius of corrupted ledgers or duplicate refunds. In payment and booking systems, speed comes from contract tests."
 related:
   - goodbye-works-on-my-machine-vagrant-and-magento
   - ai-pulls-your-codebase-toward-the-average

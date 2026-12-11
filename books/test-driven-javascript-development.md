@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,tdd,testing
-abstract: "Notes and references for Test-Driven JavaScript Development by Christian Johansen (2010)."
+description: "Notes and references for Test-Driven JavaScript Development by Christian Johansen (2010)."
 ---
 
 # Test-Driven JavaScript Development

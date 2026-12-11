@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: physics,relativity,science
-abstract: "Notes and references for Time and the Space-Traveller by Leslie Marder (1971), covering physics, relativity, science."
+description: "Notes and references for Time and the Space-Traveller by Leslie Marder (1971), covering physics, relativity, science."
 ---
 
 # Time and the Space-Traveller

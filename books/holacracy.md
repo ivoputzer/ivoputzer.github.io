@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: organizations,management
-abstract: "Notes and references for Holacracy by Brian J. Robertson (2015), covering organizations, management."
+description: "Notes and references for Holacracy by Brian J. Robertson (2015), covering organizations, management."
 ---
 
 # Holacracy

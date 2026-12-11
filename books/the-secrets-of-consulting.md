@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: consulting,software-engineering,career
-abstract: "Reading notes, metadata, and blog references for The Secrets of Consulting by Gerald M. Weinberg (1985)."
+description: "Reading notes, metadata, and blog references for The Secrets of Consulting by Gerald M. Weinberg (1985)."
 ---
 
 # The Secrets of Consulting

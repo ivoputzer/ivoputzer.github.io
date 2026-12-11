@@ -11,7 +11,7 @@ language: "en"
 status: "read"
 draft: false
 tags: software-engineering,management,classic
-abstract: "Reading notes, metadata, and blog references for The Mythical Man-Month by Frederick P. Brooks, Jr. (1975)."
+description: "Reading notes, metadata, and blog references for The Mythical Man-Month by Frederick P. Brooks, Jr. (1975)."
 ---
 
 # The Mythical Man-Month

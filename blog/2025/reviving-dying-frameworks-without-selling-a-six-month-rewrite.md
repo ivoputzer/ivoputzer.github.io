@@ -2,7 +2,7 @@
 date: 2025-04-17
 slug: reviving-dying-frameworks-without-selling-a-six-month-rewrite
 tags: legacy-code,architecture,refactoring,testing,devops
-abstract: "Greenfield rewrites quietly destroy undocumented business rules. How to rescue neglected legacy apps with Docker reproducibility and outside-in HTTP tests."
+description: "Greenfield rewrites quietly destroy undocumented business rules. How to rescue neglected legacy apps with Docker reproducibility and outside-in HTTP tests."
 related:
   - walking-into-nested-ifs-in-gilded-rose-without-breaking-anything
   - what-co-training-clean-code-taught-me

@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: self-help,business,change-management
-abstract: "Notes and references for Chi ha spostato il mio formaggio? by Spencer Johnson (1998)."
+description: "Notes and references for Chi ha spostato il mio formaggio? by Spencer Johnson (1998)."
 ---
 
 # Chi ha spostato il mio formaggio?

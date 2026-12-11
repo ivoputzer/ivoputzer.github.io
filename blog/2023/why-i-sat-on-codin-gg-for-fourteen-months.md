@@ -2,7 +2,7 @@
 date: 2023-01-01
 slug: why-i-sat-on-codin-gg-for-fourteen-months
 tags: codingg,career,leadership,craft
-abstract: "How an old team running joke and a less pretentious spin on codin.guru sat idle for fourteen months before becoming codin.gg, an independent collective."
+description: "How an old team running joke and a less pretentious spin on codin.guru sat idle for fourteen months before becoming codin.gg, an independent collective."
 related:
   - why-i-left-a-scaling-company-to-build-codin-gg
   - why-im-moving-to-malta

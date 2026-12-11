@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: ai,machine-learning,neural-networks
-abstract: "Notes and references for Neural Networks by Michael Taylor (2017), covering ai, machine learning, neural networks."
+description: "Notes and references for Neural Networks by Michael Taylor (2017), covering ai, machine learning, neural networks."
 ---
 
 # Neural Networks

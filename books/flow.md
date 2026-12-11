@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: psychology,productivity
-abstract: "Notes and references for Flow by Mihaly Csikszentmihalyi (1990), covering psychology, productivity."
+description: "Notes and references for Flow by Mihaly Csikszentmihalyi (1990), covering psychology, productivity."
 ---
 
 # Flow

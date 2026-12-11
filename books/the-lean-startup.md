@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: startups,lean,business
-abstract: "Notes and references for The Lean Startup by Eric Ries (2011), covering startups, lean, business."
+description: "Notes and references for The Lean Startup by Eric Ries (2011), covering startups, lean, business."
 ---
 
 # The Lean Startup

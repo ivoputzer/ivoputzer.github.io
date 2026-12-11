@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: business,sustainability,memoir
-abstract: "Notes and references for Let My People Go Surfing by Yvon Chouinard (2005), covering business, sustainability, memoir."
+description: "Notes and references for Let My People Go Surfing by Yvon Chouinard (2005), covering business, sustainability, memoir."
 ---
 
 # Let My People Go Surfing

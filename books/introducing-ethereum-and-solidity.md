@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: blockchain,ethereum,solidity
-abstract: "Notes and references for Introducing Ethereum and Solidity by Chris Dannen (2017), covering blockchain, ethereum, solidity."
+description: "Notes and references for Introducing Ethereum and Solidity by Chris Dannen (2017), covering blockchain, ethereum, solidity."
 ---
 
 # Introducing Ethereum and Solidity

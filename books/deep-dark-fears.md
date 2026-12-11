@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: comics,humor
-abstract: "Notes and references for Deep Dark Fears by Fran Krause (2015), covering comics, humor."
+description: "Notes and references for Deep Dark Fears by Fran Krause (2015), covering comics, humor."
 ---
 
 # Deep Dark Fears

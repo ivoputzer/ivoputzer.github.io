@@ -14,7 +14,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: startups,business
-abstract: "Notes and references for Startup by Eleonora Chioda, Giancarlo Donadio, Lucia Ingrosso, and Tiziana Tripepi (2016)."
+description: "Notes and references for Startup by Eleonora Chioda, Giancarlo Donadio, Lucia Ingrosso, and Tiziana Tripepi (2016)."
 ---
 
 # Startup

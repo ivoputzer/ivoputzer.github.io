@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: mathematics,popular-science
-abstract: "Notes and references for La gioia dei numeri by Steven Strogatz (2012), covering mathematics, popular science."
+description: "Notes and references for La gioia dei numeri by Steven Strogatz (2012), covering mathematics, popular science."
 ---
 
 # La gioia dei numeri

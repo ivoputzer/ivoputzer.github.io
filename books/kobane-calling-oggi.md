@@ -10,7 +10,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: graphic-novel,reportage
-abstract: "Notes and references for Kobane Calling: Oggi by Zerocalcare (2020), covering graphic novel, reportage."
+description: "Notes and references for Kobane Calling: Oggi by Zerocalcare (2020), covering graphic novel, reportage."
 ---
 
 # Kobane Calling: Oggi

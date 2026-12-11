@@ -11,7 +11,7 @@ language: "en"
 status: "reading"
 draft: true
 tags: philosophy,stoicism,self-help
-abstract: "Notes and references for Stillness Is the Key by Ryan Holiday (2019), covering philosophy, stoicism, self-help."
+description: "Notes and references for Stillness Is the Key by Ryan Holiday (2019), covering philosophy, stoicism, self-help."
 ---
 
 # Stillness Is the Key

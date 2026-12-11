@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: leadership,business
-abstract: "Notes and references for Start with Why by Simon Sinek (2009), covering leadership, business."
+description: "Notes and references for Start with Why by Simon Sinek (2009), covering leadership, business."
 ---
 
 # Start with Why

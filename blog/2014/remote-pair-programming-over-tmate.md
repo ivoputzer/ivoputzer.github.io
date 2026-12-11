@@ -2,7 +2,7 @@
 date: 2014-04-21
 slug: remote-pair-programming-over-tmate
 tags: pairing,xp,vim,rails,tools
-abstract: "When video screen sharing fails on a remote Rails project, your mouse disappears inside tmate, and your pair partner becomes your human mouse in Vim."
+description: "When video screen sharing fails on a remote Rails project, your mouse disappears inside tmate, and your pair partner becomes your human mouse in Vim."
 related:
   - surviving-starway-to-orione-vagrant-and-four-languages
   - trying-to-estimate-reading-one-chapter-with-pomodoro

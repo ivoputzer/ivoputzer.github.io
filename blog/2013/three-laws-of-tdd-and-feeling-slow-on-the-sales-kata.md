@@ -2,7 +2,7 @@
 date: 2013-07-17
 slug: three-laws-of-tdd-and-feeling-slow-on-the-sales-kata
 tags: tdd,ruby,kata,apprenticeship
-abstract: "Trying Uncle Bob's Three Laws of TDD for real on the Sales Taxes kata in Ruby, and fighting every urge in my body not to write the whole tax loop upfront."
+description: "Trying Uncle Bob's Three Laws of TDD for real on the Sales Taxes kata in Ruby, and fighting every urge in my body not to write the whole tax loop upfront."
 related:
   - what-puzzled-me-about-dont-look-for-things-and-singletons
   - tell-dont-ask-and-my-data-bag-objects

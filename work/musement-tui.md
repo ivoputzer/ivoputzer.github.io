@@ -7,7 +7,7 @@ org: "TUI Musement"
 period: "2020-03 to 2022-01"
 days: 387
 tags: php,symfony,tdd,pair-programming,payments
-abstract: "Embedded in TUI Musement's Reservation Team for nearly two years building Symfony booking APIs, partner integrations, and PayPal/Adyen refund workflows."
+description: "Embedded in TUI Musement's Reservation Team for nearly two years building Symfony booking APIs, partner integrations, and PayPal/Adyen refund workflows."
 contributors:
   - name: "Davide Di Somma"
     url: "https://www.linkedin.com/in/davidedisomma"

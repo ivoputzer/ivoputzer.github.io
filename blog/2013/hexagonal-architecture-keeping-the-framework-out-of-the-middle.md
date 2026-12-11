@@ -2,7 +2,7 @@
 date: 2013-10-22
 slug: hexagonal-architecture-keeping-the-framework-out-of-the-middle
 tags: architecture,clean-code,hexagonal
-abstract: "Reading Alistair Cockburn's Hexagonal Architecture while working inside real web frameworks, and realizing the database belongs on the outside edge too."
+description: "Reading Alistair Cockburn's Hexagonal Architecture while working inside real web frameworks, and realizing the database belongs on the outside edge too."
 related:
   - wait-why-put-a-nodejs-proxy-in-front-of-a-java-api
   - what-puzzled-me-about-dont-look-for-things-and-singletons

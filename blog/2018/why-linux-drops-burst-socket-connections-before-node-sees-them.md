@@ -2,7 +2,7 @@
 date: 2018-09-12
 slug: why-linux-drops-burst-socket-connections-before-node-sees-them
 tags: til,linux,networking,nodejs,websockets
-abstract: "Passing backlog 2048 to server.listen() in Node does nothing while Linux clamps net.core.somaxconn to 128. Inspect listening caps with ss -lnt and sysctl."
+description: "Passing backlog 2048 to server.listen() in Node does nothing while Linux clamps net.core.somaxconn to 128. Inspect listening caps with ss -lnt and sysctl."
 related:
   - forty-nine-lines-that-act-like-an-http-server
   - why-standard-load-tests-lie-about-long-running-services

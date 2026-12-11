@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: psychology,self-help
-abstract: "Notes and references for Grinta by Angela Duckworth (2016), covering psychology, self-help."
+description: "Notes and references for Grinta by Angela Duckworth (2016), covering psychology, self-help."
 ---
 
 # Grinta

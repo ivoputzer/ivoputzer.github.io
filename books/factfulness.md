@@ -13,7 +13,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: science,data,critical-thinking
-abstract: "Notes and references for Factfulness by Hans Rosling, Ola Rosling, and Anna Rosling Rönnlund (2018)."
+description: "Notes and references for Factfulness by Hans Rosling, Ola Rosling, and Anna Rosling Rönnlund (2018)."
 ---
 
 # Factfulness

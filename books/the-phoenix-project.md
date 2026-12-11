@@ -13,7 +13,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: devops,management,fiction
-abstract: "Notes and references for The Phoenix Project by Gene Kim, Kevin Behr, and George Spafford (2013)."
+description: "Notes and references for The Phoenix Project by Gene Kim, Kevin Behr, and George Spafford (2013)."
 ---
 
 # The Phoenix Project

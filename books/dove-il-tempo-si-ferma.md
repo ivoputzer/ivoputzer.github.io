@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: physics,popular-science
-abstract: "Notes and references for Dove il tempo si ferma by Stephen W. Hawking (2016), covering physics, popular science."
+description: "Notes and references for Dove il tempo si ferma by Stephen W. Hawking (2016), covering physics, popular science."
 ---
 
 # Dove il tempo si ferma

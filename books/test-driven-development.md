@@ -11,7 +11,7 @@ language: "en"
 status: "read"
 draft: false
 tags: tdd,testing,software-engineering
-abstract: "Notes and references for Test-Driven Development by Kent Beck (2002), covering tdd, testing, software engineering."
+description: "Notes and references for Test-Driven Development by Kent Beck (2002), covering tdd, testing, software engineering."
 ---
 
 # Test-Driven Development

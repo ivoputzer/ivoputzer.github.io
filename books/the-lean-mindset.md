@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: lean,agile,management
-abstract: "Notes and references for The Lean Mindset by Mary Poppendieck and Tom Poppendieck (2013)."
+description: "Notes and references for The Lean Mindset by Mary Poppendieck and Tom Poppendieck (2013)."
 ---
 
 # The Lean Mindset

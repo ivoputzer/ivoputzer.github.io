@@ -7,7 +7,7 @@ org: "WeSchool"
 period: "2016-02 to 2016-04"
 days: 22
 tags: php,symfony,vagrant,web
-abstract: "Bootstrapped a PHP Symfony and Twig admin portal for WeSchool to manage Consip public-sector contracts, organizations, users, and licensing via backend APIs."
+description: "Bootstrapped a PHP Symfony and Twig admin portal for WeSchool to manage Consip public-sector contracts, organizations, users, and licensing via backend APIs."
 contributors:
   - name: "Simon Vocella"
     url: "https://www.linkedin.com/in/simon-vocella-b5012244"

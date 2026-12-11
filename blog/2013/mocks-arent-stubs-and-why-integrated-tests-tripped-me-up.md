@@ -2,7 +2,7 @@
 date: 2013-09-24
 slug: mocks-arent-stubs-and-why-integrated-tests-tripped-me-up
 tags: testing,tdd,apprenticeship
-abstract: "Getting pulled in two opposite directions between J.B. Rainsberger's Integration Tests Are a Scam and Ian Cooper's warning against over-mocking."
+description: "Getting pulled in two opposite directions between J.B. Rainsberger's Integration Tests Are a Scam and Ian Cooper's warning against over-mocking."
 related:
   - what-puzzled-me-about-dont-look-for-things-and-singletons
   - walking-into-nested-ifs-in-gilded-rose-without-breaking-anything

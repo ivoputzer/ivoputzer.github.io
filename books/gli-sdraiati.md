@@ -10,7 +10,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: fiction,italian-literature,satire
-abstract: "Notes and references for Gli sdraiati by Michele Serra (2013), covering fiction, italian literature, satire."
+description: "Notes and references for Gli sdraiati by Michele Serra (2013), covering fiction, italian literature, satire."
 ---
 
 # Gli sdraiati

@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: agile,software-engineering
-abstract: "Notes and references for The Art of Agile Development by James Shore and Shane Warden (2007)."
+description: "Notes and references for The Art of Agile Development by James Shore and Shane Warden (2007)."
 ---
 
 # The Art of Agile Development

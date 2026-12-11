@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: crypto,privacy,monero
-abstract: "Notes and references for Mastering Monero by SerHack (2018), covering crypto, privacy, monero."
+description: "Notes and references for Mastering Monero by SerHack (2018), covering crypto, privacy, monero."
 ---
 
 # Mastering Monero

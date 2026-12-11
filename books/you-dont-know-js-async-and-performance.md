@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,programming
-abstract: "Notes and references for You Don't Know JS: Async & Performance by Kyle Simpson (2015)."
+description: "Notes and references for You Don't Know JS: Async & Performance by Kyle Simpson (2015)."
 ---
 
 # You Don't Know JS: Async & Performance

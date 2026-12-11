@@ -6,7 +6,7 @@ kind: oss
 org: "Open Source (@ivoputzer)"
 period: "2025-07 to present"
 tags: nodejs,javascript,minimalism,zero-dependencies
-abstract: "Collection of flat, zero-dependency Node.js primitives with zero global state, including @quecto/test using AsyncLocalStorage for isolated suites and logs."
+description: "Collection of flat, zero-dependency Node.js primitives with zero global state, including @quecto/test using AsyncLocalStorage for isolated suites and logs."
 urls:
   - https://github.com/ivoputzer/quecto-node
 related:

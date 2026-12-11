@@ -11,7 +11,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: science,biology,psychology
-abstract: "Notes and references for Diversi by Frans de Waal (2022), covering science, biology, psychology."
+description: "Notes and references for Diversi by Frans de Waal (2022), covering science, biology, psychology."
 ---
 
 # Diversi

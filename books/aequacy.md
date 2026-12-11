@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: organizations,management
-abstract: "Notes and references for AEquacy by Giovanna D'Alessio and Stefano Petti (2018), covering organizations, management."
+description: "Notes and references for AEquacy by Giovanna D'Alessio and Stefano Petti (2018), covering organizations, management."
 ---
 
 # AEquacy

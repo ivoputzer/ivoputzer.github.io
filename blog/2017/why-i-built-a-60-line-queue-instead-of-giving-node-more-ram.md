@@ -2,7 +2,7 @@
 date: 2017-04-06
 slug: why-i-built-a-60-line-queue-instead-of-giving-node-more-ram
 tags: nodejs,concurrency,architecture
-abstract: "Unbounded PDF generation jobs crashed our Node containers with OOM errors. Building m.queue in 64 lines with Object.create and setImmediate kept memory flat."
+description: "Unbounded PDF generation jobs crashed our Node containers with OOM errors. Building m.queue in 64 lines with Object.create and setImmediate kept memory flat."
 related:
   - why-standard-load-tests-lie-about-long-running-services
   - why-non-blocking-io-finally-clicked-for-me

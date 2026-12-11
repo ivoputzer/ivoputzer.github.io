@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: psychology,self-help
-abstract: "Notes and references for No Bad Parts by Richard C. Schwartz (2021), covering psychology, self-help."
+description: "Notes and references for No Bad Parts by Richard C. Schwartz (2021), covering psychology, self-help."
 ---
 
 # No Bad Parts

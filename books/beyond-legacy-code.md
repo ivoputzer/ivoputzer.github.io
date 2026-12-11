@@ -11,7 +11,7 @@ language: "en"
 status: "read"
 draft: false
 tags: software-engineering,agile,craftsmanship
-abstract: "Notes and references for Beyond Legacy Code by David Scott Bernstein (2015), covering software engineering and agile."
+description: "Notes and references for Beyond Legacy Code by David Scott Bernstein (2015), covering software engineering and agile."
 ---
 
 # Beyond Legacy Code

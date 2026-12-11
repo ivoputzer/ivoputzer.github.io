@@ -7,7 +7,7 @@ org: "NOI Techpark"
 period: "2019-02 to 2019-11"
 days: 2
 tags: docker,javascript,ci-cd,open-data
-abstract: "Built the web interface for NOI Techpark's open-source environmental prototype forecasting 24-hour PM2.5 air quality over Bolzano's Open Data Hub sensors."
+description: "Built the web interface for NOI Techpark's open-source environmental prototype forecasting 24-hour PM2.5 air quality over Bolzano's Open Data Hub sensors."
 contributors:
   - name: "Daniele Fongo"
     url: "https://www.linkedin.com/in/danielefongo"

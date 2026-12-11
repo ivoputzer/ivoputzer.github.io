@@ -10,7 +10,7 @@ language: "it"
 status: "queued"
 draft: true
 tags: health,self-help
-abstract: "Notes and references for È facile smettere di fumare se sai come farlo by Allen Carr (1985)."
+description: "Notes and references for È facile smettere di fumare se sai come farlo by Allen Carr (1985)."
 ---
 
 # È facile smettere di fumare se sai come farlo

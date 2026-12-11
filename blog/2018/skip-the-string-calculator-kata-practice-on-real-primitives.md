@@ -2,7 +2,7 @@
 date: 2018-10-16
 slug: skip-the-string-calculator-kata-practice-on-real-primitives
 tags: tdd,kata,nodejs,craft
-abstract: "Why toy katas like String Calculator stall after a few runs, and how rebuilding real zero-dependency Node.js utilities in m!cro sharpens TDD and API craft."
+description: "Why toy katas like String Calculator stall after a few runs, and how rebuilding real zero-dependency Node.js utilities in m!cro sharpens TDD and API craft."
 related:
   - what-co-training-clean-code-taught-me
   - how-do-you-tdd-a-test-runner

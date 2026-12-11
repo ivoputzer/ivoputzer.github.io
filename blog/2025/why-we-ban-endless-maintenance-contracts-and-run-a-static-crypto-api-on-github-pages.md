@@ -2,7 +2,7 @@
 date: 2025-10-02
 slug: why-we-ban-endless-maintenance-contracts-and-run-a-static-crypto-api-on-github-pages
 tags: codingg,automation,github-actions,github-pages,architecture,consulting
-abstract: "Daily data rarely needs a 24/7 database. Compiling crypto prices on GitHub Actions into static JSON, CSV, and XML files on GitHub Pages removes server upkeep."
+description: "Daily data rarely needs a 24/7 database. Compiling crypto prices on GitHub Actions into static JSON, CSV, and XML files on GitHub Pages removes server upkeep."
 related:
   - why-i-left-a-scaling-company-to-build-codin-gg
   - deploy-to-gh-pages-without-extra-packages-using-git-worktree

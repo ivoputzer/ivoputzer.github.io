@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: creativity,design,career
-abstract: "Notes and references for It's Not How Good You Are, It's How Good You Want to Be by Paul Arden (2003)."
+description: "Notes and references for It's Not How Good You Are, It's How Good You Want to Be by Paul Arden (2003)."
 ---
 
 # It's Not How Good You Are, It's How Good You Want to Be

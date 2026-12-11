@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: crypto,iota,distributed-systems
-abstract: "Notes and references for IOTA by Roman Alexander (2018), covering crypto, iota, distributed systems."
+description: "Notes and references for IOTA by Roman Alexander (2018), covering crypto, iota, distributed systems."
 ---
 
 # IOTA

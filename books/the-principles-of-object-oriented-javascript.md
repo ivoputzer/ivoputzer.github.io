@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,programming
-abstract: "Notes and references for The Principles of Object-Oriented JavaScript by Nicholas C. Zakas (2014)."
+description: "Notes and references for The Principles of Object-Oriented JavaScript by Nicholas C. Zakas (2014)."
 ---
 
 # The Principles of Object-Oriented JavaScript

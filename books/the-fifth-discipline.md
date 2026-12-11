@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: systems-thinking,management,organizations
-abstract: "Notes and references for The Fifth Discipline by Peter M. Senge (1990), covering systems thinking and management."
+description: "Notes and references for The Fifth Discipline by Peter M. Senge (1990), covering systems thinking and management."
 ---
 
 # The Fifth Discipline

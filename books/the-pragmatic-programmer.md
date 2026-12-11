@@ -12,7 +12,7 @@ language: "en"
 status: "read"
 draft: false
 tags: software-engineering,craftsmanship,classic
-abstract: "Notes and references for The Pragmatic Programmer by Andrew Hunt and David Thomas (1999)."
+description: "Notes and references for The Pragmatic Programmer by Andrew Hunt and David Thomas (1999)."
 ---
 
 # The Pragmatic Programmer

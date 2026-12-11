@@ -2,7 +2,7 @@
 date: 2013-06-12
 slug: trying-to-estimate-reading-one-chapter-with-pomodoro
 tags: learning,pomodoro,xp,apprenticeship
-abstract: "Learning the hard way that the Pomodoro timer is sacred in the Trento office, and blowing my very first two-Pomodoro estimate on a single textbook chapter."
+description: "Learning the hard way that the Pomodoro timer is sacred in the Trento office, and blowing my very first two-Pomodoro estimate on a single textbook chapter."
 related:
   - hello-world-and-why-i-started-a-blog
   - i-just-need-to-understand-what-to-do-and-code-it

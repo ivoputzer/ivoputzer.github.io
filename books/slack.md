@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: management,software-engineering,productivity
-abstract: "Notes and references for Slack by Tom DeMarco (2001), covering management, software engineering, productivity."
+description: "Notes and references for Slack by Tom DeMarco (2001), covering management, software engineering, productivity."
 ---
 
 # Slack

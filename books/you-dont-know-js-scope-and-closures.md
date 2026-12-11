@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,programming
-abstract: "Notes and references for You Don't Know JS: Scope & Closures by Kyle Simpson (2014)."
+description: "Notes and references for You Don't Know JS: Scope & Closures by Kyle Simpson (2014)."
 ---
 
 # You Don't Know JS: Scope & Closures

@@ -2,7 +2,7 @@
 date: 2013-10-08
 slug: wait-why-put-a-nodejs-proxy-in-front-of-a-java-api
 tags: nodejs,java,architecture,rest
-abstract: "Rolling onto my first real client project and figuring out why we put a server-rendered Node.js web app in front of a clean Java REST API."
+description: "Rolling onto my first real client project and figuring out why we put a server-rendered Node.js web app in front of a clean Java REST API."
 related:
   - hexagonal-architecture-keeping-the-framework-out-of-the-middle
   - why-non-blocking-io-finally-clicked-for-me

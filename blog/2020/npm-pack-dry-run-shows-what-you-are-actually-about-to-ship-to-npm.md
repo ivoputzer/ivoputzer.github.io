@@ -2,7 +2,7 @@
 date: 2020-08-19
 slug: npm-pack-dry-run-shows-what-you-are-actually-about-to-ship-to-npm
 tags: til,npm,nodejs,security,cli
-abstract: 'Leaving "files" unset in package.json leaks tests and coverage dumps into npm tarballs. Use npm pack --dry-run to inspect the manifest and whitelist files.'
+description: 'Leaving "files" unset in package.json leaks tests and coverage dumps into npm tarballs. Use npm pack --dry-run to inspect the manifest and whitelist files.'
 related:
   - forty-nine-lines-that-act-like-an-http-server
   - handing-over-coinbase-pro-and-building-a-slimmer-exchange-client

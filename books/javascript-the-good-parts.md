@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,programming
-abstract: "Notes and references for JavaScript: The Good Parts by Douglas Crockford (2008), covering javascript, programming."
+description: "Notes and references for JavaScript: The Good Parts by Douglas Crockford (2008), covering javascript, programming."
 ---
 
 # JavaScript: The Good Parts

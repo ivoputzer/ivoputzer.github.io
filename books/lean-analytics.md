@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: startups,analytics,lean
-abstract: "Notes and references for Lean Analytics by Alistair Croll and Benjamin Yoskovitz (2013)."
+description: "Notes and references for Lean Analytics by Alistair Croll and Benjamin Yoskovitz (2013)."
 ---
 
 # Lean Analytics

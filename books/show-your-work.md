@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: creativity,career
-abstract: "Notes and references for Show Your Work! by Austin Kleon (2014), covering creativity, career."
+description: "Notes and references for Show Your Work! by Austin Kleon (2014), covering creativity, career."
 ---
 
 # Show Your Work!

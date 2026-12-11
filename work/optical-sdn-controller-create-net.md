@@ -7,7 +7,7 @@ org: "Create-Net"
 period: "2016-04 to 2016-10"
 days: 100
 tags: java,docker,tdd,pair-programming,ci-cd
-abstract: "Built a Java 8 KCSPF optical graph-routing engine for Create-Net's Cisco SDN controller, decoupling legacy DB models and adding TDD and Docker CI builds."
+description: "Built a Java 8 KCSPF optical graph-routing engine for Create-Net's Cisco SDN controller, decoupling legacy DB models and adding TDD and Docker CI builds."
 contributors:
   - name: "Matteo Pierro"
     url: "https://www.linkedin.com/in/matteopierro"

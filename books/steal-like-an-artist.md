@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: creativity,art
-abstract: "Notes and references for Steal Like an Artist by Austin Kleon (2012), covering creativity, art."
+description: "Notes and references for Steal Like an Artist by Austin Kleon (2012), covering creativity, art."
 ---
 
 # Steal Like an Artist

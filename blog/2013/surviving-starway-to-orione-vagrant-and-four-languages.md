@@ -2,7 +2,7 @@
 date: 2013-08-28
 slug: surviving-starway-to-orione-vagrant-and-four-languages
 tags: apprenticeship,learning,vagrant,xp
-abstract: "Wrapping up the summer study stretch across Java, Ruby, JavaScript, and PHP before rolling onto my first real client project in September."
+description: "Wrapping up the summer study stretch across Java, Ruby, JavaScript, and PHP before rolling onto my first real client project in September."
 related:
   - hello-world-and-why-i-started-a-blog
   - three-laws-of-tdd-and-feeling-slow-on-the-sales-kata

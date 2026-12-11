@@ -2,7 +2,7 @@
 date: 2024-06-11
 slug: agile-venture-bolzano-returns-for-xp-2024
 tags: agile,xp,community,bolzano
-abstract: "Five years after our 2019 edition at NOI Techpark, seeing a new local crew bring Agile Venture Bolzano back ahead of XP 2024 proved the community took root."
+description: "Five years after our 2019 edition at NOI Techpark, seeing a new local crew bring Agile Venture Bolzano back ahead of XP 2024 proved the community took root."
 related:
   - agile-venture-bolzano-2019-at-noi-techpark
   - fosdem-2020-twenty-years-of-open-source

@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: productivity,lifestyle,business
-abstract: "Notes and references for The 4-Hour Workweek by Timothy Ferriss (2007), covering productivity, lifestyle, business."
+description: "Notes and references for The 4-Hour Workweek by Timothy Ferriss (2007), covering productivity, lifestyle, business."
 ---
 
 # The 4-Hour Workweek

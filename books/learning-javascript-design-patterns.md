@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: javascript,design-patterns
-abstract: "Notes and references for Learning JavaScript Design Patterns by Addy Osmani (2012), covering javascript, design patterns."
+description: "Notes and references for Learning JavaScript Design Patterns by Addy Osmani (2012), covering javascript, design patterns."
 ---
 
 # Learning JavaScript Design Patterns

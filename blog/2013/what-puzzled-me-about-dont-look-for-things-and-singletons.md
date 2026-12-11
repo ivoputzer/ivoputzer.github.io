@@ -2,7 +2,7 @@
 date: 2013-07-03
 slug: what-puzzled-me-about-dont-look-for-things-and-singletons
 tags: php,testing,tdd,design,apprenticeship
-abstract: "Notes on Misko Hevery's Dependency Injection and Singleton talks: why PHP Database::getInstance() breaks unit tests, plus one wiring question left open."
+description: "Notes on Misko Hevery's Dependency Injection and Singleton talks: why PHP Database::getInstance() breaks unit tests, plus one wiring question left open."
 related:
   - i-just-need-to-understand-what-to-do-and-code-it
   - three-laws-of-tdd-and-feeling-slow-on-the-sales-kata

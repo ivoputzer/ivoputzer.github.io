@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ title ~ " | ivoputzer" if title else site.handle }}</title>
-    <meta name="description" content="{{ abstract or description or site.description }}">
+    <meta name="description" content="{{ description or site.description }}">
     <link rel="alternate" type="application/atom+xml" title="{{ site.handle }}" href="/feed.xml">
     {% jsonld %}
     <style>{% include "style.css" %}</style>

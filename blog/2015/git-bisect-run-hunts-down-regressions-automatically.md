@@ -2,7 +2,7 @@
 date: 2015-09-29
 slug: git-bisect-run-hunts-down-regressions-automatically
 tags: til,git,testing,cli
-abstract: "Pass a targeted test command to git bisect run and let Git binary-search commits unattended until it prints the exact SHA that introduced the regression."
+description: "Pass a targeted test command to git bisect run and let Git binary-search commits unattended until it prints the exact SHA that introduced the regression."
 related:
   - deploy-to-gh-pages-without-extra-packages-using-git-worktree
   - walking-into-nested-ifs-in-gilded-rose-without-breaking-anything

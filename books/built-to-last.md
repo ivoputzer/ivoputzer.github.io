@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: business,strategy,organizations
-abstract: "Notes and references for Built to Last by Jim Collins and Jerry I. Porras (1994), covering business and strategy."
+description: "Notes and references for Built to Last by Jim Collins and Jerry I. Porras (1994), covering business and strategy."
 ---
 
 # Built to Last

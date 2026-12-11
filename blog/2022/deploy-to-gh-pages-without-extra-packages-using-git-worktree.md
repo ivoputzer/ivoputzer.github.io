@@ -2,7 +2,7 @@
 date: 2022-03-17
 slug: deploy-to-gh-pages-without-extra-packages-using-git-worktree
 tags: til,git,github-pages,cli,minimalism
-abstract: "Skip third-party gh-pages deploy packages. Mount an orphan gh-pages branch straight onto your build folder with git worktree and push static output directly."
+description: "Skip third-party gh-pages deploy packages. Mount an orphan gh-pages branch straight onto your build folder with git worktree and push static output directly."
 related:
   - i-lost-my-domain-reclaimed-my-archive-and-moved-back-to-gh-pages
   - git-bisect-run-hunts-down-regressions-automatically

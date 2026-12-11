@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: business,strategy
-abstract: "Notes and references for Blue Ocean Strategy by W. Chan Kim and Renée Mauborgne (2005)."
+description: "Notes and references for Blue Ocean Strategy by W. Chan Kim and Renée Mauborgne (2005)."
 ---
 
 # Blue Ocean Strategy

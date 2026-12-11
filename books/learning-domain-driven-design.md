@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: software-architecture,ddd,software-engineering
-abstract: "Notes and references for Learning Domain-Driven Design by Vlad Khononov (2021), covering software architecture and ddd."
+description: "Notes and references for Learning Domain-Driven Design by Vlad Khononov (2021), covering software architecture and ddd."
 ---
 
 # Learning Domain-Driven Design

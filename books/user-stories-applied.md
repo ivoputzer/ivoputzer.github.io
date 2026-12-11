@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: agile,product-management
-abstract: "Notes and references for User Stories Applied by Mike Cohn (2004), covering agile, product management."
+description: "Notes and references for User Stories Applied by Mike Cohn (2004), covering agile, product management."
 ---
 
 # User Stories Applied

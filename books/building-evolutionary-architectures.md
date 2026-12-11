@@ -13,7 +13,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: software-architecture,software-engineering
-abstract: "Notes and references for Building Evolutionary Architectures by Neal Ford, Rebecca Parsons, and Patrick Kua (2017)."
+description: "Notes and references for Building Evolutionary Architectures by Neal Ford, Rebecca Parsons, and Patrick Kua (2017)."
 ---
 
 # Building Evolutionary Architectures

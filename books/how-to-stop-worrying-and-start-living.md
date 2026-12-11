@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: self-help,psychology,classic
-abstract: "Notes and references for How to Stop Worrying and Start Living by Dale Carnegie (1948)."
+description: "Notes and references for How to Stop Worrying and Start Living by Dale Carnegie (1948)."
 ---
 
 # How to Stop Worrying and Start Living

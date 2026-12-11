@@ -2,7 +2,7 @@
 date: 2013-07-31
 slug: tell-dont-ask-and-my-data-bag-objects
 tags: clean-code,javascript,oop,apprenticeship
-abstract: "Realizing from Tell, Don't Ask that almost every 'object' I wrote last year was just a passive bag of getters bossed around by a Manager or Helper script."
+description: "Realizing from Tell, Don't Ask that almost every 'object' I wrote last year was just a passive bag of getters bossed around by a Manager or Helper script."
 related:
   - three-laws-of-tdd-and-feeling-slow-on-the-sales-kata
   - spotting-solid-violations-in-thirty-lines-racing-car-katas

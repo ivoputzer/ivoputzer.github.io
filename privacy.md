@@ -1,7 +1,7 @@
 ---
 title: Privacy
 slug: privacy
-abstract: "Privacy policy for ivoputzer.github.io: zero cookies, zero analytics scripts, zero third-party fonts, statically hosted on GitHub Pages."
+description: "Privacy policy for ivoputzer.github.io: zero cookies, zero analytics scripts, zero third-party fonts, statically hosted on GitHub Pages."
 ---
 
 # Privacy

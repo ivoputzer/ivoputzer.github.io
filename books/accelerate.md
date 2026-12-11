@@ -13,7 +13,7 @@ language: "en"
 status: "read"
 draft: false
 tags: devops,software-engineering,management
-abstract: "Notes and references for Accelerate by Nicole Forsgren, Jez Humble, and Gene Kim (2018)."
+description: "Notes and references for Accelerate by Nicole Forsgren, Jez Humble, and Gene Kim (2018)."
 ---
 
 # Accelerate

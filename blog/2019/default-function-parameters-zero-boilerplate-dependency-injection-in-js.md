@@ -2,7 +2,7 @@
 date: 2019-06-18
 slug: default-function-parameters-zero-boilerplate-dependency-injection-in-js
 tags: til,javascript,testing,tdd,clean-code
-abstract: "Skip proxyquire in JS unit tests: accept external I/O as trailing ES6 default parameters so production callers stay clean and tests inject a fake directly."
+description: "Skip proxyquire in JS unit tests: accept external I/O as trailing ES6 default parameters so production callers stay clean and tests inject a fake directly."
 related:
   - handing-over-coinbase-pro-and-building-a-slimmer-exchange-client
   - what-puzzled-me-about-dont-look-for-things-and-singletons

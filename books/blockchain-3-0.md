@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: blockchain,iota,crypto
-abstract: "Notes and references for Blockchain 3.0 by Marcello Mari (2018), covering blockchain, iota, crypto."
+description: "Notes and references for Blockchain 3.0 by Marcello Mari (2018), covering blockchain, iota, crypto."
 ---
 
 # Blockchain 3.0

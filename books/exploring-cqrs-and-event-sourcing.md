@@ -15,7 +15,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: software-architecture,cqrs,event-sourcing
-abstract: "Notes and references for Exploring CQRS and Event Sourcing by Dominic Betts et al. (2012)."
+description: "Notes and references for Exploring CQRS and Event Sourcing by Dominic Betts et al. (2012)."
 ---
 
 # Exploring CQRS and Event Sourcing

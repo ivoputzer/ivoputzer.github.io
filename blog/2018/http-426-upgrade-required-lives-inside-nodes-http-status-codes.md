@@ -2,7 +2,7 @@
 date: 2018-05-10
 slug: http-426-upgrade-required-lives-inside-nodes-http-status-codes
 tags: til,http,websockets,nodejs
-abstract: "Plain HTTP requests to a WebSocket port hang without a request listener. Reply with 426 Upgrade Required using Node's built-in http.STATUS_CODES[426]."
+description: "Plain HTTP requests to a WebSocket port hang without a request listener. Reply with 426 Upgrade Required using Node's built-in http.STATUS_CODES[426]."
 related:
   - forty-nine-lines-that-act-like-an-http-server
   - handing-over-coinbase-pro-and-building-a-slimmer-exchange-client

@@ -10,7 +10,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: software-engineering,refactoring,design-patterns
-abstract: "Notes and references for Refactoring to Patterns by Joshua Kerievsky (2004), covering software engineering and refactoring."
+description: "Notes and references for Refactoring to Patterns by Joshua Kerievsky (2004), covering software engineering and refactoring."
 ---
 
 # Refactoring to Patterns

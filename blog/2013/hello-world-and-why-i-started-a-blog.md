@@ -2,7 +2,7 @@
 date: 2013-06-05
 slug: hello-world-and-why-i-started-a-blog
 tags: learning,xp,career,apprenticeship
-abstract: "Starting my XPeppers internship in Trento after a 1,600-hour ESF course in Bolzano, using this blog as a public scratchpad through starway-to-orione."
+description: "Starting my XPeppers internship in Trento after a 1,600-hour ESF course in Bolzano, using this blog as a public scratchpad through starway-to-orione."
 related:
   - trying-to-estimate-reading-one-chapter-with-pomodoro
   - surviving-starway-to-orione-vagrant-and-four-languages

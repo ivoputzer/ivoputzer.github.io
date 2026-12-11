@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: philosophy,stoicism,self-help
-abstract: "Notes and references for The Obstacle Is the Way by Ryan Holiday (2014), covering philosophy, stoicism, self-help."
+description: "Notes and references for The Obstacle Is the Way by Ryan Holiday (2014), covering philosophy, stoicism, self-help."
 ---
 
 # The Obstacle Is the Way

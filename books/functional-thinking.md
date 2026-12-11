@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: functional-programming,software-engineering
-abstract: "Notes and references for Functional Thinking by Neal Ford (2014), covering functional programming, software engineering."
+description: "Notes and references for Functional Thinking by Neal Ford (2014), covering functional programming, software engineering."
 ---
 
 # Functional Thinking

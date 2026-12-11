@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: bitcoin,crypto,economics
-abstract: "Notes and references for The Internet of Money by Andreas M. Antonopoulos (2017), covering bitcoin, crypto, economics."
+description: "Notes and references for The Internet of Money by Andreas M. Antonopoulos (2017), covering bitcoin, crypto, economics."
 ---
 
 # The Internet of Money

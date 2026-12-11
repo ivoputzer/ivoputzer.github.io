@@ -2,7 +2,7 @@
 date: 2026-05-07
 slug: explicit-resource-management-using-makes-native-c-memory-teardown-leak-proof
 tags: til,javascript,nodejs,c,memory
-abstract: "V8 sees tiny JS wrappers, not multi-gigabyte C or GPU buffers behind them. Pair [Symbol.dispose]() with ES2025 using blocks for leak-proof native teardown."
+description: "V8 sees tiny JS wrappers, not multi-gigabyte C or GPU buffers behind them. Pair [Symbol.dispose]() with ES2025 using blocks for leak-proof native teardown."
 related:
   - researchers-dont-write-production-software
   - fine-tuning-a-small-local-model-beats-stuffing-ten-thousand-tokens-into-every-prompt

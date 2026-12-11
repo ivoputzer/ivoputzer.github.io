@@ -12,7 +12,7 @@ language: "en"
 status: "read"
 draft: false
 tags: management,lean,business
-abstract: "Notes and references for The Goal by Eliyahu M. Goldratt and Jeff Cox (1984), covering management, lean, business."
+description: "Notes and references for The Goal by Eliyahu M. Goldratt and Jeff Cox (1984), covering management, lean, business."
 ---
 
 # The Goal

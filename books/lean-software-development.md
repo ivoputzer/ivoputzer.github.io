@@ -12,7 +12,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: lean,agile,software-engineering
-abstract: "Notes and references for Lean Software Development by Mary Poppendieck and Tom Poppendieck (2003)."
+description: "Notes and references for Lean Software Development by Mary Poppendieck and Tom Poppendieck (2003)."
 ---
 
 # Lean Software Development

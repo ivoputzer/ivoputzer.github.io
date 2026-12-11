@@ -11,7 +11,7 @@ language: "en"
 status: "read"
 draft: false
 tags: lean,product-management,agile
-abstract: "Notes and references for The Principles of Product Development Flow by Donald G. Reinertsen (2009)."
+description: "Notes and references for The Principles of Product Development Flow by Donald G. Reinertsen (2009)."
 ---
 
 # The Principles of Product Development Flow

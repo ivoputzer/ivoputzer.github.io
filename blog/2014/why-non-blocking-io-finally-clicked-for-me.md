@@ -2,7 +2,7 @@
 date: 2014-06-11
 slug: why-non-blocking-io-finally-clicked-for-me
 tags: nodejs,php,concurrency,architecture
-abstract: "A year after arguing about non-blocking PHP on Stack Overflow at 5 a.m., shipping PHP, Rails, Java, and Node.js made threads vs. an event loop concrete."
+description: "A year after arguing about non-blocking PHP on Stack Overflow at 5 a.m., shipping PHP, Rails, Java, and Node.js made threads vs. an event loop concrete."
 related:
   - wait-why-put-a-nodejs-proxy-in-front-of-a-java-api
   - remote-pair-programming-over-tmate

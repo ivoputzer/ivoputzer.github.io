@@ -7,7 +7,7 @@ kind: oss
 org: "Open Source (@ivoputzer)"
 period: "2014-03 to present"
 tags: nodejs,websockets,minimalism,networking
-abstract: "A 49-line Node.js wrapper over ws and http/https exposing an http.createServer API with automatic TLS detection, HTTP 426 fallback, and clean socket teardown."
+description: "A 49-line Node.js wrapper over ws and http/https exposing an http.createServer API with automatic TLS detection, HTTP 426 fallback, and clean socket teardown."
 urls:
   - https://github.com/ivoputzer/wss
   - https://www.npmjs.com/package/wss

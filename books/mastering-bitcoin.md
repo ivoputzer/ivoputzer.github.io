@@ -11,7 +11,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: bitcoin,blockchain,crypto
-abstract: "Notes and references for Mastering Bitcoin by Andreas M. Antonopoulos (2017), covering bitcoin, blockchain, crypto."
+description: "Notes and references for Mastering Bitcoin by Andreas M. Antonopoulos (2017), covering bitcoin, blockchain, crypto."
 ---
 
 # Mastering Bitcoin

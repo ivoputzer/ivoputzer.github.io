@@ -13,7 +13,7 @@ language: "en"
 status: "queued"
 draft: true
 tags: lean,organizations,agile
-abstract: "Notes and references for Lean Enterprise by Jez Humble, Joanne Molesky, and Barry O'Reilly (2014)."
+description: "Notes and references for Lean Enterprise by Jez Humble, Joanne Molesky, and Barry O'Reilly (2014)."
 ---
 
 # Lean Enterprise

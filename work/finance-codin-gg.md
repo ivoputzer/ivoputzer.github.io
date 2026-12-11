@@ -7,7 +7,7 @@ kind: oss
 org: "Open Source (codin.gg)"
 period: "2023-09 to present"
 tags: nodejs,github-actions,github-pages,crypto,automation
-abstract: "Zero-server daily cryptocurrency market API compiled on scheduled GitHub Actions into static JSON, CSV, and XML endpoints served directly from GitHub Pages."
+description: "Zero-server daily cryptocurrency market API compiled on scheduled GitHub Actions into static JSON, CSV, and XML endpoints served directly from GitHub Pages."
 urls:
   - https://github.com/codin-gg/finance.codin.gg
   - https://codin-gg.github.io/finance.codin.gg/

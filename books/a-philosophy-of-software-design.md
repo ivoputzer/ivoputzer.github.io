@@ -11,7 +11,7 @@ language: "en"
 status: "wishlist"
 draft: true
 tags: software-architecture,software-engineering,design
-abstract: "Notes and references for A Philosophy of Software Design: 2nd Edition by John Ousterhout (2021)."
+description: "Notes and references for A Philosophy of Software Design: 2nd Edition by John Ousterhout (2021)."
 ---
 
 # A Philosophy of Software Design
