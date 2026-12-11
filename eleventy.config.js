@@ -1,9 +1,11 @@
 import { InputPathToUrlTransformPlugin } from '@11ty/eleventy'
+import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight'
 
 const noDraft = ({data: {draft}}) => !draft
 
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(InputPathToUrlTransformPlugin)
+  eleventyConfig.addPlugin(syntaxHighlight)
 
   eleventyConfig.addFilter('pinned', (posts = []) => posts.filter(p => p.data.pinned))
   eleventyConfig.addFilter('unpinned', (posts = []) => posts.filter(p => !p.data.pinned))
