@@ -4,8 +4,12 @@ abstract: "Open-source tools, primitives, and engineering projects built by Ivo 
 ---
 
 <h1>Projects</h1>
+{% if collections.projects.length %}
 <ul>
   {%- for project in collections.projects %}
   <li><a href="{{ project.url }}">{{ project.data.title }}</a></li>
   {%- endfor %}
 </ul>
+{% else %}
+<p>coming soon...</p>
+{% endif %}

@@ -4,8 +4,12 @@ abstract: "books, articles, and videos"
 ---
 
 <h1>Library</h1>
+{% if collections.library.length %}
 <ul>
   {%- for item in collections.library %}
   <li><a href="{{ item.url }}">{{ item.data.title }}</a></li>
   {%- endfor %}
 </ul>
+{% else %}
+<p>coming soon...</p>
+{% endif %}
