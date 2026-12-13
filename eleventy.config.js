@@ -5,7 +5,16 @@ import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight'
 
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(InputPathToUrlTransformPlugin)
-  eleventyConfig.addPlugin(eleventyImageTransformPlugin)
+  eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+    formats: ['webp'],
+    widths: [696, 1392],
+    htmlOptions: {
+      imgAttributes: {
+        sizes: '(max-width: 720px) 100vw, 696px',
+        decoding: 'async',
+      },
+    },
+  })
   eleventyConfig.addPlugin(syntaxHighlight)
 
   eleventyConfig.addPassthroughCopy('avatar.jpeg')
