@@ -1,0 +1,48 @@
+{%- set pageTitle = title or site.handle -%}
+{%- set pageDesc = description or site.description -%}
+{%- set pageUrl = site.url ~ page.url -%}
+{%- set isPost = page.url.startsWith('/blog/') and page.url != '/blog/' -%}
+{%- set cardImage = (ogImage if ogImage and ogImage.startsWith('http') else site.url ~ ogImage) if ogImage else site.avatar -%}
+<meta name="description" content="{{ pageDesc }}">
+<link rel="canonical" href="{{ pageUrl }}">
+<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:description" content="{{ pageDesc }}">
+<meta property="og:url" content="{{ pageUrl }}">
+<meta property="og:type" content="{{ 'article' if isPost else 'website' }}">
+<meta property="og:site_name" content="{{ site.handle }}">
+<meta property="og:image" content="{{ cardImage }}">
+<meta name="twitter:card" content="{{ 'summary_large_image' if ogImage else 'summary' }}">
+{%- if page.url == "/" or page.url == "/whoami/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "{{ site.url }}/#person",
+  "name": {{ site.author | dump | safe }},
+  "alternateName": {{ site.handle | dump | safe }},
+  "url": "{{ site.url }}/",
+  "description": {{ site.description | dump | safe }},
+  "sameAs": {{ site.sameAs | dump | safe }}
+}
+</script>
+{%- elif isPost %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ title | dump | replace('<', '\\u003c') | safe }},
+  "description": {{ pageDesc | dump | replace('<', '\\u003c') | safe }},
+  "datePublished": {{ page.date.toISOString() | dump | safe }},
+  "url": {{ pageUrl | dump | safe }},
+  "image": {{ cardImage | dump | safe }},
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "{{ site.url }}/#person",
+    "name": {{ site.author | dump | safe }},
+    "url": "{{ site.url }}/"
+  }{%- if tags and tags.length %},
+  "keywords": {{ tags | join(', ') | dump | replace('<', '\\u003c') | safe }}{%- endif %}
+}
+</script>
+{%- endif %}

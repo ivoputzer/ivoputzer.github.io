@@ -28,43 +28,6 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addShortcode('year', () => new Date().getFullYear())
 
-  eleventyConfig.addShortcode('jsonld', function () {
-    const { page, site, title, description, tags } = this.ctx
-    let schema
-    if (page.url === '/' || page.url === '/whoami/') {
-      schema = {
-        '@context': 'https://schema.org',
-        '@type': 'Person',
-        '@id': `${site.url}/#person`,
-        name: site.author,
-        alternateName: site.handle,
-        url: `${site.url}/`,
-        description: site.description,
-        sameAs: site.sameAs
-      }
-    } else if (page.url?.startsWith('/blog/') && page.url !== '/blog/') {
-      schema = {
-        '@context': 'https://schema.org',
-        '@type': 'BlogPosting',
-        headline: title,
-        description: description || site.description,
-        datePublished: page.date.toISOString(),
-        url: `${site.url}${page.url}`,
-        inLanguage: 'en',
-        author: {
-          '@type': 'Person',
-          '@id': `${site.url}/#person`,
-          name: site.author,
-          url: `${site.url}/`
-        },
-        ...(tags?.length ? { keywords: tags.join(', ') } : {})
-      }
-    }
-    return schema
-      ? `<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`
-      : ''
-  })
-
   eleventyConfig.addCollection('posts', api => api.getFilteredByGlob('blog/*/*.md'))
   eleventyConfig.addCollection('books', api => api.getFilteredByGlob('books/**/*.md'))
   eleventyConfig.addCollection('work', api => api.getFilteredByGlob('work/**/*.md'))
