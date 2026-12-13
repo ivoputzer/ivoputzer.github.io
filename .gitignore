@@ -1,6 +1,8 @@
 node_modules/
 _site/
 _scripts/
-_meta
+_meta/
+_drafts/
+
 todo.md
 .DS_Store
