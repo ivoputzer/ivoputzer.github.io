@@ -10,6 +10,8 @@ related:
 
 # Study Notes: Analysis vs. Design ("Just Tell Me What to Code!")
 
+![A split architectural blueprint transitioning smoothly from rough charcoal pencil sketches on the left into a crisp, balanced teal and crimson structural truss on the right.](i-just-need-to-understand-what-to-do-and-code-it.webp)
+
 Quick notes answering the four onboarding questions after finishing Chapter 1 of *Applying UML and Patterns*:
 
 * **What is analysis?** Figuring out *what* the problem actually is. What the domain looks like, what rules exist in the real world, and what the system needs to do without worrying about classes or databases yet.

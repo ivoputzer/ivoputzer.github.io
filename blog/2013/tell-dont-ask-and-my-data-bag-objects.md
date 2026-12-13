@@ -13,6 +13,8 @@ books:
 
 # Tell, Don't Ask (And Realizing My Objects Were Just Data Bags)
 
+![A passive open canvas drawstring bag spilling tiny geometric tokens on the left contrasted with a self-contained sleek mechanical clockwork sphere acting autonomously on the right.](tell-dont-ask-and-my-data-bag-objects.webp)
+
 Section 3 of the study path pairs three short Pragmatic Bookshelf articles: [*Keep It DRY, Shy, and Tell the Other Guy*](https://web.archive.org/web/20130731/http://media.pragprog.com/articles/may_04_oo1.pdf), [*Tell, Don't Ask*](https://web.archive.org/web/20130731/http://pragprog.com/articles/tell-dont-ask), and [*The Art of Enbugging*](https://web.archive.org/web/20130731/http://media.pragprog.com/articles/jan_03_enbug.pdf), right before the [String Calculator Kata](https://web.archive.org/web/20130731/https://github.com/xpeppers/string-calculator-kata).
 
 Reading them made me realize I haven't actually been writing object-oriented code at all. I have just been writing procedural scripts and wrapping `class` or constructor functions around them.

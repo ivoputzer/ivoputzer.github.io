@@ -11,6 +11,8 @@ related:
 
 # From WordPress Plugins to Magento, Vagrant, and Pre-Kickoff Traffic Spikes
 
+![A sturdy teal shipping container box holding a miniature glowing server rack being hoisted smoothly across a bridge from a cluttered workshop desk onto a clean cloud platform, with crimson surge waves breaking cleanly below.](goodbye-works-on-my-machine-vagrant-and-magento.webp)
+
 Before September, I had written a handful of custom WordPress plugins for freelance clients, so when I heard I was joining the team building a PHP Magento payment plugin connecting a video-streaming platform's accounting flow with an external bank payment gateway, part of me thought: *okay, another PHP CMS plugin, how bad can it be?*
 
 **Not even remotely the same league!**

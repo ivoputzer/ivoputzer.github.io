@@ -13,6 +13,8 @@ books:
 
 # Spotting SOLID Violations Inside Twenty Lines (Racing Car Katas)
 
+![A sleek minimalist vintage racing car dashboard gauge with a glowing crimson alarm needle, where a tangled sensor wire is cleanly unplugged into a neat modular teal socket.](spotting-solid-violations-in-thirty-lines-racing-car-katas.webp)
+
 Up until this week, whenever I heard developers mention the [SOLID principles](https://web.archive.org/web/20130819/http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod), my brain kind of tuned out. Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion: five giant textbook names that sounded like something you only worry about in huge 100,000-line Java systems.
 
 Then [`starway-to-orione`](https://web.archive.org/web/20130819/https://github.com/xpeppers/starway-to-orione) threw me at Emily Bache's [Racing Car Katas](https://web.archive.org/web/20130819/https://github.com/emilybache/Racing-Car-Katas).

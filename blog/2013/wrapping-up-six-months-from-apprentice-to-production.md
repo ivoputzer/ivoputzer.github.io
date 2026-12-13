@@ -13,6 +13,8 @@ books:
 
 # Six Months In: A Contract, an Apartment in Trento, and *Release It!*
 
+![A brass apartment key resting beside a minimalist Alpine mountain silhouette and a glowing teal server lighthouse beacon standing steady against incoming waves.](wrapping-up-six-months-from-apprentice-to-production.webp)
+
 Six months ago this week, I rode the morning train down from Bolzano for my very first day as an XPeppers intern, thinking I already knew how to build web apps because I could ship solo PHP sites.
 
 A lot changed since June. In October my full-time contract got finalized, which meant I finally stopped spending two hours every single day sitting on regional trains and rented an apartment right here in Trento with [Marino](https://www.linkedin.com/in/marinomeneghel/), a classmate from our Bolzano ESF course who also landed a dev job in town. Getting those two hours of my evenings back (and living on my own schedule in a new city) feels like a massive jump in autonomy.

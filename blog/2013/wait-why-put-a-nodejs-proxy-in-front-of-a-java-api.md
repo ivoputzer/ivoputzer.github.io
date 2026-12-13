@@ -10,6 +10,8 @@ related:
 
 # Why Put a Node.js App in Front of a Java REST API?
 
+![A sleek fast crimson speedboat gliding smoothly in front of a heavy, solid charcoal and teal cargo freighter, both moving in perfect alignment across calm geometric waves.](wait-why-put-a-nodejs-proxy-in-front-of-a-java-api.webp)
+
 Last month I rolled off pure study exercises onto my first real client delivery team, helping build an online merchant promotions backoffice. Looking at the system diagram on day one, one piece immediately confused me.
 
 The core backend was a clean Java RESTful API, designed so external consumers could use it directly. Sitting right in front of it for our web backoffice, though, was an Express and Node.js application rendering server-side templates and proxying requests back to the Java services.

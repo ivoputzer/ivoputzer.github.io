@@ -10,6 +10,8 @@ related:
 
 # Sacred Pomodoros and Blowing My First Estimate by 2x
 
+![A stylized crimson tomato kitchen timer ticking beside an unexpectedly thick open hardcover book whose pages fan out into twice as many geometric bookmark ribbons.](trying-to-estimate-reading-one-chapter-with-pomodoro.webp)
+
 One of the first things I noticed in the Trento office is that the [Pomodoro Technique](https://web.archive.org/web/20130612/http://pomodorotechnique.com/) is not some productivity blog gimmick here. The Pomodoro is sacred.
 
 If you walk up to a desk to ask something and someone silently points a finger at a ticking timer, you turn right around and wait. Nobody takes it personally. Better yet, people actually sync their timers across the room so the 25-minute focus block stays quiet and everyone gets up to take the 5-minute break together for coffee or a quick chat. After months of coding alone with twenty browser tabs open, that rhythm feels really good.

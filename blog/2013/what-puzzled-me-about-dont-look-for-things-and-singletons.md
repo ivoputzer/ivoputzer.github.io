@@ -11,6 +11,8 @@ related:
 
 # Notes on Miško Hevery's Talks: Singletons and "Don't Look For Things!"
 
+![A tangled web of charcoal strings all pulling blindly toward a single oversized crimson monolith at the center, contrasted with clean parallel teal conduits passing tools directly hand to hand.](what-puzzled-me-about-dont-look-for-things-and-singletons.webp)
+
 Section 2 of [`starway-to-orione`](https://web.archive.org/web/20130703/https://github.com/xpeppers/starway-to-orione) has four Google Tech Talks by Miško Hevery. Today I watched [*Don't Look For Things!*](https://web.archive.org/web/20130703/http://misko.hevery.com/2008/11/11/clean-code-talks-dependency-injection/) and [*Global State and Singletons*](https://web.archive.org/web/20130703/http://misko.hevery.com/2008/11/21/clean-code-talks-global-state-and-singletons/), and they basically attacked every line of PHP I wrote in 2012.
 
 ## What I learned

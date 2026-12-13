@@ -12,6 +12,8 @@ books:
 
 # Hello World (And Why I Finally Started Writing Things Down)
 
+![An open spiral notebook and fountain pen on a minimalist desk beside an Alpine train window silhouette, with a trail of small geometric teal and crimson stepping stones leading toward a bright horizon.](hello-world-and-why-i-started-a-blog.webp)
+
 Every developer blog seems to start the same way: someone puts up a fresh site, promises to post twice a week forever, writes three articles, and disappears. I am going to skip the big promises and just keep this simple.
 
 My name is Ivo, I am twenty-two, and for the last year I have been doing small freelance PHP and web jobs while attending a 1,600-hour European Social Fund (ESF) course in Bolzano called [*The Mobile Development Experience*](https://web.archive.org/web/20130605/http://www.redoddity.it/courses/fse-the-mobile-development-experience/). This week that course moved into its internship phase, which means catching the train down to Trento every morning to intern at [XPeppers](https://web.archive.org/web/20130605/http://www.xpeppers.com/).

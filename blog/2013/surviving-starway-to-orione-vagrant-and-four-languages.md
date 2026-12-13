@@ -14,6 +14,8 @@ books:
 
 # Surviving Starway to Orione: Vagrant, Git, and Four Languages at Once
 
+![Four distinct geometric origami polyhedra in charcoal, teal, crimson, and off-white ascending a clean diagonal staircase toward a minimalist constellation of stars.](surviving-starway-to-orione-vagrant-and-four-languages.webp)
+
 When I started commuting down to Trento back in June, I secretly hoped my previous year of freelance PHP work would give me a comfortable head start. Instead, spending the summer working through [`starway-to-orione`](https://web.archive.org/web/20130828/https://github.com/xpeppers/starway-to-orione) and its [languages](https://web.archive.org/web/20130828/https://github.com/xpeppers/starway-to-orione/blob/master/study-path/languages) and [tools](https://web.archive.org/web/20130828/https://github.com/xpeppers/starway-to-orione/blob/master/study-path/tools) paths felt like having the rug pulled out from under me every Monday morning.
 
 It wasn't just writing tests before code. It was having almost every tool I used to lean on swapped out at the exact same time.

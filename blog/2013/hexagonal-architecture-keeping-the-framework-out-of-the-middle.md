@@ -12,6 +12,8 @@ books:
 
 # Hexagonal Architecture: Pushing the Database to the Edge
 
+![A bold luminous crimson hexagon floating cleanly at the center, surrounded by detached modular teal plugs and cylindrical database icons orbiting on the outer perimeter with crisp geometric connector ports.](hexagonal-architecture-keeping-the-framework-out-of-the-middle.webp)
+
 Moving from my older freelance WordPress and Joomla projects into a Java REST backend, a Node.js web app, and Magento over the past few weeks showed me how fast frameworks and CMSs try to eat your entire codebase.
 
 In almost every PHP or Java tutorial online, the framework sits right in the middle of everything. Controllers talk straight to ORM models or global helpers, framework hooks sit inside business calculations, and half your logic cannot run without booting a full web server and a MySQL instance.

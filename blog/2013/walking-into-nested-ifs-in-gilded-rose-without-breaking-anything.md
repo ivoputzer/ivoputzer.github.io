@@ -13,6 +13,8 @@ books:
 
 # Walking Into Ugly Nested `if`s Without Breaking Anything (Gilded Rose)
 
+![A delicate gilded geometric rose encased inside a dense labyrinth of nested concentric charcoal brackets, gently illuminated by a protective teal safety net woven around the outside.](walking-into-nested-ifs-in-gilded-rose-without-breaking-anything.webp)
+
 If the earlier katas felt neat and small, Section 4 of [`starway-to-orione`](https://web.archive.org/web/20130904/https://github.com/xpeppers/starway-to-orione) throws you straight into the mud. After reading the first three chapters of Martin Fowler's *Refactoring* and watching Sandro Mancuso walk through the [Trip Service Kata](https://web.archive.org/web/20130904/https://github.com/sandromancuso/trip-service-kata), you open [`GildedRose`](https://web.archive.org/web/20130904/https://github.com/joebew42/GildedRose) and stare at a wall of nested `if` statements that looks like this:
 
 ```java

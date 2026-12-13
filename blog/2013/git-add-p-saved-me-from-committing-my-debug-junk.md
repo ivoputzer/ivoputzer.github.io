@@ -11,6 +11,8 @@ related:
 
 # TIL: `git add -p` Saved Me From Committing My Debug Junk
 
+![An overhead view of a drafting table where a clean crimson scalpel carefully separates neat teal code-block paper slips from tangled crumpled charcoal scraps, selecting only the clean hunks to place into a tidy box.](git-add-p-saved-me-from-committing-my-debug-junk.webp)
+
 Out of habit, I used to run `git add .` before every commit, which is the fastest way to accidentally push a leftover `var_dump()` or `System.out.println()` that I dropped into a method ten minutes earlier.
 
 Pairing today showed me `git add -p` (`--patch`). Instead of staging whole files blindly, Git walks you through every changed hunk one at a time and asks what to do with it:

@@ -13,6 +13,8 @@ books:
 
 # The Three Laws of TDD and Feeling Painfully Slow on the Sales Kata
 
+![Three interlocking circular geometric gears in crimson, teal, and charcoal turning in a calm rhythmic loop beside a miniature mechanical receipt roll.](three-laws-of-tdd-and-feeling-slow-on-the-sales-kata.webp)
+
 Reading Chapter 9 of *Clean Code* ("The Three Laws of TDD") alongside Kent Beck's *Test-Driven Development: By Example* sounds super disciplined on paper:
 
 1. You may not write production code until you have written a failing unit test.

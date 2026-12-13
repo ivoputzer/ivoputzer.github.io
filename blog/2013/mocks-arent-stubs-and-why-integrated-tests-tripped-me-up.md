@@ -11,6 +11,8 @@ related:
 
 # Mocks, Stubs, and Getting Pulled in Two Directions at Once
 
+![Two contrasting mechanical balance scales facing each other: one holding tightly chained interlocking gears in crimson, the other holding cleanly isolated teal puzzle pieces suspended on fine geometric lines.](mocks-arent-stubs-and-why-integrated-tests-tripped-me-up.webp)
+
 My head is officially spinning after Section 5 of [`starway-to-orione`](https://web.archive.org/web/20130924/https://github.com/xpeppers/starway-to-orione).
 
 First I read Martin Fowler's [*Mocks Aren't Stubs*](https://web.archive.org/web/20130924/http://martinfowler.com/articles/mocksArentStubs.html), which cleared up a vocabulary mess I have been making all summer. I kept calling every fake test object a "mock." Turns out a **stub** just returns canned answers so you can check state at the end, while a **mock** checks behavior, verifying that object A actually sent the expected message to object B.
