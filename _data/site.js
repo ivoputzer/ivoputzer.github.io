@@ -3,6 +3,7 @@ export default async function () {
     url: 'https://ivoputzer.github.io',
     handle: '@ivoputzer',
     author: 'Ivo von Putzer',
+    avatar: 'https://ivoputzer.github.io/avatar.jpeg',
     description: 'Full-stack engineer shipping software since 2012. Minimal Node.js, local AI, eXtreme Programming, engineering notes, and open-source work.',
     sameAs: [
       'https://github.com/ivoputzer',
