@@ -218,6 +218,11 @@ body > footer ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; list-style:
   margin-bottom: 2.25rem;
 }
 
+.intro picture {
+  flex-shrink: 0;
+  line-height: 0;
+}
+
 .avatar {
   width: 72px;
   height: 72px;

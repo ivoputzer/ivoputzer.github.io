@@ -6,7 +6,7 @@ related:
   - why-im-moving-to-malta
 ---
 
-<img src="https://gravatar.com/avatar/33306f26f821bf9844d239aebf78e8b0f0b52b209c69bd74b34a9bba27ea5efe?s=696" width="696" height="696" alt="Ivo von Putzer" decoding="async">
+<img src="/avatar.jpeg" width="696" height="696" alt="Ivo von Putzer" decoding="async">
 
 ## I am a developer by heart. I like building things ~~for the web~~ that don't exist but should, and take things that do exist to make them simpler, faster, and harder to break. I like solving problems in effective ways!
 

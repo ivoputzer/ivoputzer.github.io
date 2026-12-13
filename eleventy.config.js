@@ -1,9 +1,14 @@
 import { InputPathToUrlTransformPlugin } from '@11ty/eleventy'
+import { eleventyImageTransformPlugin } from '@11ty/eleventy-img'
+
 import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight'
 
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(InputPathToUrlTransformPlugin)
+  eleventyConfig.addPlugin(eleventyImageTransformPlugin)
   eleventyConfig.addPlugin(syntaxHighlight)
+
+  eleventyConfig.addPassthroughCopy('avatar.jpeg')
   eleventyConfig.addPassthroughCopy('favicon.png')
   eleventyConfig.addPassthroughCopy('apple-touch-icon.png')
   eleventyConfig.addPassthroughCopy('feed.xsl')
