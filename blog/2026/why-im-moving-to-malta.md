@@ -12,6 +12,8 @@ related:
 
 # Why I'm Moving to Malta (And What Kind of Engineering Problems I Want to Solve Next)
 
+![Minimalist geometric silhouettes of Alpine mountain peaks transitioning seamlessly across a calm teal Mediterranean horizon into warm limestone Maltese coastal arches under a crimson sun.](why-im-moving-to-malta.webp)
+
 Growing up in Northern Italy speaking Italian, German, and English, your career map usually comes with one default arrow pointing north. Sooner or later, people expect you to pack for Munich, Zurich, or Vienna.
 
 Instead, I flew south to Malta from October 7 to 24 for a two-week reset. After spending the previous stretch tucked away in Piovere and Tignale, quiet cliffside villages perched high above Lake Garda, I wanted a real change of air and an honest vibe check on where to build the next chapter of my life.

@@ -16,6 +16,8 @@ books:
 
 # When Writing Code Becomes Cheaper Than Reading It
 
+![A high-speed industrial conveyor belt rapidly dumping a huge, jammed pileup of spotless, gleaming off-white wrapped boxes right in front of a single narrow charcoal manual quality-inspection desk lit by one overhead teal magnifying lamp, where close inspection beneath the lens exposes sharp crimson-rose hairline cracks hidden inside an otherwise flawless box.](when-writing-code-becomes-cheaper-than-reading-it.webp)
+
 For most of my career, writing code was the slow part. An engineer spent two days thinking through edge cases, structuring modules, and typing out 300 lines. By the time a pull request opened, the code had already survived hours of human friction. Reviewing it took twenty minutes because the hard thinking had already happened.
 
 AI inverted that ratio overnight.

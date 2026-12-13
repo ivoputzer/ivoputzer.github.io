@@ -11,6 +11,8 @@ related:
 
 # I Lost My Domain, Reclaimed My Archive, and Moved Back to GitHub Pages
 
+![A bright crimson geometric lighthouse key unlocking a weathered wooden archive chest of crisp plain-text cards, arranged neatly on a minimalist stone table.](i-lost-my-domain-reclaimed-my-archive-and-moved-back-to-gh-pages.webp)
+
 There is a specific kind of developer embarrassment reserved for typing your own name into a browser and discovering that your old blog now belongs to a domain squatter.
 
 That is what happened to `ivoputzer.blog`. Between leaving Claranet in late 2022, life throwing its share of curveballs outside of code, and disappearing down local-AI and systems R&D rabbit holes, a renewal notice slipped past my inbox filter. By the time I noticed, the domain was gone, parked and waiting for ransom.

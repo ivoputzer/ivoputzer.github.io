@@ -11,6 +11,8 @@ related:
 
 # TIL: Explicit Resource Management (`using`) Makes Native C Memory Teardown Leak-Proof in Node
 
+![A tiny sleek crimson key floating over a massive underwater teal iceberg block, connected by a taut mechanical spring that snaps cleanly shut the moment a bracket closes.](explicit-resource-management-using-makes-native-c-memory-teardown-leak-proof.webp)
+
 V8 garbage collection and `FinalizationRegistry` cannot reliably release native C or Metal GPU buffers allocated via Node-API: V8 only sees a tiny JavaScript wrapper on its heap, not the gigabytes of model weights or KV-cache pinned behind that raw C pointer, so it feels zero memory pressure to run a collection cycle before unified memory fills up. Manual `.dispose()` calls solve GC laziness right up until an early `return` or thrown error skips cleanup.
 
 Implement `[Symbol.dispose]()` for synchronous `using` scopes, and `[Symbol.asyncDispose]()` for `await using` whenever async work (like waiting on a GPU command stream or worker thread) has to finish before `free()` touches the pointer:

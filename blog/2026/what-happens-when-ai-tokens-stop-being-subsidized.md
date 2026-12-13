@@ -13,6 +13,8 @@ books:
 
 # What Happens When AI Tokens Stop Being Subsidized?
 
+![A delicate geometric bridge supported by a removable teal adapter joint connecting a clean architectural core to a volatile crimson fuel gauge.](what-happens-when-ai-tokens-stop-being-subsidized.webp)
+
 Over the past two years, I have watched normally cautious engineering teams throw away fifteen years of vendor-risk instinct whenever an AI feature lands on the roadmap. Teams that would agonize for weeks before marrying a proprietary database or auth provider happily wire their core product workflows, background workers, and customer-facing endpoints straight into a single hosted LLM vendor's SDK.
 
 Almost everyone is building on a quiet assumption: that frontier API tokens will only ever get cheaper, faster, and easier to access.

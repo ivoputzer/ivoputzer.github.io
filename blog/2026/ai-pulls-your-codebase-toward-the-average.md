@@ -14,6 +14,8 @@ books:
 
 # AI Pulls Your Codebase Toward the Average
 
+![A swirling beige vortex pulling identical grey geometric blocks toward the center, while a sharp crimson plumb line and teal structural grid hold a crisp minimalist form steady.](ai-pulls-your-codebase-toward-the-average.webp)
+
 I use AI coding assistants and autonomous agents almost every day now. Every session feels fast in the moment: describe what you want, watch fifty lines appear in three seconds, see the tests turn green, and move on. Yet whenever I let my guard down for even a week on one of my own repositories, I start feeling a very familiar drag. Nothing is obviously broken, yet files feel heavier than they need to be. Helpers duplicate logic, defensive wrappers check conditions that cannot happen, and simple flows pass through extra layers I never would have written by hand.
 
 During my consulting years, I used to see that exact same decay when fifteen developers worked on one codebase without pair programming, shared ownership, or continuous refactoring. **AI didn't invent this problem; it just lets a single engineer recreate a 15-person mess at 10x the speed.**

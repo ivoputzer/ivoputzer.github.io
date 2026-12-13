@@ -13,6 +13,8 @@ books:
 
 # AI Erased the False Choice Between Managing People and Writing Code
 
+![Two previously diverging railroad tracks curving gracefully back together into a single unified crimson and teal line leading toward a bright geometric horizon.](ai-erased-the-false-choice-between-managing-people-and-writing-code.webp)
+
 Somewhere around year seven or eight of an engineering career, almost every company hands you the same Ultimatum Fork.
 
 Go left onto the management track: take over 1:1s, hiring, roadmaps, and cross-team bottlenecks, and quietly accept that within eighteen months you will stop touching production code because you cannot be a blocking dependency on sprints. Or go right onto the senior individual contributor track: stay close to the architecture and runtime, and pretend team morale, fuzzy priorities, and junior growth belong strictly to somebody else's calendar.

@@ -14,6 +14,8 @@ books:
 
 # Why "Move Fast and Break Things" Fails in Enterprise Systems
 
+![A sleek speeding crimson race car skidding to a halt against a solid teal steel guardrail just inches in front of a massive open charcoal bank vault filled with neatly stacked accounting ledgers and balanced brass scales, symbolizing reckless speed meeting real financial systems protected by strong safeguards.](why-move-fast-and-break-things-fails-in-enterprise-systems.webp)
+
 *"Move fast and break things"* made rough economic sense for early consumer social feeds. If a photo carousel glitched for twenty minutes on a Tuesday afternoon, nobody lost money, no regulator called, and an engineer pushed a hotfix.
 
 Spend a few years working on payment gateways, partner reservation engines, or enterprise backoffice ledgers, and that slogan stops sounding scrappy immediately.

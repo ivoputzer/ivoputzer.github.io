@@ -15,6 +15,8 @@ books:
 
 # Why Modern Stacks Collapse Under Their Own Weight
 
+![A tiny sleek crimson origami paper boat gliding effortlessly past a towering, listing cargo ship overloaded with teetering stacked charcoal boxes.](why-modern-stacks-collapse-under-their-own-weight.webp)
+
 Every greenfield project starts with an intoxicating burst of speed. You scaffold a modern meta-framework, drop in an ORM, wire up an auth SDK, pull in a state library, a validation wrapper, a UI kit, and twenty small utility packages. By Friday afternoon you have a working demo, and everyone feels unstoppable.
 
 Eighteen months later, working inside that exact same repository feels like wading through wet concrete.
