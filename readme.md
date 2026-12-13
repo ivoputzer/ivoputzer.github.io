@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./avatar.jpeg" alt="Ivo von Putzer" width="200" align="center" style="border-radius: 50%">
+<img src="https://ivoputzer.github.io/avatar.jpeg" alt="Ivo von Putzer" width="200" align="center" style="border-radius: 50%">
 
 <br>
 <a href="https://ivoputzer.github.io" align=center>
