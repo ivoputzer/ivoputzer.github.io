@@ -11,6 +11,8 @@ related:
 
 # When the Payment Webhook Arrives Before the Customer's Browser Redirect
 
+![Two sleek racing arrows on parallel geometric tracks approaching a locked vault gate: the fast crimson webhook dart arriving cleanly ahead of the teal browser arrow, with an atomic latch clicking shut once.](when-the-payment-webhook-arrives-before-the-customers-browser-redirect.webp)
+
 Testing a hosted payment gateway on localhost tricks you into thinking checkout follows a polite sequence: the customer pays on the bank's page, their browser redirects back to your `return_url`, and a moment later the bank sends its background server-to-server webhook.
 
 On real networks, those two requests race each other constantly:

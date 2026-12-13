@@ -11,6 +11,8 @@ related:
 
 # When One MySQL Instance Isn't Enough: Surviving a Destructive Royalty Pipeline on AWS RDS
 
+![A single strained cylindrical database tower fanning out into a clean branching row of cloned teal snapshot cylinders, each protected by a crimson checkpoint flag.](when-one-mysql-node-isnt-enough-aws-rds-aggregations.webp)
+
 Most of my SQL experience before this summer lived inside tidy local databases where a four-table `JOIN` comes back in twelve milliseconds. Then [Christian Fei](https://github.com/christian-fei) and I got pulled into an urgent crunch for a background-music licensing startup that needed millions of in-store play logs processed into accurate royalty payouts before a hard business deadline.
 
 Both of us were juniors, the legacy macro they used to calculate payouts had stopped holding up, and nobody knew how to touch the old setup without breaking something. Pretty quickly it turned into a week of all-nighters with just the two of us in the room, our CEO telling us how much AWS quota we were cleared to burn, and the client's CEO on call helping us reverse-engineer how the royalty math was actually supposed to work.

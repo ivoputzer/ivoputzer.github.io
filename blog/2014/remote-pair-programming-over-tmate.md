@@ -13,6 +13,8 @@ books:
 
 # Remote Pair Programming Over `tmate` (Or: Help, I Can't Use My Mouse)
 
+![A split minimalist desk seen from above with two pairs of hands typing in sync on mechanical keyboards, while a lone computer mouse sits crossed out in crimson off to the side.](remote-pair-programming-over-tmate.webp)
+
 Sitting next to someone at the same desk in Trento and sliding one keyboard back and forth felt normal pretty quickly. Last month, though, I joined a Ruby on Rails project building a custom CMS for spinning up digital-content storefronts, and I had to pair remotely across cities with [Giuseppe Capizzi](https://github.com/gcapizzi).
 
 We tried video-call screen sharing for maybe ten minutes before giving up. As soon as bandwidth dips, the font turns into unreadable soup, cursor clicks lag behind your voice, and only one person can actually touch the code.

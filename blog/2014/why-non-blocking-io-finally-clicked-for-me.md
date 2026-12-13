@@ -11,6 +11,8 @@ related:
 
 # Why Non-Blocking I/O Finally Clicked for Me
 
+![A single agile teal circular loop smoothly dispatching and catching multiple orbiting crimson and charcoal packets simultaneously, contrasted with a stalled vertical queue of waiting blocks.](why-non-blocking-io-finally-clicked-for-me.webp)
+
 In May last year, right before starting my internship, I stayed up until 5:43 a.m. writing a Stack Overflow answer on [how to write non-blocking applications in PHP](https://stackoverflow.com/questions/16313224/write-php-non-blocking-applications/16313340#16313340) and why Node.js approaches I/O differently. Re-reading that answer a year later is funny: I knew the buzzwords well enough to get ten upvotes, even though my mental model of what the operating system was actually doing was half guesswork.
 
 After twelve months bouncing between PHP, Ruby on Rails, Java REST services, and Node.js in daily work, the difference between worker threads and an event loop finally feels physical rather than magical.

@@ -11,6 +11,8 @@ related:
 
 # TIL: Why MySQL `utf8` Silently Truncates Four-Byte Characters (`utf8mb4`)
 
+![A row of four colorful geometric blocks sliding into a narrow three-slot charcoal tray, where the fourth crimson block is cleanly sheared off at the edge, contrasted with a wider four-slot teal tray beside it.](why-mysql-utf8-silently-truncates-four-byte-characters.webp)
+
 MySQL's `utf8` character set is not full UTF-8. For historical reasons it caps every character at three bytes, so the moment a user submits a four-byte Unicode character (like an emoji or less-common CJK symbols), MySQL either throws `Incorrect string value: '\xF0\x9F...'` under strict mode or silently truncates the string from that character onward when strict mode is off.
 
 Real four-byte UTF-8 in MySQL 5.5+ is called `utf8mb4`, and you have to set it on both the table definition and the client connection handshake (`SET NAMES utf8` will still strip four-byte characters on the way into a `utf8mb4` column):
