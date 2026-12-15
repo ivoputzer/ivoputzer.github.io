@@ -11,6 +11,8 @@ related:
 
 # TIL: Java 8 Streams Aren't Always Cleaner (Or Faster) Than a Plain `for` Loop
 
+![A clean direct circular race track loop in crisp crimson running swiftly beside a complex multi-stage conveyor belt of stacked teal hoppers and gears.](java-8-streams-arent-always-cleaner-or-faster-than-a-for-loop.webp)
+
 When Java 8 streams first land in a codebase, it is tempting to rewrite every loop as `.stream().filter().map()`. Pairing with [Matteo Pierro](https://github.com/MatteoPierro) while profiling inner graph-traversal loops this week reminded us why that habit breaks down inside algorithmic hot paths.
 
 Chaining streams inside a loop that runs thousands of times per path search carries two real costs. First, every pipeline allocates stream stages, lambdas, and often boxed primitives unless you carefully stick to `DoubleStream` or `IntStream`. Second, the moment you hit a bug and open the debugger, a clean three-line loop turns into a dozen frames of `ReferencePipeline` and synthetic lambda classes.

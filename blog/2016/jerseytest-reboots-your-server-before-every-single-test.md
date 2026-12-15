@@ -13,6 +13,8 @@ urls:
 
 # Why `JerseyTest` Reboots Your Server Before Every Single Test (And Fighting `@BeforeClass`)
 
+![A heavy charcoal server box being repeatedly lifted and dropped on a crimson spring before every small teal test cube along a conveyor line, creating an exaggerated bounce arc.](jerseytest-reboots-your-server-before-every-single-test.webp)
+
 Writing JAX-RS endpoint tests with `JerseyTest` in JUnit 4 looks tidy at first, right until your test class grows past ten methods and you notice the embedded container tearing down and booting back up before every single `@Test`.
 
 That happens because `JerseyTest` annotates its own `setUp()` and `tearDown()` methods with `@Before` and `@After`. Each test method gets a fresh Grizzly or Jetty instance, which isolates state at the cost of burning seconds on every assertion.

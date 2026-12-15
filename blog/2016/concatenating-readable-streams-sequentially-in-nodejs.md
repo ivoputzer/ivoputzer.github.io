@@ -13,6 +13,8 @@ urls:
 
 # TIL: Concatenating N Readable Streams Sequentially in Node.js Without Extra Packages
 
+![Three separate teal and charcoal fluid ribbons flowing seamlessly one after another into a single unified crimson funnel pipe with smooth unbroken laminar lines.](concatenating-readable-streams-sequentially-in-nodejs.webp)
+
 To join an ordered array of Node.js `Readable` streams into a single output stream without buffering everything in memory or pulling in a third-party package, pipe each source into a shared `PassThrough` stream with `{ end: false }` and wait for its `end` event before piping the next one:
 
 ```javascript
