@@ -13,6 +13,8 @@ urls:
 
 # Agile Venture Bolzano 2019: Bringing Fifteen Speakers and Two Stages to NOI Techpark
 
+![Minimalist industrial dark-foam architectural facade blocks framed against sharp Alpine peaks, with two glowing crimson and teal stage arcs radiating concentric sound waves.](agile-venture-bolzano-2019-at-noi-techpark.webp)
+
 On May 10, we pulled off something I had wanted to see in South Tyrol for years: [Agile Venture Bolzano](https://agile-venture-bolzano.github.io/2019/), a completely free, one-day community conference dedicated to eXtreme Programming, Lean, and Agile craft.
 
 Getting fifteen speakers onto two stages in a single day took months of coordination across so many people that trying to list everyone guarantees I will accidentally leave someone out: [Paolo D'Incau](https://github.com/pdincau), [Pietro Di Bello](https://github.com/xpepper), [Marco Fracassi](https://github.com/fracassi-marco), [Davide Bontempelli](https://github.com/ilbonte), [Marco Dallagiacoma](https://github.com/dallagi), [Silvia Aimone](https://github.com/silviaaimone), the Fightbean crew, and everyone else who helped behind the scenes (thank you all!).

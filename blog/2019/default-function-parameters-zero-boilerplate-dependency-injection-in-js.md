@@ -11,6 +11,8 @@ related:
 
 # TIL: Default Function Parameters Give You Zero-Boilerplate Dependency Injection in JS
 
+![A clean geometric cylinder with a built-in snap-in teal default plug that slides out effortlessly to accept a crimson test plug with zero extra scaffolding.](default-function-parameters-zero-boilerplate-dependency-injection-in-js.webp)
+
 You do not need `proxyquire`, `rewire`, or module-loader hijacks just to stub `https.get` or `fetch` in JavaScript unit tests. Accept external I/O as a trailing destructured ES6 default parameter (`{ get } = https`) instead:
 
 ```javascript
