@@ -14,6 +14,8 @@ urls:
 
 # Live TDD on Twitch: Why My First Dummy Test Immediately Caught a Real Bug
 
+![A glowing minimalist checkerboard grid of Conway cellular automata squares in teal and crimson framed inside a clean broadcast viewfinder with a green-teal checkmark pulse.](live-coding-tdd-and-ci-on-twitch-game-of-life.webp)
+
 At Claranet, producing technical content came with stepping into a Technical Principal role. Having spent time behind the scenes helping colleagues run company livestreams before, on June 10 it was finally my turn to sit in front of the camera for a single evening session on Twitch, walking through Conway's Game of Life in Node.js.
 
 Even with a proper studio setup ready from the lakehouse, the opening minutes were still surreal. We started slightly late, and talking into an empty microphone before anyone arrives in chat feels genuinely strange. Fortunately, twenty to thirty people, mostly colleagues, quickly jumped into the stream and started firing questions and comments back onto the screen. Within minutes, the awkward monologue turned into a remote mob programming session.

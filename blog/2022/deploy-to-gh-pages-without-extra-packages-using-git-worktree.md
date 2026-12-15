@@ -11,6 +11,8 @@ related:
 
 # TIL: Deploy to `gh-pages` Without Extra Packages Using `git worktree`
 
+![A minimalist bonsai tree branching cleanly into two separate pots sharing a single root system, with one crisp crimson branch dropping static geometric pages directly onto a shelf.](deploy-to-gh-pages-without-extra-packages-using-git-worktree.webp)
+
 Pulling in a third-party `gh-pages` npm package (and dozens of transitive dependencies) just to push a static build folder to another Git branch is unnecessary weight. `git worktree` lets you mount an orphan `gh-pages` branch straight onto your ignored output directory (`_site` or `dist`):
 
 ```bash

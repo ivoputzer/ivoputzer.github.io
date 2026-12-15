@@ -11,6 +11,8 @@ related:
 
 # TIL: Pull-Based Work Stealing Across `node:worker_threads`
 
+![Three geometric robotic arms reaching independently into a shared central tray of varied crimson and teal blocks, pulling the next piece the instant their hand is free.](pull-based-work-stealing-across-node-worker-threads.webp)
+
 Slicing a batch of CPU-heavy tasks into static chunks upfront (`chunks[workerId]`) across `node:worker_threads` wastes cores whenever one slow job lands in a single thread's bucket while the other workers finish early and sit idle.
 
 Instead, keep a single `index` cursor on the main thread and turn `parentPort` into a pull queue: spawn `N` persistent workers, hand each one initial task, and send `jobs[index++]` every time a worker posts back a result:

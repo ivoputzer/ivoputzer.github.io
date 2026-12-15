@@ -13,6 +13,8 @@ urls:
 
 # Why I Sat on codin.gg for Fourteen Months Before Launching Today
 
+![A crisp minimalist architectural seed crystal resting patiently under a glass dome across fourteen subtle lunar phases before sprouting clean crimson and teal geometric facets.](why-i-sat-on-codin-gg-for-fourteen-months.webp)
+
 On November 12, 2021, I paid \$121.76 for a `.gg` domain name and left it sitting untouched in my registrar account for over a year.
 
 [`codin.gg`](https://codin.gg) was not a sudden New Year's impulse. Years earlier, we used to have a running joke at XPeppers that if the old crew ever scattered, some of us would eventually spin up our own small collective. Back then I had bought `codin.guru`, though calling yourself a *guru* always felt a little too pretentious to actually put on a business card. Shortening `codin.guru` to `codin.gg` (`codin.g` plus one extra `g` for anyone who knew the old joke) felt much lighter, so I let all my other TLDs expire and kept just `.gg`, pricey renewals and all.

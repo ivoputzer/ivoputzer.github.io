@@ -11,6 +11,8 @@ related:
 
 # TIL: Re-Serializing Parsed JSON Breaks Payment Webhook HMAC Signatures
 
+![A wax-sealed crimson envelope passing through a geometric shredder and reassembly press, showing a subtle misalignment that snaps the teal cryptographic key lock.](re-serializing-parsed-json-breaks-payment-webhook-hmac-signatures.webp)
+
 If your webhook endpoint parses the incoming JSON body first and then verifies the HMAC header against `JSON.stringify(req.body)`, valid payment callbacks will fail signature checks whenever the provider's wire formatting differs from your serializer.
 
 HMAC operates on exact bytes, not parsed objects. Even when two JSON payloads represent identical data, extra whitespace, reordered keys, escaped forward slashes (`\/`), or float formatting (`10.00` turning into `10`) changes a single byte and invalidates the entire digest.
