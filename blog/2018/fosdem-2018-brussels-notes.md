@@ -10,6 +10,8 @@ related:
 
 # Notes From FOSDEM 2018 in Brussels
 
+![An editorial geometric composition of lecture hall amphitheater arcs, a glowing decentralized teal mesh network, a tiny microchip, and scattered hexagonal stickers against crisp winter light.](fosdem-2018-brussels-notes.webp)
+
 Three years after my first Brussels trip, I went back up to ULB Solbosch last weekend for [FOSDEM 2018](https://archive.fosdem.org/2018/) with a smaller crew: just me, [Christian Fei](https://github.com/christian-fei), and [Matteo Pierro](https://github.com/MatteoPierro). Moving across campus with three people instead of a big group makes room-hopping much easier when lecture halls fill up ten minutes before every slot.
 
 My bookmarked schedule ended up pulling me across pretty different corners of the stack:

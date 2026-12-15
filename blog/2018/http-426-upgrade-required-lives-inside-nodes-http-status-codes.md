@@ -11,6 +11,8 @@ related:
 
 # TIL: HTTP `426 Upgrade Required` Lives Right Inside Node's `http.STATUS_CODES`
 
+![A minimalist upward-pointing crimson escalator step bridging a plain flat charcoal floor up to a sleek elevated teal bidirectional tunnel.](http-426-upgrade-required-lives-inside-nodes-http-status-codes.webp)
+
 Attach a WebSocket server to `http.createServer()` without a request listener, and any plain HTTP `GET` that hits that port without `Upgrade: websocket` (a stray `curl` check, a browser tab, or a misconfigured load-balancer health probe) hangs open until the socket times out. Returning `404` or `400` closes the socket faster, yet misleads whoever is debugging the endpoint.
 
 RFC 7231 defines `426 Upgrade Required` for this exact case, and Node ships the standard status phrase right inside `http.STATUS_CODES[426]`:

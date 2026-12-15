@@ -11,6 +11,8 @@ related:
 
 # What a Twelve-Line Stack Overflow Answer Taught Me About Technical Writing
 
+![A single gleaming geometric golden-crimson ribbon pinned cleanly onto a crisp minimalist index card with twelve neat horizontal lines of symmetry.](what-a-stack-overflow-gold-badge-taught-me-about-technical-writing.webp)
+
 Last week, I noticed a notification on my [Stack Overflow profile](https://stackoverflow.com/u/1086697): a `Great Answer` gold badge awarded on February 12 for hitting 100 upvotes on [an old JavaScript answer from 2016](https://stackoverflow.com/questions/2332811/capitalize-words-in-string/38530325#38530325) about capitalizing words in a string.
 
 Out of everything I have ever written online, that specific post is barely twelve lines long. It is not a deep systems breakdown or an architecture treatise. It just answers one everyday question clearly. Yet going back to read why that tiny answer kept picking up votes while much longer explanations sat buried below it reminded me of how good technical writing actually works.

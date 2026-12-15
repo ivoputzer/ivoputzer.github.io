@@ -11,6 +11,8 @@ related:
 
 # Skip the String Calculator Kata: Practice TDD on Real Primitives Instead
 
+![A toy plastic abacus fading into the background while sharp, precision steel draftsman compasses and teal geometric primitives sit crisply in the foreground.](skip-the-string-calculator-kata-practice-on-real-primitives.webp)
+
 Every developer who has spent time around eXtreme Programming or Agile workshops knows the classic kata circuit by heart. You sit down with a partner and implement FizzBuzz, Roman Numerals, the Bowling Game, or a String Calculator. Those exercises are genuinely great on your very first afternoon learning Red-Green-Refactor, because the problem stays tiny enough that you can focus purely on rhythm.
 
 After the third or fourth run, though, toy math puzzles stop stretching how you think about software. They do not teach you about asynchronous edge cases, messy platform conventions, or how an API feels to another developer importing it for the first time.

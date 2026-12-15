@@ -11,6 +11,8 @@ related:
 
 # Handing Over `coinbase-pro` on npm (And Building a Slimmer Exchange Client Anyway)
 
+![A heavy ornamental parcel being handed over cleanly on the left while two featherweight, razor-thin teal and crimson geometric blades glide effortlessly to the right.](handing-over-coinbase-pro-and-building-a-slimmer-exchange-client.webp)
+
 Earlier this year, when GDAX rebranded to Coinbase Pro, there was still no official `coinbase-pro` package published on npm. Having run into performance headaches with the older official `gdax` SDK in real trading workflows, I registered `coinbase-pro` and started building a much leaner Node.js alternative in my spare time.
 
 In mid-October, Felix Böhm (`@feedic`) from Coinbase reached out over email:

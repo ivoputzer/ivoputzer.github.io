@@ -11,6 +11,8 @@ related:
 
 # Forty-Nine Lines That Pretend to Be `http.createServer`
 
+![A compact pocket-sized Swiss mechanical watch open to show just a handful of precision teal and crimson gears powering a full-duplex glowing bridge.](forty-nine-lines-that-act-like-an-http-server.webp)
+
 If you read the documentation for [`wss`](https://github.com/ivoputzer/wss), you might expect a fairly serious networking library. It talks about RFC-6455 handshakes, TLS fallback, Unix domain sockets, raw file descriptor handles, IPv6 dual-stack binding, and Linux `sysctl` limits like `somaxconn` and `tcp_max_syn_backlog`.
 
 Open [the source file](https://github.com/ivoputzer/wss/blob/edeefd1891f5d40589fcf952e79404a6e0fde844/index.js), though, and the whole package is forty-nine lines of JavaScript.
