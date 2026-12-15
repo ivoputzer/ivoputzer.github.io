@@ -10,6 +10,8 @@ related:
 
 # Notes From FOSDEM 2015 in Brussels
 
+![A minimalist geometric collage of a snowy Brussels university courtyard silhouette, a tiny compact teal C-engine cube, a stylized elephant outline, and scattered colorful hexagonal laptop stickers.](fosdem-2015-brussels-notes.webp)
+
 Last weekend I flew up to Brussels with [Paolo D'Incau](https://github.com/pdincau), [Joe Bew](https://github.com/joebew42), and [Christian Fei](https://github.com/christian-fei) for my first [FOSDEM](https://archive.fosdem.org/2015/) at the ULB Solbosch campus. Nothing really prepares you for what an unconference of that size looks like in January: 531 speakers across 46 tracks, zero registration desks or corporate badge scanners, muddy paths between lecture buildings, and thousands of developers queueing in the cold outside full devrooms.
 
 On Saturday afternoon I camped in room H.2215 (Ferrer) for a rapid-fire block of [Lightning Talks](https://archive.fosdem.org/2015/schedule/track/lightning_talks/) that jumped across four completely different worlds in an hour:

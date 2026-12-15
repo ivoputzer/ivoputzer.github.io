@@ -11,6 +11,8 @@ related:
 
 # TIL: `git bisect run` Can Hunt Down a Regression Automatically
 
+![A clean horizontal timeline of minimalist circular commit nodes being sliced cleanly in half by crimson geometric dividers until a single glowing faulty node is pinpointed in the middle.](git-bisect-run-hunts-down-regressions-automatically.webp)
+
 Instead of checking out old commits by hand to find where a regression slipped in, hand a targeted test command to `git bisect run` and let Git binary-search the commit history unattended:
 
 ```bash
