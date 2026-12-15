@@ -11,6 +11,8 @@ related:
 
 # How Do You TDD a Test Runner?
 
+![A minimalist Escher-inspired geometric loop where a sleek teal caliper measures an identical crimson caliper, resting beside a steaming espresso cup silhouette.](how-do-you-tdd-a-test-runner.webp)
+
 Over a coffee in Trento recently, a colleague, [Joe Bew](https://github.com/joebew42), asked me a question that kept me up for days: if you had to write a test runner from scratch using Test-Driven Development, how would you actually test it?
 
 Node.js has no built-in test runner right now, so most teams pull in Mocha, Jasmine, Tape, or Ava before writing a single line of application code. Of course, if you want to build a new test runner, you could install an existing framework to test it, the same way compiler authors bootstrap a new compiler with an old one. Or you could start directly with Node's `assert` module and run `node test.js` (or `node test` with a `test/index.js` entry point).

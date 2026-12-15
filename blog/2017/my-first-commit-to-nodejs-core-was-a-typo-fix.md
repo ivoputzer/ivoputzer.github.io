@@ -11,6 +11,8 @@ related:
 
 # My First Commit to Node.js Core Was a Typo Fix
 
+![A single tiny crimson mosaic tile slotting cleanly into a massive, towering hexagonal teal and charcoal monolith, sending a subtle geometric ripple outward.](my-first-commit-to-nodejs-core-was-a-typo-fix.webp)
+
 ### ...and why you should start there too!
 
 Most developers imagine their first contribution to a major open-source project will be something heroic: a clever optimization in the event loop, a race condition caught in C++, or a clean patch to a networking primitive. Mine was a typo fix in the documentation for `fs.watch()`.

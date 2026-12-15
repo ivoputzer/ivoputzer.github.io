@@ -14,6 +14,8 @@ books:
 
 # What Co-Training Clean Code Taught Me
 
+![Two minimalist overlapping spotlight beams illuminating a shared whiteboard grid where tangled crimson lines untangle into clean, symmetrical teal modules.](what-co-training-clean-code-taught-me.webp)
+
 Last month in Trento, I helped co-train a two-day *Clean Code That Works* workshop in JavaScript for an external product team alongside [Pietro Di Bello](https://github.com/xpepper). Pietro led the frontal sessions while I mostly apprenticed and worked the room during the live coding exercises. I walked away learning just as much from those two days as the participants did.
 
 We ran the coding sessions as a ping-pong mob around one laptop plugged into the room projector, starting with the String Calculator kata using Node's `assert` and `mocha`. One person at the keyboard wrote a failing test, the next person rotated in to make it pass, and every turn ran inside a short Pomodoro timebox with one unforgiving rule: if the timer went off before we reached a green, stable commit, we had to revert back to the last good state.

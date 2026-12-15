@@ -11,6 +11,8 @@ related:
 
 # Why Standard Load Tests Lie About Long-Running Services
 
+![A sleek minimalist metronome ticking slowly and steadily over a long horizontal timeline, measuring deep heavy teal waves rather than rapid shallow crimson spikes.](why-standard-load-tests-lie-about-long-running-services.webp)
+
 Most load-testing tools are built around a quiet assumption: every HTTP endpoint responds in twenty milliseconds, and real traffic starts at dozens or thousands of requests per second. That assumption holds up fine when you are benchmarking a JSON cache or a CRUD API. It falls apart the moment your service does heavy, slow work on purpose.
 
 Over the last couple of weeks, I ran straight into that blind spot while stress-testing a microservice cluster that renders and assembles multi-page PDF documents. Depending on the payload, a single render legitimately takes several seconds and eats real memory under the hood. Before testing how the cluster autoscales across nodes, we needed an honest baseline on a single worker container: how memory behaves over twenty minutes, where latency bends upward, and at what point overlapping jobs saturate one instance.

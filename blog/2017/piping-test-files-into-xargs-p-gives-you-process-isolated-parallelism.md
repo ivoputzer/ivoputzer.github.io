@@ -11,6 +11,8 @@ related:
 
 # TIL: Piping Test Files Into `xargs -P` Gives You Process-Isolated Parallelism for Free
 
+![A clean geometric manifold splitting a stream of small charcoal documents into four parallel isolated teal pipes running side by side at full speed.](piping-test-files-into-xargs-p-gives-you-process-isolated-parallelism.webp)
+
 Before writing a file globber and a `child_process.fork()` worker pool in JavaScript to run test files concurrently, pipe `find` straight into `xargs`:
 
 ```sh

@@ -11,6 +11,8 @@ related:
 
 # TIL: Native CSS `@page` and `break-inside` Beat Manual DOM Reflows in Headless Chromium
 
+![Crisp stacked printing-press paper sheets emerging cleanly aligned through a teal margin frame, with geometric content blocks staying intact without being sliced across page folds.](native-css-page-and-break-inside-beat-manual-dom-reflows-in-headless-chromium.webp)
+
 Paginating multi-page PDF reports in JavaScript by looping over rows, reading `getBoundingClientRect()`, and injecting spacer `<div>` nodes forces Blink into synchronous layout thrashing: every DOM insertion dirties layout, and the very next height read recalculates geometry across the document.
 
 Deleting the JavaScript pagination loop and handing page geometry straight to Blink's C++ print engine cut render times to a fraction:

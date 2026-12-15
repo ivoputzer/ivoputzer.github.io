@@ -11,6 +11,8 @@ related:
 
 # Why I Built a 60-Line Queue Instead of Giving Node More RAM
 
+![A calm narrow crimson sluice gate metering a torrent of geometric paper sheets into a steady, flat, single-file stream through a compact teal memory vessel.](why-i-built-a-60-line-queue-instead-of-giving-node-more-ram.webp)
+
 Node.js makes concurrency feel effortless right up until you ask it to run work that actually consumes memory. A few weeks ago, I was working on a containerized microservice using Electron under the hood to run long-running PDF generation jobs on demand. In isolation, rendering a single document worked without a hitch. Under real traffic, Node's default instinct to run every asynchronous operation at once turned fatal: firing dozens of heavy render jobs into Electron simultaneously choked the process, blew straight past our container limits, and triggered Out-Of-Memory crashes.
 
 The tempting fix in that situation is to throw more RAM at the container and move on. To me, that gets the architecture completely backwards. I would much rather keep each microservice small and predictable, and scale horizontally when traffic grows, than nurse an oversized Node and Electron container whose memory footprint spikes wildly whenever a burst of requests arrives. What the service actually needed was a simple guardrail: a strict cap on how many incoming jobs run at once.
