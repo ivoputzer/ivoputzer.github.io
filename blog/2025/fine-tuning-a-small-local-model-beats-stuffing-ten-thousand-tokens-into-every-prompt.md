@@ -12,6 +12,8 @@ related:
 
 # Fine-Tuning a Small Local Model Beats Stuffing 10,000 Tokens Into Every Prompt
 
+![A compact, jewel-like faceted teal and crimson precision prism sitting effortlessly beside an absurdly tall, wobbling stack of ten thousand paper sheets.](fine-tuning-a-small-local-model-beats-stuffing-ten-thousand-tokens-into-every-prompt.webp)
+
 Watch how most teams build structured AI features right now, and you see the exact same habit everywhere. They need a service to classify domain records, normalize messy inputs into a strict JSON schema, or emit deterministic tool calls. So they point the endpoint at a giant hosted frontier model, and whenever an edge case fails, they glue another paragraph of CAPS-LOCK rules and three more few-shot examples onto the system prompt.
 
 Three months later, every fifty-word user input drags along a 10k-token system prompt.

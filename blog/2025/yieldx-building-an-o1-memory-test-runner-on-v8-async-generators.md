@@ -14,6 +14,8 @@ urls:
 
 # `yieldx`: Building an O(1)-Memory Test Runner on V8 Async Generators
 
+![A sleek minimalist turbine generating a continuous flat ribbon of luminous teal and crimson sparks passing through a razor-thin constant-width aperture.](yieldx-building-an-o1-memory-test-runner-on-v8-async-generators.webp)
+
 Back in 2017, a coffee-break question from [Joe Bew](https://github.com/joebew42) pushed me to write [`m.test`](https://github.com/ivoputzer/m.test) in roughly a hundred lines of JavaScript. Revisiting that exact test-runner kata whenever a runtime evolves has stayed one of my favorite ways to separate genuine engineering constraints from habits we only repeat out of thirty years of xUnit muscle memory.
 
 [`yieldx`](https://github.com/ivoputzer/yieldx-node) did not start out as its own project. Earlier on, I was hacking on [`@quecto/test`](https://github.com/ivoputzer/quecto-node/tree/main/packages/test), trying to build a fast, zero-dependency drop-in replacement for Node's built-in `node --test`. On the surface, that sounded sensible. Deep down, though, the execution mechanic I really wanted to explore was built entirely on native V8 Generators, and every afternoon I got stuck trying to force a lazy, pull-based generator engine behind `node:test`'s eager, push-based API.

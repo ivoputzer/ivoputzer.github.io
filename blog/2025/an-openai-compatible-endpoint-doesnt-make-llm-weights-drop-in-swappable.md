@@ -11,6 +11,8 @@ related:
 
 # An OpenAI-Compatible Endpoint Doesn't Make LLM Weights Drop-In Swappable
 
+![Two identical sleek charcoal power sockets plugged into two completely different internal geometric crystal structures glowing in crimson and teal, casting totally different shadows.](an-openai-compatible-endpoint-doesnt-make-llm-weights-drop-in-swappable.webp)
+
 Every week I see architecture diagrams claim "zero AI vendor lock-in" because all model calls route through a single `/v1/chat/completions` client configured via `LLM_BASE_URL` and `LLM_MODEL`.
 
 On paper, the pitch sounds comforting. Hosted providers, open-router proxies, and local inference servers like `llama.cpp` and `mlx_lm.server` all accept the exact same JSON request envelope. If an API vendor hikes prices, deprecates a model snapshot, or goes down on a Tuesday afternoon, you just change two environment variables and restart the service.

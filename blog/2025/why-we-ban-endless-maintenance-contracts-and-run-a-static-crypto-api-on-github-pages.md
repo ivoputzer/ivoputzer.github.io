@@ -14,6 +14,8 @@ urls:
 
 # Why We Ban Endless Maintenance Contracts (And Run a Static Crypto API on GitHub Pages)
 
+![A sleek solar-powered mechanical printing press stamping crisp static teal data cards once a day onto a calm shelf, while a bulky smoking server rack sits unplugged in the background.](why-we-ban-endless-maintenance-contracts-and-run-a-static-crypto-api-on-github-pages.webp)
+
 Spend enough years around software agencies and you notice a quiet conflict of interest baked into how backends get designed. When a consultancy makes thirty percent of its margin on monthly maintenance retainers, operational simplicity actively shrinks next year's revenue.
 
 If an agency builds you a Postgres instance, a containerized API server, a Redis cache, and a cron worker just to serve reference data that updates once every twenty-four hours, someone now has to get paid every month to patch container images, rotate expired TLS certificates, clear disk alerts, and restart wedged worker processes. Nobody on the pitch call is acting in bad faith; the billing model simply rewards moving parts.

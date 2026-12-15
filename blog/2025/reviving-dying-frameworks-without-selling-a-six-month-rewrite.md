@@ -13,6 +13,8 @@ books:
 
 # Reviving Dying Frameworks Without Selling a Six-Month Rewrite
 
+![A vintage mechanical clock being carefully restored inside a clean teal glass bell jar with precision crimson oil drops, rather than smashed with a wrecking ball.](reviving-dying-frameworks-without-selling-a-six-month-rewrite.webp)
+
 Engineering blogs love telling dramatic stories about hypergrowth startups breaking under ten million concurrent users. Over the past couple of years working independently, most of the real rescue work landing on my desk has looked completely different: quiet, neglected webadmin portals and backoffice platforms running on dying framework versions that still pay a company's bills every month.
 
 Usually the original developers left three years ago. The local `README` lies, the build script fails on modern Node or PHP versions, zero automated tests exist, and everyone at the company is terrified to touch the production server because nobody remembers how it was configured.
