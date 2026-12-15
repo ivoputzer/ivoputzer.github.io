@@ -13,6 +13,8 @@ urls:
 
 # Why I Left a Scaling Company to Build codin.gg
 
+![A giant towering pyramid of uniform charcoal office blocks on the left, while a small agile formation of three crisp crimson and teal geometric triangles breaks away into open space.](why-i-left-a-scaling-company-to-build-codin-gg.webp)
+
 Two years ago this month, I walked away from a comfortable senior engineering role after nearly a decade watching the same quiet transformation play out from the inside.
 
 When I joined a small software shop of around fifteen people back in 2013, eXtreme Programming was not a poster in a conference room. We paired every day, wrote tests before touching production logic, automated our own deployments, and treated clear design boundaries as basic professional hygiene. Over the following years, through holding-company investment, rapid hiring, and mergers across cloud operations and agency-style delivery, that team grew well past a hundred engineers.

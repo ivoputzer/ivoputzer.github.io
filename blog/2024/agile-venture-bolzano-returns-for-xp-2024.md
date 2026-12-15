@@ -11,6 +11,8 @@ related:
 
 # Glad to See Agile Venture Bolzano Return Ahead of XP 2024
 
+![A glowing crimson relay baton passing smoothly from one pair of geometric hands to a new group in front of angular Alpine mountain ridges at sunrise.](agile-venture-bolzano-returns-for-xp-2024.webp)
+
 Hearing the news from down at Lake Garda last week was a genuinely proud moment from afar. On June 3, [Agile Venture Bolzano](https://www.agilemovement.it/) returned to South Tyrol as the free community warm-up day right before the 25th International XP Conference ([XP 2024](https://www.agilealliance.org/xp2024/)) kicked off in town.
 
 I had nothing to do with organizing it this time around, and I did not even attend, which is what made seeing it happen so rewarding. Anyone who has helped start a local community event knows the first edition runs mostly on stubborn enthusiasm. The real milestone arrives years later when a new group picks up the torch, puts together a strong lineup of practitioners, and brings the community back into the same rooms without the original organizers having to push it uphill.

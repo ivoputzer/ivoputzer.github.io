@@ -11,6 +11,8 @@ related:
 
 # TIL: Synchronous In-Thread Module Hooks in Node With `module.registerHooks`
 
+![A single straight crimson rail line equipped with precision brass and teal inline switchblade diverters, redirecting module blocks instantaneously without detouring to a side track.](synchronous-in-thread-module-hooks-in-node-with-module-registerhooks.webp)
+
 Node `v23.5.0` just shipped `registerHooks()` in `node:module`, eliminating the biggest headache of custom module loaders: unlike `module.register()`, which spawns a separate worker thread and forces async IPC messaging on every module load, `registerHooks({ resolve, load })` runs synchronously right on the active thread and intercepts both ESM `import` and CommonJS `require()`.
 
 Pass a preload file via `node --import ./hook.mjs app.mjs` to inspect or rewrite module source in memory as Node loads it:

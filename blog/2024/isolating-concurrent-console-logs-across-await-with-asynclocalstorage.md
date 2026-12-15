@@ -11,6 +11,8 @@ related:
 
 # TIL: Isolating Concurrent `console.log` Output Across `await` With `AsyncLocalStorage`
 
+![Three parallel transparent glass tubes carrying distinct crimson, teal, and charcoal fluid pulses that weave over and under each other without ever mixing.](isolating-concurrent-console-logs-across-await-with-asynclocalstorage.webp)
+
 For an embarrassing stretch of years, I scrolled right past `AsyncLocalStorage` in the Node docs because the name sounded like browser `window.localStorage`, and I could not figure out who on earth needed an asynchronous version of a 5MB key-value string store on the backend. The "Local" actually comes from *Thread-Local Storage* (`TLS` in C or `ThreadLocal` in Java), adapted for single-threaded async continuations.
 
 If you only ever nest synchronous callbacks, you still do not need `AsyncLocalStorage` from `node:async_hooks`; a plain `stack.push()` / `stack.pop()` array scoped to your module tracks the active parent just fine. Plain arrays fall apart the instant an `await` sits in the middle of the block and two tasks run concurrently on the same event loop.

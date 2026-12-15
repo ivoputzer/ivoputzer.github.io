@@ -11,6 +11,8 @@ related:
 
 # Researchers Don't Write Production Software
 
+![A wild tangle of laboratory glassware and dangling cables on the left contrasted with a sleek, sealed matte charcoal and teal machined aluminum cube on the right.](researchers-dont-write-production-software.webp)
+
 When I first started experimenting with language models, I built a small harness around the GPT-3 API like everyone else. It was fun right up until I wanted to use models for tiny, everyday developer tasks. Paying per token, waiting on remote API round-trips, and watching hosted models grow noticeably more verbose made one thing clear: for quick local utilities, running models on my own machine made far more sense.
 
 Then I actually tried wiring local models into Node.js, and hit a wall.
