@@ -10,6 +10,8 @@ related:
 
 # Notes From FOSDEM 2020: Twenty Years of Open Source in Brussels
 
+![High-contrast linocut scene of a snow-dusted modernist Brussels university lecture hall silhouetted on the left behind crisp parallel teal packet arcs sweeping across the winter sky and a subtle layered teal onion emblem, leading to a half-unzipped charcoal canvas backpack in the right foreground overflowing with bold crimson and teal hexagonal and triangular laptop stickers.](fosdem-2020-twenty-years-of-open-source.webp)
+
 After trips in 2015 and 2018, going back to ULB Solbosch for [FOSDEM's 20th-anniversary edition](https://archive.fosdem.org/2020/) felt noticeably different. On paper the conference had ballooned to 841 speakers across 71 tracks, while for us it felt much closer to a friends' reunion than a company outing. Our original team had scattered across different companies and cities over the years, so meeting up in Brussels with [Davide Bontempelli](https://github.com/ilbonte), [Christian Fei](https://github.com/christian-fei), [Alessio Coser](https://github.com/AlessioCoser), [Marco Dallagiacoma](https://github.com/dallagi), and [Matteo Pierro](https://github.com/MatteoPierro) (who was already up there) meant skipping the usual Delirium Café crush for another bar where we could actually hear each other talk.
 
 I ended up coming down sick mid-event and had to skip a day and head back to the hotel early, which cut my schedule in half. Between the rooms I did manage to squeeze into, a few clear threads stuck with me:

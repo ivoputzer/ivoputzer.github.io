@@ -11,6 +11,8 @@ related:
 
 # TIL: `npm pack --dry-run` Shows What You Are Actually About to Ship to npm
 
+![An X-ray blueprint scanner illuminating the inside of a sealed cardboard shipping box, revealing neat teal core parts alongside unwanted crimson stray junk before sealing.](npm-pack-dry-run-shows-what-you-are-actually-about-to-ship-to-npm.webp)
+
 Running `npm pack --dry-run` prints the exact file manifest and unpacked byte size of your package tarball without writing a `.tgz` archive to disk or touching the registry:
 
 ```text
