@@ -13,6 +13,8 @@ urls:
 
 # Nonce-framed repo snapshots for browser LLM workflows
 
+![Folded charcoal blueprint sheets gliding smoothly inside a sealed translucent teal capsule capped by two matching notched crimson geometric seals at either end, crossing a wide open void without coming loose.](nonce-framed-repo-snapshots-for-browser-llm-workflows.webp)
+
 In an IDE agent like Antigravity, tokens evaporate. Over in Gemini Web and AI Studio, I never even manage to hit my quota. I wanted to burn through those spare browser tokens on actual repository work, and moving a small Git tree onto my clipboard and back sounded trivial until the browser prompt box started doing its own magic on pasted text. After one afternoon too many of running `tail -n +1` across source files, cherry-picking outputs, and applying changes by hand, I sat down to automate the round-trip properly.
 
 My first instinct was a shell one-liner built around `tree` and `cat << 'EOF'` heredocs, or asking the model to reply with a unified `git diff`. Both fell apart immediately. Piping LLM output into `sh` turns any stray backtick into arbitrary code execution, and the first test file containing `EOF` breaks the heredoc. Asking an autoregressive model for a unified diff is worse: `git apply` checks exact line counts in every `@@ -42,7 +42,9 @@` hunk header, and the model has to emit those two numbers before it finishes writing the lines inside the hunk. Drop one blank line and the patch refuses to apply.
